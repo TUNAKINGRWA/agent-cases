@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>不派机器人进群也能录纪要：YC 公司 Recall.ai 靠卖会议接口成底座 — Agent实战案例库</title>
+  <meta name="description" content="YC W20 明星项目推出桌面录制 SDK，不用派尴尬的会议机器人进群就能稳拿高清转录数据。" />
+  <link rel="canonical" href="https://tunakingrwa.github.io/agent-cases/case/recall-ai-bot-free-meeting-sdk/" />
+  <link rel="alternate" type="application/rss+xml" title="Agent实战案例库" href="/agent-cases/feed.xml" />
+  <script>(function(){try{var t=localStorage.getItem('agentcases_theme');if(t==='dark'||t==='light'){document.documentElement.dataset.theme=t;}}catch(e){}})();</script>
+  <link rel="stylesheet" href="/agent-cases/assets/app.css?v=6d86c63f" />
+</head>
+<body>
+  <div class="paper-shell is-narrow">
+    <header class="narrow-header">
+      <a class="nh-brand" href="/agent-cases/"><svg class="pixel-logo" width="26" height="26" viewBox="0 0 39 39" fill="none" aria-hidden="true"><rect x="8" y="0" width="7" height="7" rx="1.5" fill="var(--ink)" /><rect x="16" y="0" width="7" height="7" rx="1.5" fill="var(--ink)" /><rect x="24" y="0" width="7" height="7" rx="1.5" fill="var(--ink)" /><rect x="0" y="8" width="7" height="7" rx="1.5" fill="var(--ink)" /><rect x="32" y="8" width="7" height="7" rx="1.5" fill="var(--ink)" /><rect x="0" y="16" width="7" height="7" rx="1.5" fill="var(--ink)" /><rect x="8" y="16" width="7" height="7" rx="1.5" fill="var(--blue)" /><rect x="16" y="16" width="7" height="7" rx="1.5" fill="var(--blue)" /><rect x="24" y="16" width="7" height="7" rx="1.5" fill="var(--blue)" /><rect x="32" y="16" width="7" height="7" rx="1.5" fill="var(--ink)" /><rect x="0" y="24" width="7" height="7" rx="1.5" fill="var(--ink)" /><rect x="32" y="24" width="7" height="7" rx="1.5" fill="var(--ink)" /><rect x="0" y="32" width="7" height="7" rx="1.5" fill="var(--ink)" /><rect x="32" y="32" width="7" height="7" rx="1.5" fill="var(--ink)" /></svg><span>Agent实战案例库</span></a>
+      <div class="nh-right">
+        <button type="button" class="theme-btn" data-toggle-theme aria-label="切换深浅主题" title="切换深浅主题"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg></button>
+        <a class="nh-all" href="/agent-cases/">全部 325 个案例</a>
+      </div>
+    </header>
+    <main class="narrow-main">
+      
+    <article class="ed-article">
+      <div class="ed-kicker">
+        <a href="/agent-cases/category/work-ops/">办公与运营 · Work &amp; Operations</a>
+      </div>
+      <h1 class="ed-title">不派机器人进群也能录纪要：YC 公司 Recall.ai 靠卖会议接口成底座</h1>
+      <p class="ed-lead">YC W20 明星项目推出桌面录制 SDK，不用派尴尬的会议机器人进群就能稳拿高清转录数据。 · <span class="ed-date">2026-12-01</span></p>
+
+      <div class="ed-done-row">
+        <span class="ed-done-label">使用工具</span>
+        <a class="done-pill" href="/agent-cases/agent/other-custom/"><span class="agent-badge is-xs is-dashed" style="" aria-hidden="true">⋯</span><span>开源 / 自研框架</span></a><a class="done-pill" href="/agent-cases/agent/claude/"><span class="agent-badge is-xs" style="background:#c4b5fd;color:#2e1065;" aria-hidden="true">CL</span><span>Claude</span></a>
+        <span class="money-tag">💰 可赚钱玩法</span>
+        <span class="ed-heat">HN 97 赞 · 51 评论</span>
+      </div>
+
+      <div class="dashed-divider"></div>
+
+      <section class="ed-sec">
+        <h2 class="ed-sec-kicker">他们怎么做的 · WHAT THEY DID</h2>
+        <p>Recall.ai 原本就是众多 AI 纪要工具背后的公共会议机器人接口，这次直接推出 Desktop Recording SDK。开发者无需再让一个显眼的「AI Bot」挤进 Zoom 或 Teams 会议室，直接在客户端本地静默采集音视频流与发言人转录文本。</p>
+      </section>
+
+      <section class="ed-sec">
+        <h2 class="ed-sec-kicker">实测效果与社区反响 · HOW IT WENT</h2>
+        <p>HN 获 97 赞与 51 评论，这家 YC W20 孵化公司靠提供底层会议录制 API，成了众多海外 AI 会议纪要 SaaS 背后的卖水人。</p>
+      </section>
+
+      <section class="ed-sec is-money-accent">
+              <h2 class="ed-sec-kicker">💰 变现与赚钱逻辑 · MONETIZATION</h2>
+              <p>创业者直接调用 Recall.ai 的桌面端无机器人录制 SDK，几天就能上线一款不惹客户反感的 AI 销售陪练、面试评估或医疗问诊纪要 SaaS 收月费。</p>
+            </section>
+
+      <section class="ed-sec">
+        <h2 class="ed-sec-kicker">检验避坑提醒 · WORTH KNOWING</h2>
+        <p>底层按录制时长付费，对于低客单价的免费工具来说成本压力不小；更核心的红线是合规——不同国家对会议录音告知义务有严格法律要求，前端必须明示同意。</p>
+      </section>
+
+      <section class="prompt-card is-detail">
+        <div class="prompt-head">
+          <span class="prompt-title"><strong>亲自试试</strong> · 用 开源 / 自研框架 直接照抄</span>
+          <button type="button" class="row-btn" data-copy-prompt>复制指令</button>
+        </div>
+        <pre class="prompt-code">请基于 Recall.ai Desktop Recording SDK 设计一个 [垂直行业，如 B2B 销售复盘或猎头面试] 的无侵入会议助手后端架构：描述如何捕获本地桌面音视频流并实时转写、利用大模型按 [行业评估模板] 自动提取异议点和待办事项，最后静默回填至客户 CRM 系统。</pre>
+        <div class="prompt-foot">原始来源：<a href="https://news.ycombinator.com/item?id=45199648" target="_blank" rel="noopener noreferrer">news.ycombinator.com ↗</a> · 核验入库：2026-12-01</div>
+      </section>
+
+      <div class="ed-actions">
+        <a class="btn-solid-md" href="https://news.ycombinator.com/item?id=45199648" target="_blank" rel="noopener noreferrer">阅读全球原帖 ↗</a>
+        
+        <button type="button" class="row-btn is-md" data-needs-api data-like-slug="recall-ai-bot-free-meeting-sdk">▲ 我也想做 (<span class="like-num">0</span>)</button>
+        <button type="button" class="row-btn is-md save-btn-inline" data-save-slug="recall-ai-bot-free-meeting-sdk" aria-pressed="false"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg> <span class="save-lbl">收藏</span></button>
+        <button type="button" class="row-btn is-md" data-share-slug="recall-ai-bot-free-meeting-sdk">分享</button>
+      </div>
+    </article>
+
+    <div class="dashed-divider"></div>
+           <section class="ed-related">
+             <div class="ed-rel-head">
+               <span class="ed-sec-kicker">同场景更多实战案例</span>
+               <a class="cat-more-link" href="/agent-cases/category/work-ops/">全部 办公与运营 →</a>
+             </div>
+             <div class="rows-list">
+  <article class="case-row" data-monetizable="1">
+    <div class="row-icon-col"><span class="agent-badge" style="background:#4ade80;color:#052e16;" aria-hidden="true">LG</span></div>
+    <div class="row-body">
+      <h3 class="row-title">
+        <a href="/agent-cases/case/langchain-enterprise-agent-engineering-platform/">LangChain：全球企业级智能体工程底座，标准化编排深层推理与商用工作流</a>
+        <span class="money-tag">💰 可赚钱</span>
+      </h3>
+      <p class="row-summary">15.0 万星经典智能体开发框架持续演进为企业级工程平台，支持深度智能体调度、状态持久化与多模型路由。</p>
+      <p class="row-money-note"><strong>变现逻辑：</strong>企业 AI 实施顾问与外包开发团队基于这套标准化工程平台快速交付客服、投研、审批等可观测生产系统，按定制开发费与年度运维费持续创收。</p>
+      <div class="row-meta">
+        <span class="meta-dot" style="background:#16a34a" aria-hidden="true"></span>
+        <a class="meta-agent" href="/agent-cases/agent/langgraph/">LangGraph</a>
+        <span class="meta-new">New</span>
+        <span class="meta-sep">·</span>
+        <span class="meta-heat">GitHub 150.7k★</span>
+        <span class="meta-sep">·</span>
+        <a class="meta-host" href="https://github.com/langchain-ai/langchain" target="_blank" rel="noopener noreferrer">github.com ↗</a>
+        <span class="meta-sep">·</span>
+        <span class="meta-date">2026-12-12</span>
+      </div>
+      <div class="row-actions">
+        <button type="button" class="row-btn" data-open-case="langchain-enterprise-agent-engineering-platform">查看指令</button>
+        <button type="button" class="row-btn" data-share-slug="langchain-enterprise-agent-engineering-platform">分享</button>
+        <a class="row-btn" href="https://github.com/langchain-ai/langchain" target="_blank" rel="noopener noreferrer">全球原帖 ↗</a>
+      </div>
+    </div>
+    <div class="row-rail">
+      <button type="button" class="rail-btn upvote-btn" data-needs-api data-like-slug="langchain-enterprise-agent-engineering-platform" aria-label="赞同">
+        <span class="up-tri" aria-hidden="true">▲</span>
+        <span class="like-num">0</span>
+      </button>
+      <button type="button" class="rail-btn save-btn" data-save-slug="langchain-enterprise-agent-engineering-platform" aria-pressed="false" aria-label="收藏">
+        <span class="save-ico"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></span>
+        <span class="save-lbl">收藏</span>
+      </button>
+    </div>
+  </article>
+
+  <article class="case-row" data-monetizable="1">
+    <div class="row-icon-col"><span class="agent-badge" style="background:#9575f5;color:#111827;" aria-hidden="true">CC</span></div>
+    <div class="row-body">
+      <h3 class="row-title">
+        <a href="/agent-cases/case/flujo-graph-multi-agent-self-improving-harness/">FLUJO：可视化有向图多智能体工作台，接入 MCP 并支持运行后自我复盘改进</a>
+        <span class="money-tag">💰 可赚钱</span>
+      </h3>
+      <p class="row-summary">678 星开源 Next.js 多智能体编排面板，融合图节点工作流、MCP 工具生态与代理自我优化闭环。</p>
+      <p class="row-money-note"><strong>变现逻辑：</strong>中小型数字运营团队与独立顾问用它为客户快速搭建可解释、可追溯的多节点审批与数据处理工作台，按部署席位与流程定制收费。</p>
+      <div class="row-meta">
+        <span class="meta-dot" style="background:#8b5cf6" aria-hidden="true"></span>
+        <a class="meta-agent" href="/agent-cases/agent/claude-code/">Claude Code</a>
+        <span class="meta-new">New</span>
+        <span class="meta-sep">·</span>
+        <span class="meta-heat">GitHub 678★</span>
+        <span class="meta-sep">·</span>
+        <a class="meta-host" href="https://github.com/mario-andreschak/FLUJO" target="_blank" rel="noopener noreferrer">github.com ↗</a>
+        <span class="meta-sep">·</span>
+        <span class="meta-date">2026-12-12</span>
+      </div>
+      <div class="row-actions">
+        <button type="button" class="row-btn" data-open-case="flujo-graph-multi-agent-self-improving-harness">查看指令</button>
+        <button type="button" class="row-btn" data-share-slug="flujo-graph-multi-agent-self-improving-harness">分享</button>
+        <a class="row-btn" href="https://github.com/mario-andreschak/FLUJO" target="_blank" rel="noopener noreferrer">全球原帖 ↗</a>
+      </div>
+    </div>
+    <div class="row-rail">
+      <button type="button" class="rail-btn upvote-btn" data-needs-api data-like-slug="flujo-graph-multi-agent-self-improving-harness" aria-label="赞同">
+        <span class="up-tri" aria-hidden="true">▲</span>
+        <span class="like-num">0</span>
+      </button>
+      <button type="button" class="rail-btn save-btn" data-save-slug="flujo-graph-multi-agent-self-improving-harness" aria-pressed="false" aria-label="收藏">
+        <span class="save-ico"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></span>
+        <span class="save-lbl">收藏</span>
+      </button>
+    </div>
+  </article>
+
+  <article class="case-row" data-monetizable="1">
+    <div class="row-icon-col"><span class="agent-badge" style="background:#9575f5;color:#111827;" aria-hidden="true">CC</span></div>
+    <div class="row-body">
+      <h3 class="row-title">
+        <a href="/agent-cases/case/comanda-declarative-yaml-multi-cli-orchestrator/">Comanda：用一份声明式 YAML 在终端里串联多款编程智能体接力流水线</a>
+        <span class="money-tag">💰 可赚钱</span>
+      </h3>
+      <p class="row-summary">335 星 Go 语言编写的终端原生长流编排器，通过 YAML 配置即可依次调用 Claude Code、Codex 与 Gemini CLI。</p>
+      <p class="row-money-note"><strong>变现逻辑：</strong>技术工作室与自动化极客用一份配置文件让不同专长的命令行代理各司其职（一个调研、一个写码、一个挑刺），全自动跑完夜间批量交付任务。</p>
+      <div class="row-meta">
+        <span class="meta-dot" style="background:#8b5cf6" aria-hidden="true"></span>
+        <a class="meta-agent" href="/agent-cases/agent/claude-code/">Claude Code</a>
+        <span class="meta-new">New</span>
+        <span class="meta-sep">·</span>
+        <span class="meta-heat">GitHub 335★</span>
+        <span class="meta-sep">·</span>
+        <a class="meta-host" href="https://github.com/kris-hansen/comanda" target="_blank" rel="noopener noreferrer">github.com ↗</a>
+        <span class="meta-sep">·</span>
+        <span class="meta-date">2026-12-12</span>
+      </div>
+      <div class="row-actions">
+        <button type="button" class="row-btn" data-open-case="comanda-declarative-yaml-multi-cli-orchestrator">查看指令</button>
+        <button type="button" class="row-btn" data-share-slug="comanda-declarative-yaml-multi-cli-orchestrator">分享</button>
+        <a class="row-btn" href="https://github.com/kris-hansen/comanda" target="_blank" rel="noopener noreferrer">全球原帖 ↗</a>
+      </div>
+    </div>
+    <div class="row-rail">
+      <button type="button" class="rail-btn upvote-btn" data-needs-api data-like-slug="comanda-declarative-yaml-multi-cli-orchestrator" aria-label="赞同">
+        <span class="up-tri" aria-hidden="true">▲</span>
+        <span class="like-num">0</span>
+      </button>
+      <button type="button" class="rail-btn save-btn" data-save-slug="comanda-declarative-yaml-multi-cli-orchestrator" aria-pressed="false" aria-label="收藏">
+        <span class="save-ico"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></span>
+        <span class="save-lbl">收藏</span>
+      </button>
+    </div>
+  </article>
+
+  <article class="case-row" data-monetizable="1">
+    <div class="row-icon-col"><span class="agent-badge is-dashed" style="" aria-hidden="true">⋯</span></div>
+    <div class="row-body">
+      <h3 class="row-title">
+        <a href="/agent-cases/case/open-flow-self-hosted-agent-automation/">Open-Flow：专为智能体打造的开源可私有部署自动化流，定时接管跨系统运营</a>
+        <span class="money-tag">💰 可赚钱</span>
+      </h3>
+      <p class="row-summary">318 星可视化开源自动化平台，内置 Docker 容器化隔离、定时调度与多系统连接器，适合私有化部署。</p>
+      <p class="row-money-note"><strong>变现逻辑：</strong>对数据合规要求高的中小企业与代运营服务商可在自有服务器上私有化部署这套引擎，替代高价商业 SaaS 订阅，把自动化服务打包卖给传统企业客户。</p>
+      <div class="row-meta">
+        <span class="meta-dot" style="background:#9ca3af" aria-hidden="true"></span>
+        <a class="meta-agent" href="/agent-cases/agent/other-custom/">开源 / 自研框架</a>
+        <span class="meta-new">New</span>
+        <span class="meta-sep">·</span>
+        <span class="meta-heat">GitHub 318★</span>
+        <span class="meta-sep">·</span>
+        <a class="meta-host" href="https://github.com/oomol-lab/open-flow" target="_blank" rel="noopener noreferrer">github.com ↗</a>
+        <span class="meta-sep">·</span>
+        <span class="meta-date">2026-12-12</span>
+      </div>
+      <div class="row-actions">
+        <button type="button" class="row-btn" data-open-case="open-flow-self-hosted-agent-automation">查看指令</button>
+        <button type="button" class="row-btn" data-share-slug="open-flow-self-hosted-agent-automation">分享</button>
+        <a class="row-btn" href="https://github.com/oomol-lab/open-flow" target="_blank" rel="noopener noreferrer">全球原帖 ↗</a>
+      </div>
+    </div>
+    <div class="row-rail">
+      <button type="button" class="rail-btn upvote-btn" data-needs-api data-like-slug="open-flow-self-hosted-agent-automation" aria-label="赞同">
+        <span class="up-tri" aria-hidden="true">▲</span>
+        <span class="like-num">0</span>
+      </button>
+      <button type="button" class="rail-btn save-btn" data-save-slug="open-flow-self-hosted-agent-automation" aria-pressed="false" aria-label="收藏">
+        <span class="save-ico"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></span>
+        <span class="save-lbl">收藏</span>
+      </button>
+    </div>
+  </article></div>
+           </section>
+    </main>
+  </div>
+  
+  <div class="sponsor-bar" id="sponsorBar" role="region" aria-label="全球榜单与品牌赞助">
+    <span class="sp-label">SPONSORS</span>
+    <div class="sp-track">
+      <a class="sp-item" href="/agent-cases/new/"><span class="sp-chip">NEW</span><strong>最近上新：</strong><span>2026-12-12 新增 20 条实战案例</span></a>
+      <a class="sp-item" href="/agent-cases/collection/money-making/"><span class="sp-chip">TOP</span><strong>全球可赚钱玩法：</strong><span>已检验 273 条一手变现案例</span></a>
+      <button type="button" class="sp-item" data-needs-api data-open-submit><span class="sp-chip is-dashed">+</span><span>虚位以待：品牌赞助与工具推荐招租</span></button>
+    </div>
+    <button type="button" class="sp-close" id="sponsorClose" aria-label="收起底部栏">✕</button>
+  </div>
+  
+  <div class="modal-backdrop" id="caseModal" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-sheet">
+      <div class="modal-head">
+        <div class="modal-badges" id="modalBadges"></div>
+        <button type="button" class="modal-close" data-close-modal aria-label="关闭弹窗">✕</button>
+      </div>
+      <h2 class="modal-title" id="modalTitle"></h2>
+      <p class="modal-summary" id="modalSummary"></p>
+
+      <div class="modal-prose">
+        <div class="prose-item is-money-accent">
+          <h4 id="modalMoneyHead"></h4>
+          <p id="modalMoneyText"></p>
+        </div>
+        <div class="prose-item">
+          <h4>他们怎么做的 · WHAT THEY DID</h4>
+          <p id="modalDid"></p>
+        </div>
+        <div class="prose-item">
+          <h4>实测效果与反响 · HOW IT WENT</h4>
+          <p id="modalWent"></p>
+        </div>
+        <div class="prose-item">
+          <h4>检验避坑提醒 · WORTH KNOWING</h4>
+          <p id="modalWorth"></p>
+        </div>
+      </div>
+
+      <div class="prompt-card">
+        <div class="prompt-head">
+          <span class="prompt-title">亲自试试 · 可直接复制的中文实操指令</span>
+          <button type="button" class="row-btn" data-copy-prompt>复制指令</button>
+        </div>
+        <pre class="prompt-code" id="modalPrompt"></pre>
+      </div>
+
+      <div class="modal-foot">
+        <div class="modal-links">
+          <a class="btn-solid-sm" id="modalSourceLink" href="#" target="_blank" rel="noopener noreferrer">阅读全球原帖 ↗</a>
+          <a class="row-btn" id="modalDetailLink" href="#">打开独立详情页</a>
+        </div>
+        <div class="modal-right-btns">
+          <button type="button" class="row-btn" data-needs-api id="modalLikeBtn">▲ <span class="like-num">0</span></button>
+          <button type="button" class="row-btn" id="modalSaveBtn"><span class="save-lbl">收藏</span></button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="subscribeModal" hidden role="dialog" aria-modal="true" aria-labelledby="subModalTitle">
+    <div class="modal-sheet modal-sm">
+      <div class="modal-head">
+        <h2 class="modal-title" id="subModalTitle">每天早上收 5 条全球新案例</h2>
+        <button type="button" class="modal-close" data-close-modal aria-label="关闭">✕</button>
+      </div>
+      <p class="modal-summary">挑出全球真实玩家跑通的新玩法与赚钱路径，直给原帖与同款指令，无广告推送。</p>
+      <form id="subscribeForm" class="stack-form">
+        <label>接收邮箱<input type="email" name="email" required placeholder="you@example.com" /></label>
+        <button type="submit" class="btn-solid-full">免费订阅早报</button>
+        <p class="form-msg" id="subscribeMsg" role="status"></p>
+      </form>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="submitModal" hidden role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+    <div class="modal-sheet modal-sm">
+      <div class="modal-head">
+        <h2 class="modal-title" id="submitTitle">提交全球真实案例 / 品牌赞助</h2>
+        <button type="button" class="modal-close" data-close-modal aria-label="关闭">✕</button>
+      </div>
+      <form id="submitForm" class="stack-form">
+        <label>案例标题或项目名<input type="text" name="title" required maxlength="100" placeholder="例如：用 Claude Code 自动处理供应商发票" /></label>
+        <label>真实原帖链接（GitHub / HN / 官网）<input type="url" name="url" required placeholder="https://github.com/..." /></label>
+        <label>怎么玩 / 怎么赚钱 / 合作说明<textarea name="note" rows="3" required maxlength="600" placeholder="简述核心步骤、实测收益或赞助合作需求"></textarea></label>
+        <button type="submit" class="btn-solid-full">提交入待审池</button>
+        <p class="form-msg" id="submitMsg" role="status"></p>
+      </form>
+    </div>
+  </div>
+  <div class="toast" id="toast" hidden role="status" aria-live="polite"></div>
+  <script src="/agent-cases/assets/app.js?v=6d86c63f" defer></script>
+</body>
+</html>

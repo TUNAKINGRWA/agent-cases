@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Meta Muse 实战案例 — Agent实战案例库</title>
+  <meta name="description" content="Meta Muse 实战案例 — 使用 Meta Muse 跑通的全球真实 AI 智能体实战案例" />
+  <link rel="canonical" href="https://tunakingrwa.github.io/agent-cases/agent/meta-muse/" />
+  <link rel="alternate" type="application/rss+xml" title="Agent实战案例库" href="/agent-cases/feed.xml" />
+  <script>(function(){try{var t=localStorage.getItem('agentcases_theme');if(t==='dark'||t==='light'){document.documentElement.dataset.theme=t;}}catch(e){}})();</script>
+  <link rel="stylesheet" href="/agent-cases/assets/app.css?v=6d86c63f" />
+</head>
+<body>
+  <header class="mobile-bar">
+    <button type="button" class="menu-btn" id="drawerOpen" aria-label="打开目录">☰ 目录</button>
+    <a class="mobile-brand" href="/agent-cases/"><svg class="pixel-logo" width="20" height="20" viewBox="0 0 39 39" fill="none" aria-hidden="true"><rect x="8" y="0" width="7" height="7" rx="1.5" fill="var(--ink)" /><rect x="16" y="0" width="7" height="7" rx="1.5" fill="var(--ink)" /><rect x="24" y="0" width="7" height="7" rx="1.5" fill="var(--ink)" /><rect x="0" y="8" width="7" height="7" rx="1.5" fill="var(--ink)" /><rect x="32" y="8" width="7" height="7" rx="1.5" fill="var(--ink)" /><rect x="0" y="16" width="7" height="7" rx="1.5" fill="var(--ink)" /><rect x="8" y="16" width="7" height="7" rx="1.5" fill="var(--blue)" /><rect x="16" y="16" width="7" height="7" rx="1.5" fill="var(--blue)" /><rect x="24" y="16" width="7" height="7" rx="1.5" fill="var(--blue)" /><rect x="32" y="16" width="7" height="7" rx="1.5" fill="var(--ink)" /><rect x="0" y="24" width="7" height="7" rx="1.5" fill="var(--ink)" /><rect x="32" y="24" width="7" height="7" rx="1.5" fill="var(--ink)" /><rect x="0" y="32" width="7" height="7" rx="1.5" fill="var(--ink)" /><rect x="32" y="32" width="7" height="7" rx="1.5" fill="var(--ink)" /></svg><span>Agent实战案例库</span></a>
+    <div class="mobile-right">
+      <button type="button" class="theme-btn is-xs" data-toggle-theme aria-label="切换主题"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg></button>
+      <a class="mobile-new" href="/agent-cases/new/">上新 20</a>
+    </div>
+  </header>
+
+  <div class="paper-shell">
+    <div class="dir-layout">
+      
+  <aside class="sidebar" id="sidebar" aria-label="案例库导航">
+    <div class="sb-top">
+      <div class="sb-logo-row">
+        <a class="sb-logo-link" href="/agent-cases/" aria-label="Agent实战案例库 首页"><svg class="pixel-logo" width="42" height="42" viewBox="0 0 39 39" fill="none" aria-hidden="true"><rect x="8" y="0" width="7" height="7" rx="1.5" fill="var(--ink)" /><rect x="16" y="0" width="7" height="7" rx="1.5" fill="var(--ink)" /><rect x="24" y="0" width="7" height="7" rx="1.5" fill="var(--ink)" /><rect x="0" y="8" width="7" height="7" rx="1.5" fill="var(--ink)" /><rect x="32" y="8" width="7" height="7" rx="1.5" fill="var(--ink)" /><rect x="0" y="16" width="7" height="7" rx="1.5" fill="var(--ink)" /><rect x="8" y="16" width="7" height="7" rx="1.5" fill="var(--blue)" /><rect x="16" y="16" width="7" height="7" rx="1.5" fill="var(--blue)" /><rect x="24" y="16" width="7" height="7" rx="1.5" fill="var(--blue)" /><rect x="32" y="16" width="7" height="7" rx="1.5" fill="var(--ink)" /><rect x="0" y="24" width="7" height="7" rx="1.5" fill="var(--ink)" /><rect x="32" y="24" width="7" height="7" rx="1.5" fill="var(--ink)" /><rect x="0" y="32" width="7" height="7" rx="1.5" fill="var(--ink)" /><rect x="32" y="32" width="7" height="7" rx="1.5" fill="var(--ink)" /></svg></a>
+        <button type="button" class="drawer-close" id="drawerClose" aria-label="关闭目录">✕</button>
+      </div>
+      <div class="sb-brand-row">
+        <a class="sb-brand-name" href="/agent-cases/">Agent实战案例库</a>
+        <button type="button" class="theme-btn" data-toggle-theme aria-label="切换浅色或深色主题" title="切换深浅主题"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg></button>
+      </div>
+      <p class="sb-tagline">每天扫描全球真实玩家的 AI 智能体玩法，经过检验、可赚钱、拿来就能照抄。</p>
+
+      <div class="sb-ctas" data-needs-api>
+        <button type="button" class="btn-solid-full" data-open-subscribe>每天早上收 5 条新案例</button>
+        <button type="button" class="btn-outline-full" data-open-submit>提交一个实战案例</button>
+      </div>
+
+      <a class="sb-new-pill " href="/agent-cases/new/">
+        <span class="sb-new-left"><span class="sb-dot" aria-hidden="true"></span><span>最近上新 12-12</span></span>
+        <span class="sb-new-num">20</span>
+      </a>
+    </div>
+
+    <div class="sb-section">
+      <div class="sb-sec-head">
+        <span class="sb-sec-title">AGENTS · 全球工具</span>
+        <a class="sb-sec-link" href="/agent-cases/agents/">全部工具</a>
+      </div>
+      <nav class="sb-list">
+        <a class="sb-item" href="/agent-cases/agent/claude-code/"><span class="agent-badge is-sm" style="background:#9575f5;color:#111827;" aria-hidden="true">CC</span><span class="sb-label">Claude Code</span><span class="sb-count">168</span></a>
+<a class="sb-item" href="/agent-cases/agent/other-custom/"><span class="agent-badge is-sm is-dashed" style="" aria-hidden="true">⋯</span><span class="sb-label">开源 / 自研框架</span><span class="sb-count">158</span></a>
+<a class="sb-item" href="/agent-cases/agent/claude/"><span class="agent-badge is-sm" style="background:#c4b5fd;color:#2e1065;" aria-hidden="true">CL</span><span class="sb-label">Claude</span><span class="sb-count">128</span></a>
+<a class="sb-item" href="/agent-cases/agent/codex/"><span class="agent-badge is-sm" style="background:#3ecbb3;color:#063b33;" aria-hidden="true">CX</span><span class="sb-label">Codex</span><span class="sb-count">83</span></a>
+<a class="sb-item" href="/agent-cases/agent/chatgpt/"><span class="agent-badge is-sm" style="background:#3db88a;color:#111827;" aria-hidden="true">GP</span><span class="sb-label">ChatGPT</span><span class="sb-count">67</span></a>
+<a class="sb-item" href="/agent-cases/agent/cursor/"><span class="agent-badge is-sm is-bordered" style="background:#e5e7eb;color:#111827;" aria-hidden="true">CR</span><span class="sb-label">Cursor</span><span class="sb-count">53</span></a>
+<a class="sb-item" href="/agent-cases/agent/browser-use/"><span class="agent-badge is-sm" style="background:#a3e635;color:#1a2e05;" aria-hidden="true">BU</span><span class="sb-label">Browser Use</span><span class="sb-count">38</span></a>
+<a class="sb-item" href="/agent-cases/agent/n8n/"><span class="agent-badge is-sm" style="background:#f06378;color:#111827;" aria-hidden="true">N8</span><span class="sb-label">n8n</span><span class="sb-count">25</span></a>
+<a class="sb-item" href="/agent-cases/agent/gemini/"><span class="agent-badge is-sm" style="background:#60a5fa;color:#0f172a;" aria-hidden="true">GM</span><span class="sb-label">Gemini</span><span class="sb-count">20</span></a>
+        <div class="extra-agents" id="extraAgents">
+          <a class="sb-item" href="/agent-cases/agent/openclaw/"><span class="agent-badge is-sm" style="background:#ef6a5b;color:#111827;" aria-hidden="true">OC</span><span class="sb-label">OpenClaw</span><span class="sb-count">19</span></a>
+<a class="sb-item" href="/agent-cases/agent/langgraph/"><span class="agent-badge is-sm" style="background:#4ade80;color:#052e16;" aria-hidden="true">LG</span><span class="sb-label">LangGraph</span><span class="sb-count">8</span></a>
+<a class="sb-item" href="/agent-cases/agent/devin/"><span class="agent-badge is-sm" style="background:#34b89a;color:#111827;" aria-hidden="true">DE</span><span class="sb-label">Devin</span><span class="sb-count">4</span></a>
+<a class="sb-item" href="/agent-cases/agent/hermes-agent/"><span class="agent-badge is-sm" style="background:#f4cf5d;color:#422006;" aria-hidden="true">HA</span><span class="sb-label">Hermes Agent</span><span class="sb-count">4</span></a>
+<a class="sb-item" href="/agent-cases/agent/chatgpt-agent/"><span class="agent-badge is-sm" style="background:#57c278;color:#052e16;" aria-hidden="true">CA</span><span class="sb-label">ChatGPT Agent</span><span class="sb-count">2</span></a>
+<a class="sb-item" href="/agent-cases/agent/claude-cowork/"><span class="agent-badge is-sm" style="background:#d870a7;color:#111827;" aria-hidden="true">CW</span><span class="sb-label">Claude Cowork</span><span class="sb-count">2</span></a>
+<a class="sb-item" href="/agent-cases/agent/crewai/"><span class="agent-badge is-sm" style="background:#fb7185;color:#111827;" aria-hidden="true">CI</span><span class="sb-label">CrewAI</span><span class="sb-count">2</span></a>
+<a class="sb-item" href="/agent-cases/agent/lovable/"><span class="agent-badge is-sm" style="background:#f472b6;color:#111827;" aria-hidden="true">LV</span><span class="sb-label">Lovable</span><span class="sb-count">2</span></a>
+<a class="sb-item" href="/agent-cases/agent/make/"><span class="agent-badge is-sm" style="background:#c084fc;color:#111827;" aria-hidden="true">MK</span><span class="sb-label">Make</span><span class="sb-count">2</span></a>
+<a class="sb-item" href="/agent-cases/agent/v0/"><span class="agent-badge is-sm is-bordered" style="background:#18181b;color:#ffffff;" aria-hidden="true">V0</span><span class="sb-label">v0</span><span class="sb-count">2</span></a>
+<a class="sb-item" href="/agent-cases/agent/autogen/"><span class="agent-badge is-sm" style="background:#818cf8;color:#111827;" aria-hidden="true">AG</span><span class="sb-label">AutoGen</span><span class="sb-count">1</span></a>
+<a class="sb-item" href="/agent-cases/agent/grok-bot/"><span class="agent-badge is-sm is-bordered" style="background:#f3f4f6;color:#111827;" aria-hidden="true">GB</span><span class="sb-label">Grok Bot</span><span class="sb-count">1</span></a>
+<a class="sb-item" href="/agent-cases/agent/manus/"><span class="agent-badge is-sm" style="background:#fb923c;color:#431407;" aria-hidden="true">MN</span><span class="sb-label">Manus</span><span class="sb-count">1</span></a>
+<a class="sb-item is-active" href="/agent-cases/agent/meta-muse/"><span class="agent-badge is-sm" style="background:#6f7bf2;color:#111827;" aria-hidden="true">MM</span><span class="sb-label">Meta Muse</span><span class="sb-count">1</span></a>
+<a class="sb-item" href="/agent-cases/agent/perplexity-comet/"><span class="agent-badge is-sm" style="background:#38bdf8;color:#082f49;" aria-hidden="true">PC</span><span class="sb-label">Perplexity Comet</span><span class="sb-count">1</span></a>
+        </div>
+      </nav>
+      <button type="button" class="expand-agents-btn" id="expandAgentsBtn" aria-expanded="true" data-total="24">收起工具列表</button>
+    </div>
+
+    <div class="sb-section">
+      <div class="sb-sec-head">
+        <span class="sb-sec-title">CATEGORIES · 全球场景</span>
+        <a class="sb-sec-link" href="/agent-cases/topics/">专题页</a>
+      </div>
+      <nav class="sb-list">
+        <a class="sb-item" href="/agent-cases/category/money/"><span class="sb-label">金融与变现</span><span class="sb-count">42</span></a>
+<a class="sb-item" href="/agent-cases/category/work-ops/"><span class="sb-label">办公与运营</span><span class="sb-count">71</span></a>
+<a class="sb-item" href="/agent-cases/category/sales-marketing/"><span class="sb-label">销售与营销</span><span class="sb-count">41</span></a>
+<a class="sb-item" href="/agent-cases/category/software-devops/"><span class="sb-label">开发与运维</span><span class="sb-count">61</span></a>
+<a class="sb-item" href="/agent-cases/category/research-knowledge/"><span class="sb-label">调研与知识</span><span class="sb-count">29</span></a>
+<a class="sb-item" href="/agent-cases/category/content-creative/"><span class="sb-label">内容与创作</span><span class="sb-count">25</span></a>
+<a class="sb-item" href="/agent-cases/category/security-science/"><span class="sb-label">安全与科研</span><span class="sb-count">22</span></a>
+<a class="sb-item" href="/agent-cases/category/life-home/"><span class="sb-label">生活与居家</span><span class="sb-count">12</span></a>
+<a class="sb-item" href="/agent-cases/category/shopping-errands/"><span class="sb-label">购物与跑腿</span><span class="sb-count">10</span></a>
+<a class="sb-item" href="/agent-cases/category/games-simulations/"><span class="sb-label">游戏与模拟</span><span class="sb-count">11</span></a>
+<a class="sb-item" href="/agent-cases/category/travel-booking/"><span class="sb-label">旅行与预订</span><span class="sb-count">1</span></a>
+      </nav>
+    </div>
+
+    <div class="sb-section">
+      <div class="sb-sec-head">
+        <span class="sb-sec-title">COLLECTIONS · 精选合集</span>
+      </div>
+      <nav class="sb-list">
+        <a class="sb-item" href="/agent-cases/collection/money-making/"><span class="sb-label">💰 可赚钱玩法</span><span class="sb-count">274</span></a>
+<a class="sb-item" href="/agent-cases/collection/ai-trading/"><span class="sb-label">AI 交易与投研</span><span class="sb-count">28</span></a>
+<a class="sb-item" href="/agent-cases/collection/jaw-dropping/"><span class="sb-label">惊艳高杠杆脑洞</span><span class="sb-count">143</span></a>
+<a class="sb-item" href="/agent-cases/collection/sales-growth/"><span class="sb-label">销售与获客增长</span><span class="sb-count">48</span></a>
+      </nav>
+    </div>
+
+    <div class="sb-foot">
+      <a href="/agent-cases/feed.xml">RSS 订阅</a>
+      <span>·</span>
+      <a href="/agent-cases/new/">每日归档</a>
+      <button type="button" class="link-btn" data-needs-api data-open-submit>赞助招租</button>
+    </div>
+  </aside>
+  <div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
+      <main class="main-col">
+        
+    <div class="main-body is-subpage">
+      <div class="filter-banner-card">
+        <div>
+          <div class="fb-kicker">AGENT DIRECTORY · 全球工具实战</div>
+          <h1 class="fb-title">Meta Muse 实战案例</h1>
+          <p class="fb-desc">使用 Meta Muse 跑通的全球真实 AI 智能体实战案例 · 共 1 条案例（其中 1 条可赚钱）。</p>
+          <div class="fb-links">
+            <a class="fb-blue-link" href="/agent-cases/agents/">查看全部 24 款工具 ↗</a>
+            <button type="button" class="pill-tab" id="localMoneyFilter" aria-pressed="false">💰 只看可赚钱 (1)</button>
+          </div>
+        </div>
+        <a class="row-btn" href="/agent-cases/">查看全部分类</a>
+      </div>
+      <div class="rows-list">
+  <article class="case-row" data-monetizable="1">
+    <div class="row-icon-col"><span class="agent-badge" style="background:#ef6a5b;color:#111827;" aria-hidden="true">OC</span></div>
+    <div class="row-body">
+      <h3 class="row-title">
+        <a href="/agent-cases/case/agentlas-os-verified-headhunting-agents/">Agentlas-OS：自带回执验收与三层猎头协作的智能体系统</a>
+        <span class="money-tag">💰 可赚钱</span>
+      </h3>
+      <p class="row-summary">吸收多家前沿代理架构的开源 OS，主打三层自主猎头寻访、带回执校验的执行闭环与作用域记忆隔离，专攻复杂长任务。</p>
+      <p class="row-money-note"><strong>变现逻辑：</strong>适合招聘猎头机构或 B2B 寻源团队搭建半自动候选人挖掘与背调流水线，用“按结果回执验收”降低人工复核时间，按成功入职或有效线索收费。</p>
+      <div class="row-meta">
+        <span class="meta-dot" style="background:#ef4444" aria-hidden="true"></span>
+        <a class="meta-agent" href="/agent-cases/agent/openclaw/">OpenClaw</a>
+        
+        <span class="meta-sep">·</span>
+        <span class="meta-heat">GitHub 1.4k★</span>
+        <span class="meta-sep">·</span>
+        <a class="meta-host" href="https://github.com/agentlas-ai/Agentlas-OS" target="_blank" rel="noopener noreferrer">github.com ↗</a>
+        <span class="meta-sep">·</span>
+        <span class="meta-date">2026-12-01</span>
+      </div>
+      <div class="row-actions">
+        <button type="button" class="row-btn" data-open-case="agentlas-os-verified-headhunting-agents">查看指令</button>
+        <button type="button" class="row-btn" data-share-slug="agentlas-os-verified-headhunting-agents">分享</button>
+        <a class="row-btn" href="https://github.com/agentlas-ai/Agentlas-OS" target="_blank" rel="noopener noreferrer">全球原帖 ↗</a>
+      </div>
+    </div>
+    <div class="row-rail">
+      <button type="button" class="rail-btn upvote-btn" data-needs-api data-like-slug="agentlas-os-verified-headhunting-agents" aria-label="赞同">
+        <span class="up-tri" aria-hidden="true">▲</span>
+        <span class="like-num">0</span>
+      </button>
+      <button type="button" class="rail-btn save-btn" data-save-slug="agentlas-os-verified-headhunting-agents" aria-pressed="false" aria-label="收藏">
+        <span class="save-ico"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></span>
+        <span class="save-lbl">收藏</span>
+      </button>
+    </div>
+  </article></div>
+    </div>
+        
+  <footer class="paper-footer">
+    <div class="pf-top">
+      <div class="pf-col">
+        <div class="pf-heading">全球高赞精选</div>
+        <div class="pf-links"><a href="/agent-cases/case/rea-ai-reverse-engineer-binaries/">REA：让智能体从软件行为一路逆向拆到原生二进制代码</a><a href="/agent-cases/case/mattpocock-real-engineer-agent-skills/">Matt Pocock 工程技能包：把资深架构师的真实工作习惯直接装进编程智能体</a><a href="/agent-cases/case/obra-superpowers-subagent-dev-workflow/">Superpowers：给编程智能体装上头脑风暴、拆任务与子代理协同开发流水线</a><a href="/agent-cases/case/ecc-agent-harness-optimizer/">31万星神级外挂ECC：给编程AI装上记忆与安全护栏</a></div>
+      </div>
+      <div class="pf-col">
+        <div class="pf-heading">订阅与合作</div>
+        <p class="pf-desc">纯净独立中文站，收录 <strong>325</strong> 条全球一手验证案例（273 条含明确变现路径），最近同步：2026-12-12。</p>
+        <div class="pf-btns">
+          <button type="button" class="row-btn" data-needs-api data-open-subscribe>订阅每日 5 条</button>
+          <button type="button" class="row-btn" data-needs-api data-open-submit>投稿 / 品牌赞助</button>
+          <a class="row-btn" href="/agent-cases/feed.xml">RSS</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+      </main>
+    </div>
+  </div>
+  
+  <div class="sponsor-bar" id="sponsorBar" role="region" aria-label="全球榜单与品牌赞助">
+    <span class="sp-label">SPONSORS</span>
+    <div class="sp-track">
+      <a class="sp-item" href="/agent-cases/new/"><span class="sp-chip">NEW</span><strong>最近上新：</strong><span>2026-12-12 新增 20 条实战案例</span></a>
+      <a class="sp-item" href="/agent-cases/collection/money-making/"><span class="sp-chip">TOP</span><strong>全球可赚钱玩法：</strong><span>已检验 273 条一手变现案例</span></a>
+      <button type="button" class="sp-item" data-needs-api data-open-submit><span class="sp-chip is-dashed">+</span><span>虚位以待：品牌赞助与工具推荐招租</span></button>
+    </div>
+    <button type="button" class="sp-close" id="sponsorClose" aria-label="收起底部栏">✕</button>
+  </div>
+  
+  <div class="modal-backdrop" id="caseModal" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-sheet">
+      <div class="modal-head">
+        <div class="modal-badges" id="modalBadges"></div>
+        <button type="button" class="modal-close" data-close-modal aria-label="关闭弹窗">✕</button>
+      </div>
+      <h2 class="modal-title" id="modalTitle"></h2>
+      <p class="modal-summary" id="modalSummary"></p>
+
+      <div class="modal-prose">
+        <div class="prose-item is-money-accent">
+          <h4 id="modalMoneyHead"></h4>
+          <p id="modalMoneyText"></p>
+        </div>
+        <div class="prose-item">
+          <h4>他们怎么做的 · WHAT THEY DID</h4>
+          <p id="modalDid"></p>
+        </div>
+        <div class="prose-item">
+          <h4>实测效果与反响 · HOW IT WENT</h4>
+          <p id="modalWent"></p>
+        </div>
+        <div class="prose-item">
+          <h4>检验避坑提醒 · WORTH KNOWING</h4>
+          <p id="modalWorth"></p>
+        </div>
+      </div>
+
+      <div class="prompt-card">
+        <div class="prompt-head">
+          <span class="prompt-title">亲自试试 · 可直接复制的中文实操指令</span>
+          <button type="button" class="row-btn" data-copy-prompt>复制指令</button>
+        </div>
+        <pre class="prompt-code" id="modalPrompt"></pre>
+      </div>
+
+      <div class="modal-foot">
+        <div class="modal-links">
+          <a class="btn-solid-sm" id="modalSourceLink" href="#" target="_blank" rel="noopener noreferrer">阅读全球原帖 ↗</a>
+          <a class="row-btn" id="modalDetailLink" href="#">打开独立详情页</a>
+        </div>
+        <div class="modal-right-btns">
+          <button type="button" class="row-btn" data-needs-api id="modalLikeBtn">▲ <span class="like-num">0</span></button>
+          <button type="button" class="row-btn" id="modalSaveBtn"><span class="save-lbl">收藏</span></button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="subscribeModal" hidden role="dialog" aria-modal="true" aria-labelledby="subModalTitle">
+    <div class="modal-sheet modal-sm">
+      <div class="modal-head">
+        <h2 class="modal-title" id="subModalTitle">每天早上收 5 条全球新案例</h2>
+        <button type="button" class="modal-close" data-close-modal aria-label="关闭">✕</button>
+      </div>
+      <p class="modal-summary">挑出全球真实玩家跑通的新玩法与赚钱路径，直给原帖与同款指令，无广告推送。</p>
+      <form id="subscribeForm" class="stack-form">
+        <label>接收邮箱<input type="email" name="email" required placeholder="you@example.com" /></label>
+        <button type="submit" class="btn-solid-full">免费订阅早报</button>
+        <p class="form-msg" id="subscribeMsg" role="status"></p>
+      </form>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="submitModal" hidden role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+    <div class="modal-sheet modal-sm">
+      <div class="modal-head">
+        <h2 class="modal-title" id="submitTitle">提交全球真实案例 / 品牌赞助</h2>
+        <button type="button" class="modal-close" data-close-modal aria-label="关闭">✕</button>
+      </div>
+      <form id="submitForm" class="stack-form">
+        <label>案例标题或项目名<input type="text" name="title" required maxlength="100" placeholder="例如：用 Claude Code 自动处理供应商发票" /></label>
+        <label>真实原帖链接（GitHub / HN / 官网）<input type="url" name="url" required placeholder="https://github.com/..." /></label>
+        <label>怎么玩 / 怎么赚钱 / 合作说明<textarea name="note" rows="3" required maxlength="600" placeholder="简述核心步骤、实测收益或赞助合作需求"></textarea></label>
+        <button type="submit" class="btn-solid-full">提交入待审池</button>
+        <p class="form-msg" id="submitMsg" role="status"></p>
+      </form>
+    </div>
+  </div>
+  <div class="toast" id="toast" hidden role="status" aria-live="polite"></div>
+  
+  <script src="/agent-cases/assets/app.js?v=6d86c63f" defer></script>
+</body>
+</html>

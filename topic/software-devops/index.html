@@ -1,0 +1,2574 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>开发与运维 · 全球实战专题 — Agent实战案例库</title>
+  <meta name="description" content="开发与运维 · 全球实战专题 — 代码代理、自动排障、测试部署与底层工程提效" />
+  <link rel="canonical" href="https://tunakingrwa.github.io/agent-cases/category/software-devops/" />
+  <link rel="alternate" type="application/rss+xml" title="Agent实战案例库" href="/agent-cases/feed.xml" />
+  <script>(function(){try{var t=localStorage.getItem('agentcases_theme');if(t==='dark'||t==='light'){document.documentElement.dataset.theme=t;}}catch(e){}})();</script>
+  <link rel="stylesheet" href="/agent-cases/assets/app.css?v=6d86c63f" />
+</head>
+<body>
+  <header class="mobile-bar">
+    <button type="button" class="menu-btn" id="drawerOpen" aria-label="打开目录">☰ 目录</button>
+    <a class="mobile-brand" href="/agent-cases/"><svg class="pixel-logo" width="20" height="20" viewBox="0 0 39 39" fill="none" aria-hidden="true"><rect x="8" y="0" width="7" height="7" rx="1.5" fill="var(--ink)" /><rect x="16" y="0" width="7" height="7" rx="1.5" fill="var(--ink)" /><rect x="24" y="0" width="7" height="7" rx="1.5" fill="var(--ink)" /><rect x="0" y="8" width="7" height="7" rx="1.5" fill="var(--ink)" /><rect x="32" y="8" width="7" height="7" rx="1.5" fill="var(--ink)" /><rect x="0" y="16" width="7" height="7" rx="1.5" fill="var(--ink)" /><rect x="8" y="16" width="7" height="7" rx="1.5" fill="var(--blue)" /><rect x="16" y="16" width="7" height="7" rx="1.5" fill="var(--blue)" /><rect x="24" y="16" width="7" height="7" rx="1.5" fill="var(--blue)" /><rect x="32" y="16" width="7" height="7" rx="1.5" fill="var(--ink)" /><rect x="0" y="24" width="7" height="7" rx="1.5" fill="var(--ink)" /><rect x="32" y="24" width="7" height="7" rx="1.5" fill="var(--ink)" /><rect x="0" y="32" width="7" height="7" rx="1.5" fill="var(--ink)" /><rect x="32" y="32" width="7" height="7" rx="1.5" fill="var(--ink)" /></svg><span>Agent实战案例库</span></a>
+    <div class="mobile-right">
+      <button type="button" class="theme-btn is-xs" data-toggle-theme aria-label="切换主题"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg></button>
+      <a class="mobile-new" href="/agent-cases/new/">上新 20</a>
+    </div>
+  </header>
+
+  <div class="paper-shell">
+    <div class="dir-layout">
+      
+  <aside class="sidebar" id="sidebar" aria-label="案例库导航">
+    <div class="sb-top">
+      <div class="sb-logo-row">
+        <a class="sb-logo-link" href="/agent-cases/" aria-label="Agent实战案例库 首页"><svg class="pixel-logo" width="42" height="42" viewBox="0 0 39 39" fill="none" aria-hidden="true"><rect x="8" y="0" width="7" height="7" rx="1.5" fill="var(--ink)" /><rect x="16" y="0" width="7" height="7" rx="1.5" fill="var(--ink)" /><rect x="24" y="0" width="7" height="7" rx="1.5" fill="var(--ink)" /><rect x="0" y="8" width="7" height="7" rx="1.5" fill="var(--ink)" /><rect x="32" y="8" width="7" height="7" rx="1.5" fill="var(--ink)" /><rect x="0" y="16" width="7" height="7" rx="1.5" fill="var(--ink)" /><rect x="8" y="16" width="7" height="7" rx="1.5" fill="var(--blue)" /><rect x="16" y="16" width="7" height="7" rx="1.5" fill="var(--blue)" /><rect x="24" y="16" width="7" height="7" rx="1.5" fill="var(--blue)" /><rect x="32" y="16" width="7" height="7" rx="1.5" fill="var(--ink)" /><rect x="0" y="24" width="7" height="7" rx="1.5" fill="var(--ink)" /><rect x="32" y="24" width="7" height="7" rx="1.5" fill="var(--ink)" /><rect x="0" y="32" width="7" height="7" rx="1.5" fill="var(--ink)" /><rect x="32" y="32" width="7" height="7" rx="1.5" fill="var(--ink)" /></svg></a>
+        <button type="button" class="drawer-close" id="drawerClose" aria-label="关闭目录">✕</button>
+      </div>
+      <div class="sb-brand-row">
+        <a class="sb-brand-name" href="/agent-cases/">Agent实战案例库</a>
+        <button type="button" class="theme-btn" data-toggle-theme aria-label="切换浅色或深色主题" title="切换深浅主题"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg></button>
+      </div>
+      <p class="sb-tagline">每天扫描全球真实玩家的 AI 智能体玩法，经过检验、可赚钱、拿来就能照抄。</p>
+
+      <div class="sb-ctas" data-needs-api>
+        <button type="button" class="btn-solid-full" data-open-subscribe>每天早上收 5 条新案例</button>
+        <button type="button" class="btn-outline-full" data-open-submit>提交一个实战案例</button>
+      </div>
+
+      <a class="sb-new-pill " href="/agent-cases/new/">
+        <span class="sb-new-left"><span class="sb-dot" aria-hidden="true"></span><span>最近上新 12-12</span></span>
+        <span class="sb-new-num">20</span>
+      </a>
+    </div>
+
+    <div class="sb-section">
+      <div class="sb-sec-head">
+        <span class="sb-sec-title">AGENTS · 全球工具</span>
+        <a class="sb-sec-link" href="/agent-cases/agents/">全部工具</a>
+      </div>
+      <nav class="sb-list">
+        <a class="sb-item" href="/agent-cases/agent/claude-code/"><span class="agent-badge is-sm" style="background:#9575f5;color:#111827;" aria-hidden="true">CC</span><span class="sb-label">Claude Code</span><span class="sb-count">168</span></a>
+<a class="sb-item" href="/agent-cases/agent/other-custom/"><span class="agent-badge is-sm is-dashed" style="" aria-hidden="true">⋯</span><span class="sb-label">开源 / 自研框架</span><span class="sb-count">158</span></a>
+<a class="sb-item" href="/agent-cases/agent/claude/"><span class="agent-badge is-sm" style="background:#c4b5fd;color:#2e1065;" aria-hidden="true">CL</span><span class="sb-label">Claude</span><span class="sb-count">128</span></a>
+<a class="sb-item" href="/agent-cases/agent/codex/"><span class="agent-badge is-sm" style="background:#3ecbb3;color:#063b33;" aria-hidden="true">CX</span><span class="sb-label">Codex</span><span class="sb-count">83</span></a>
+<a class="sb-item" href="/agent-cases/agent/chatgpt/"><span class="agent-badge is-sm" style="background:#3db88a;color:#111827;" aria-hidden="true">GP</span><span class="sb-label">ChatGPT</span><span class="sb-count">67</span></a>
+<a class="sb-item" href="/agent-cases/agent/cursor/"><span class="agent-badge is-sm is-bordered" style="background:#e5e7eb;color:#111827;" aria-hidden="true">CR</span><span class="sb-label">Cursor</span><span class="sb-count">53</span></a>
+<a class="sb-item" href="/agent-cases/agent/browser-use/"><span class="agent-badge is-sm" style="background:#a3e635;color:#1a2e05;" aria-hidden="true">BU</span><span class="sb-label">Browser Use</span><span class="sb-count">38</span></a>
+<a class="sb-item" href="/agent-cases/agent/n8n/"><span class="agent-badge is-sm" style="background:#f06378;color:#111827;" aria-hidden="true">N8</span><span class="sb-label">n8n</span><span class="sb-count">25</span></a>
+<a class="sb-item" href="/agent-cases/agent/gemini/"><span class="agent-badge is-sm" style="background:#60a5fa;color:#0f172a;" aria-hidden="true">GM</span><span class="sb-label">Gemini</span><span class="sb-count">20</span></a>
+        <div class="extra-agents" id="extraAgents" hidden>
+          <a class="sb-item" href="/agent-cases/agent/openclaw/"><span class="agent-badge is-sm" style="background:#ef6a5b;color:#111827;" aria-hidden="true">OC</span><span class="sb-label">OpenClaw</span><span class="sb-count">19</span></a>
+<a class="sb-item" href="/agent-cases/agent/langgraph/"><span class="agent-badge is-sm" style="background:#4ade80;color:#052e16;" aria-hidden="true">LG</span><span class="sb-label">LangGraph</span><span class="sb-count">8</span></a>
+<a class="sb-item" href="/agent-cases/agent/devin/"><span class="agent-badge is-sm" style="background:#34b89a;color:#111827;" aria-hidden="true">DE</span><span class="sb-label">Devin</span><span class="sb-count">4</span></a>
+<a class="sb-item" href="/agent-cases/agent/hermes-agent/"><span class="agent-badge is-sm" style="background:#f4cf5d;color:#422006;" aria-hidden="true">HA</span><span class="sb-label">Hermes Agent</span><span class="sb-count">4</span></a>
+<a class="sb-item" href="/agent-cases/agent/chatgpt-agent/"><span class="agent-badge is-sm" style="background:#57c278;color:#052e16;" aria-hidden="true">CA</span><span class="sb-label">ChatGPT Agent</span><span class="sb-count">2</span></a>
+<a class="sb-item" href="/agent-cases/agent/claude-cowork/"><span class="agent-badge is-sm" style="background:#d870a7;color:#111827;" aria-hidden="true">CW</span><span class="sb-label">Claude Cowork</span><span class="sb-count">2</span></a>
+<a class="sb-item" href="/agent-cases/agent/crewai/"><span class="agent-badge is-sm" style="background:#fb7185;color:#111827;" aria-hidden="true">CI</span><span class="sb-label">CrewAI</span><span class="sb-count">2</span></a>
+<a class="sb-item" href="/agent-cases/agent/lovable/"><span class="agent-badge is-sm" style="background:#f472b6;color:#111827;" aria-hidden="true">LV</span><span class="sb-label">Lovable</span><span class="sb-count">2</span></a>
+<a class="sb-item" href="/agent-cases/agent/make/"><span class="agent-badge is-sm" style="background:#c084fc;color:#111827;" aria-hidden="true">MK</span><span class="sb-label">Make</span><span class="sb-count">2</span></a>
+<a class="sb-item" href="/agent-cases/agent/v0/"><span class="agent-badge is-sm is-bordered" style="background:#18181b;color:#ffffff;" aria-hidden="true">V0</span><span class="sb-label">v0</span><span class="sb-count">2</span></a>
+<a class="sb-item" href="/agent-cases/agent/autogen/"><span class="agent-badge is-sm" style="background:#818cf8;color:#111827;" aria-hidden="true">AG</span><span class="sb-label">AutoGen</span><span class="sb-count">1</span></a>
+<a class="sb-item" href="/agent-cases/agent/grok-bot/"><span class="agent-badge is-sm is-bordered" style="background:#f3f4f6;color:#111827;" aria-hidden="true">GB</span><span class="sb-label">Grok Bot</span><span class="sb-count">1</span></a>
+<a class="sb-item" href="/agent-cases/agent/manus/"><span class="agent-badge is-sm" style="background:#fb923c;color:#431407;" aria-hidden="true">MN</span><span class="sb-label">Manus</span><span class="sb-count">1</span></a>
+<a class="sb-item" href="/agent-cases/agent/meta-muse/"><span class="agent-badge is-sm" style="background:#6f7bf2;color:#111827;" aria-hidden="true">MM</span><span class="sb-label">Meta Muse</span><span class="sb-count">1</span></a>
+<a class="sb-item" href="/agent-cases/agent/perplexity-comet/"><span class="agent-badge is-sm" style="background:#38bdf8;color:#082f49;" aria-hidden="true">PC</span><span class="sb-label">Perplexity Comet</span><span class="sb-count">1</span></a>
+        </div>
+      </nav>
+      <button type="button" class="expand-agents-btn" id="expandAgentsBtn" aria-expanded="false" data-total="24">展开全部 24 款工具</button>
+    </div>
+
+    <div class="sb-section">
+      <div class="sb-sec-head">
+        <span class="sb-sec-title">CATEGORIES · 全球场景</span>
+        <a class="sb-sec-link" href="/agent-cases/topics/">专题页</a>
+      </div>
+      <nav class="sb-list">
+        <a class="sb-item" href="/agent-cases/category/money/"><span class="sb-label">金融与变现</span><span class="sb-count">42</span></a>
+<a class="sb-item" href="/agent-cases/category/work-ops/"><span class="sb-label">办公与运营</span><span class="sb-count">71</span></a>
+<a class="sb-item" href="/agent-cases/category/sales-marketing/"><span class="sb-label">销售与营销</span><span class="sb-count">41</span></a>
+<a class="sb-item is-active" href="/agent-cases/category/software-devops/"><span class="sb-label">开发与运维</span><span class="sb-count">61</span></a>
+<a class="sb-item" href="/agent-cases/category/research-knowledge/"><span class="sb-label">调研与知识</span><span class="sb-count">29</span></a>
+<a class="sb-item" href="/agent-cases/category/content-creative/"><span class="sb-label">内容与创作</span><span class="sb-count">25</span></a>
+<a class="sb-item" href="/agent-cases/category/security-science/"><span class="sb-label">安全与科研</span><span class="sb-count">22</span></a>
+<a class="sb-item" href="/agent-cases/category/life-home/"><span class="sb-label">生活与居家</span><span class="sb-count">12</span></a>
+<a class="sb-item" href="/agent-cases/category/shopping-errands/"><span class="sb-label">购物与跑腿</span><span class="sb-count">10</span></a>
+<a class="sb-item" href="/agent-cases/category/games-simulations/"><span class="sb-label">游戏与模拟</span><span class="sb-count">11</span></a>
+<a class="sb-item" href="/agent-cases/category/travel-booking/"><span class="sb-label">旅行与预订</span><span class="sb-count">1</span></a>
+      </nav>
+    </div>
+
+    <div class="sb-section">
+      <div class="sb-sec-head">
+        <span class="sb-sec-title">COLLECTIONS · 精选合集</span>
+      </div>
+      <nav class="sb-list">
+        <a class="sb-item" href="/agent-cases/collection/money-making/"><span class="sb-label">💰 可赚钱玩法</span><span class="sb-count">274</span></a>
+<a class="sb-item" href="/agent-cases/collection/ai-trading/"><span class="sb-label">AI 交易与投研</span><span class="sb-count">28</span></a>
+<a class="sb-item" href="/agent-cases/collection/jaw-dropping/"><span class="sb-label">惊艳高杠杆脑洞</span><span class="sb-count">143</span></a>
+<a class="sb-item" href="/agent-cases/collection/sales-growth/"><span class="sb-label">销售与获客增长</span><span class="sb-count">48</span></a>
+      </nav>
+    </div>
+
+    <div class="sb-foot">
+      <a href="/agent-cases/feed.xml">RSS 订阅</a>
+      <span>·</span>
+      <a href="/agent-cases/new/">每日归档</a>
+      <button type="button" class="link-btn" data-needs-api data-open-submit>赞助招租</button>
+    </div>
+  </aside>
+  <div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
+      <main class="main-col">
+        
+    <div class="main-body is-subpage">
+      <div class="filter-banner-card">
+        <div>
+          <div class="fb-kicker">TOPIC PAGE · 04 Software &amp; DevOps</div>
+          <h1 class="fb-title">开发与运维 · 全球实战专题</h1>
+          <p class="fb-desc">代码代理、自动排障、测试部署与底层工程提效 · 共 61 条案例（其中 47 条可赚钱）。</p>
+          <div class="fb-links">
+            <a class="fb-blue-link" href="/agent-cases/category/software-devops/">返回 开发与运维 分类列表 ↗</a>
+            <button type="button" class="pill-tab" id="localMoneyFilter" aria-pressed="false">💰 只看可赚钱 (47)</button>
+          </div>
+        </div>
+        <a class="row-btn" href="/agent-cases/">查看全部分类</a>
+      </div>
+      <div class="rows-list">
+  <article class="case-row" data-monetizable="1">
+    <div class="row-icon-col"><span class="agent-badge is-dashed" style="" aria-hidden="true">⋯</span></div>
+    <div class="row-body">
+      <h3 class="row-title">
+        <a href="/agent-cases/case/pi-unified-agent-loop-coding-cli/">Pi Agent Toolkit：把统一模型接口、代理循环与终端编程打包成轻量工具箱</a>
+        <span class="money-tag">💰 可赚钱</span>
+      </h3>
+      <p class="row-summary">12.6 万星 TypeScript 智能体基础套件，内置统一大模型调用层、代理执行循环、终端界面与编程 CLI。</p>
+      <p class="row-money-note"><strong>变现逻辑：</strong>独立开发者与工具创业者可直接复用它的统一接口与终端代理循环底座，几天内包装出面向特定行业的垂直 CLI 助手或付费桌面开发工具。</p>
+      <div class="row-meta">
+        <span class="meta-dot" style="background:#9ca3af" aria-hidden="true"></span>
+        <a class="meta-agent" href="/agent-cases/agent/other-custom/">开源 / 自研框架</a>
+        <span class="meta-new">New</span>
+        <span class="meta-sep">·</span>
+        <span class="meta-heat">GitHub 126.8k★</span>
+        <span class="meta-sep">·</span>
+        <a class="meta-host" href="https://github.com/earendil-works/pi" target="_blank" rel="noopener noreferrer">github.com ↗</a>
+        <span class="meta-sep">·</span>
+        <span class="meta-date">2026-12-12</span>
+      </div>
+      <div class="row-actions">
+        <button type="button" class="row-btn" data-open-case="pi-unified-agent-loop-coding-cli">查看指令</button>
+        <button type="button" class="row-btn" data-share-slug="pi-unified-agent-loop-coding-cli">分享</button>
+        <a class="row-btn" href="https://github.com/earendil-works/pi" target="_blank" rel="noopener noreferrer">全球原帖 ↗</a>
+      </div>
+    </div>
+    <div class="row-rail">
+      <button type="button" class="rail-btn upvote-btn" data-needs-api data-like-slug="pi-unified-agent-loop-coding-cli" aria-label="赞同">
+        <span class="up-tri" aria-hidden="true">▲</span>
+        <span class="like-num">0</span>
+      </button>
+      <button type="button" class="rail-btn save-btn" data-save-slug="pi-unified-agent-loop-coding-cli" aria-pressed="false" aria-label="收藏">
+        <span class="save-ico"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></span>
+        <span class="save-lbl">收藏</span>
+      </button>
+    </div>
+  </article>
+
+  <article class="case-row" data-monetizable="1">
+    <div class="row-icon-col"><span class="agent-badge" style="background:#9575f5;color:#111827;" aria-hidden="true">CC</span></div>
+    <div class="row-body">
+      <h3 class="row-title">
+        <a href="/agent-cases/case/modern-web-guidance-for-coding-agents/">Modern Web Guidance：教编程智能体告别陈旧前端套路，改用现代浏览器原生能力</a>
+        <span class="money-tag">💰 可赚钱</span>
+      </h3>
+      <p class="row-summary">Hacker News 449 赞热议开源指南，提供专喂给编程智能体的规则集，让代理用原生弹窗与现代 CSS 替代臃肿 JS。</p>
+      <p class="row-money-note"><strong>变现逻辑：</strong>独立站开发者与前端接单团队把这份规则塞进项目规范后，生成页面的体积与加载速度大幅提升，显著提高落地页转化率并省去后期重构成本。</p>
+      <div class="row-meta">
+        <span class="meta-dot" style="background:#8b5cf6" aria-hidden="true"></span>
+        <a class="meta-agent" href="/agent-cases/agent/claude-code/">Claude Code</a>
+        <span class="meta-new">New</span>
+        <span class="meta-sep">·</span>
+        <span class="meta-heat">HN 449 赞 · 146 评论</span>
+        <span class="meta-sep">·</span>
+        <a class="meta-host" href="https://news.ycombinator.com/item?id=50443812" target="_blank" rel="noopener noreferrer">news.ycombinator.com ↗</a>
+        <span class="meta-sep">·</span>
+        <span class="meta-date">2026-12-12</span>
+      </div>
+      <div class="row-actions">
+        <button type="button" class="row-btn" data-open-case="modern-web-guidance-for-coding-agents">查看指令</button>
+        <button type="button" class="row-btn" data-share-slug="modern-web-guidance-for-coding-agents">分享</button>
+        <a class="row-btn" href="https://news.ycombinator.com/item?id=50443812" target="_blank" rel="noopener noreferrer">全球原帖 ↗</a>
+      </div>
+    </div>
+    <div class="row-rail">
+      <button type="button" class="rail-btn upvote-btn" data-needs-api data-like-slug="modern-web-guidance-for-coding-agents" aria-label="赞同">
+        <span class="up-tri" aria-hidden="true">▲</span>
+        <span class="like-num">0</span>
+      </button>
+      <button type="button" class="rail-btn save-btn" data-save-slug="modern-web-guidance-for-coding-agents" aria-pressed="false" aria-label="收藏">
+        <span class="save-ico"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></span>
+        <span class="save-lbl">收藏</span>
+      </button>
+    </div>
+  </article>
+
+  <article class="case-row" data-monetizable="1">
+    <div class="row-icon-col"><span class="agent-badge" style="background:#9575f5;color:#111827;" aria-hidden="true">CC</span></div>
+    <div class="row-body">
+      <h3 class="row-title">
+        <a href="/agent-cases/case/claude-night-market-23-engineering-plugins/">Claude Night Market：23 款硬核工程插件包，强制测试驱动并自动拦截水货代码</a>
+        <span class="money-tag">💰 可赚钱</span>
+      </h3>
+      <p class="row-summary">358 星工程化插件集合，内置 TDD 测试门禁钩子、PR 流程规范、AI 废话检测、报错自愈与上下文省钱优化。</p>
+      <p class="row-money-note"><strong>变现逻辑：</strong>外包研发团队与高客单独立开发者通过这套工程插件把返工率和上下文 Token 浪费压到极低，直接放大单位工时净利润并稳定交付大型项目。</p>
+      <div class="row-meta">
+        <span class="meta-dot" style="background:#8b5cf6" aria-hidden="true"></span>
+        <a class="meta-agent" href="/agent-cases/agent/claude-code/">Claude Code</a>
+        <span class="meta-new">New</span>
+        <span class="meta-sep">·</span>
+        <span class="meta-heat">GitHub 358★</span>
+        <span class="meta-sep">·</span>
+        <a class="meta-host" href="https://github.com/athola/claude-night-market" target="_blank" rel="noopener noreferrer">github.com ↗</a>
+        <span class="meta-sep">·</span>
+        <span class="meta-date">2026-12-12</span>
+      </div>
+      <div class="row-actions">
+        <button type="button" class="row-btn" data-open-case="claude-night-market-23-engineering-plugins">查看指令</button>
+        <button type="button" class="row-btn" data-share-slug="claude-night-market-23-engineering-plugins">分享</button>
+        <a class="row-btn" href="https://github.com/athola/claude-night-market" target="_blank" rel="noopener noreferrer">全球原帖 ↗</a>
+      </div>
+    </div>
+    <div class="row-rail">
+      <button type="button" class="rail-btn upvote-btn" data-needs-api data-like-slug="claude-night-market-23-engineering-plugins" aria-label="赞同">
+        <span class="up-tri" aria-hidden="true">▲</span>
+        <span class="like-num">0</span>
+      </button>
+      <button type="button" class="rail-btn save-btn" data-save-slug="claude-night-market-23-engineering-plugins" aria-pressed="false" aria-label="收藏">
+        <span class="save-ico"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></span>
+        <span class="save-lbl">收藏</span>
+      </button>
+    </div>
+  </article>
+
+  <article class="case-row" data-monetizable="0">
+    <div class="row-icon-col"><span class="agent-badge" style="background:#3ecbb3;color:#063b33;" aria-hidden="true">CX</span></div>
+    <div class="row-body">
+      <h3 class="row-title">
+        <a href="/agent-cases/case/claw-code-rust-autonomous-repo-experiment/">Claw Code：全程无人干预、由智能体用 Rust 自主建造并维护的开源仓库</a>
+        
+      </h3>
+      <p class="row-summary">19.4 万星无人值守编程实验项目，展示多智能体接管需求拆解、Rust 编码提交与持续维护的极限自治能力。</p>
+      <p class="row-money-note"><strong>核心价值：</strong>虽然仓库本身属于前沿自治展示，但团队沉淀出的自动测试门禁、异常回滚和分支保护经验可直接复用到商业研发流水线，大幅压低人工盯盘时间。</p>
+      <div class="row-meta">
+        <span class="meta-dot" style="background:#14b8a6" aria-hidden="true"></span>
+        <a class="meta-agent" href="/agent-cases/agent/codex/">Codex</a>
+        
+        <span class="meta-sep">·</span>
+        <span class="meta-heat">GitHub 194.6k★</span>
+        <span class="meta-sep">·</span>
+        <a class="meta-host" href="https://github.com/ultraworkers/claw-code" target="_blank" rel="noopener noreferrer">github.com ↗</a>
+        <span class="meta-sep">·</span>
+        <span class="meta-date">2026-12-11</span>
+      </div>
+      <div class="row-actions">
+        <button type="button" class="row-btn" data-open-case="claw-code-rust-autonomous-repo-experiment">查看指令</button>
+        <button type="button" class="row-btn" data-share-slug="claw-code-rust-autonomous-repo-experiment">分享</button>
+        <a class="row-btn" href="https://github.com/ultraworkers/claw-code" target="_blank" rel="noopener noreferrer">全球原帖 ↗</a>
+      </div>
+    </div>
+    <div class="row-rail">
+      <button type="button" class="rail-btn upvote-btn" data-needs-api data-like-slug="claw-code-rust-autonomous-repo-experiment" aria-label="赞同">
+        <span class="up-tri" aria-hidden="true">▲</span>
+        <span class="like-num">0</span>
+      </button>
+      <button type="button" class="rail-btn save-btn" data-save-slug="claw-code-rust-autonomous-repo-experiment" aria-pressed="false" aria-label="收藏">
+        <span class="save-ico"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></span>
+        <span class="save-lbl">收藏</span>
+      </button>
+    </div>
+  </article>
+
+  <article class="case-row" data-monetizable="1">
+    <div class="row-icon-col"><span class="agent-badge" style="background:#3ecbb3;color:#063b33;" aria-hidden="true">CX</span></div>
+    <div class="row-body">
+      <h3 class="row-title">
+        <a href="/agent-cases/case/openai-codex-rust-terminal-coding-agent/">OpenAI Codex CLI：Rust 编写的开源轻量终端编程智能体，沙盒内安全改代码</a>
+        <span class="money-tag">💰 可赚钱</span>
+      </h3>
+      <p class="row-summary">13.7 万星官方命令行编程代理，直接在本地终端读仓库、跑命令、改文件并带沙盒权限隔离。</p>
+      <p class="row-money-note"><strong>变现逻辑：</strong>全栈工程师与独立接单开发者将其接入日常命令行，把单测补齐、接口迁移和旧代码重构批量交给代理并发执行，显著提升单位小时交付产值。</p>
+      <div class="row-meta">
+        <span class="meta-dot" style="background:#14b8a6" aria-hidden="true"></span>
+        <a class="meta-agent" href="/agent-cases/agent/codex/">Codex</a>
+        
+        <span class="meta-sep">·</span>
+        <span class="meta-heat">GitHub 137.9k★</span>
+        <span class="meta-sep">·</span>
+        <a class="meta-host" href="https://github.com/openai/codex" target="_blank" rel="noopener noreferrer">github.com ↗</a>
+        <span class="meta-sep">·</span>
+        <span class="meta-date">2026-12-11</span>
+      </div>
+      <div class="row-actions">
+        <button type="button" class="row-btn" data-open-case="openai-codex-rust-terminal-coding-agent">查看指令</button>
+        <button type="button" class="row-btn" data-share-slug="openai-codex-rust-terminal-coding-agent">分享</button>
+        <a class="row-btn" href="https://github.com/openai/codex" target="_blank" rel="noopener noreferrer">全球原帖 ↗</a>
+      </div>
+    </div>
+    <div class="row-rail">
+      <button type="button" class="rail-btn upvote-btn" data-needs-api data-like-slug="openai-codex-rust-terminal-coding-agent" aria-label="赞同">
+        <span class="up-tri" aria-hidden="true">▲</span>
+        <span class="like-num">0</span>
+      </button>
+      <button type="button" class="rail-btn save-btn" data-save-slug="openai-codex-rust-terminal-coding-agent" aria-pressed="false" aria-label="收藏">
+        <span class="save-ico"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></span>
+        <span class="save-lbl">收藏</span>
+      </button>
+    </div>
+  </article>
+
+  <article class="case-row" data-monetizable="1">
+    <div class="row-icon-col"><span class="agent-badge" style="background:#9575f5;color:#111827;" aria-hidden="true">CC</span></div>
+    <div class="row-body">
+      <h3 class="row-title">
+        <a href="/agent-cases/case/addyosmani-production-engineering-skills/">Addy Osmani 生产级工程技能集：防 AI 糊弄写烂代码的全周期开发规范</a>
+        <span class="money-tag">💰 可赚钱</span>
+      </h3>
+      <p class="row-summary">12.4 万星前端大牛开源的生产级工程技能库，覆盖规格设计、代码审查、性能调优与发布前全检。</p>
+      <p class="row-money-note"><strong>变现逻辑：</strong>外包技术团队与独立站开发者将这套规范直接装进编码代理，减少上线后性能卡顿与隐蔽 Bug，大幅降低返工赔付风险并提升客户续约率。</p>
+      <div class="row-meta">
+        <span class="meta-dot" style="background:#8b5cf6" aria-hidden="true"></span>
+        <a class="meta-agent" href="/agent-cases/agent/claude-code/">Claude Code</a>
+        
+        <span class="meta-sep">·</span>
+        <span class="meta-heat">GitHub 124.0k★</span>
+        <span class="meta-sep">·</span>
+        <a class="meta-host" href="https://github.com/addyosmani/agent-skills" target="_blank" rel="noopener noreferrer">github.com ↗</a>
+        <span class="meta-sep">·</span>
+        <span class="meta-date">2026-12-11</span>
+      </div>
+      <div class="row-actions">
+        <button type="button" class="row-btn" data-open-case="addyosmani-production-engineering-skills">查看指令</button>
+        <button type="button" class="row-btn" data-share-slug="addyosmani-production-engineering-skills">分享</button>
+        <a class="row-btn" href="https://github.com/addyosmani/agent-skills" target="_blank" rel="noopener noreferrer">全球原帖 ↗</a>
+      </div>
+    </div>
+    <div class="row-rail">
+      <button type="button" class="rail-btn upvote-btn" data-needs-api data-like-slug="addyosmani-production-engineering-skills" aria-label="赞同">
+        <span class="up-tri" aria-hidden="true">▲</span>
+        <span class="like-num">0</span>
+      </button>
+      <button type="button" class="rail-btn save-btn" data-save-slug="addyosmani-production-engineering-skills" aria-pressed="false" aria-label="收藏">
+        <span class="save-ico"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></span>
+        <span class="save-lbl">收藏</span>
+      </button>
+    </div>
+  </article>
+
+  <article class="case-row" data-monetizable="1">
+    <div class="row-icon-col"><span class="agent-badge is-dashed" style="" aria-hidden="true">⋯</span></div>
+    <div class="row-body">
+      <h3 class="row-title">
+        <a href="/agent-cases/case/openagentscontrol-plan-first-approval-workflow/">OpenAgentsControl：先审计划再动手的审批制多语言智能体开发框架</a>
+        <span class="money-tag">💰 可赚钱</span>
+      </h3>
+      <p class="row-summary">5.0k 星 Plan-first 研发代理框架，支持 TypeScript、Python、Go 与 Rust 多语言自动测试和代码审查。</p>
+      <p class="row-money-note"><strong>变现逻辑：</strong>承接多语言历史系统改造的外包团队，通过「先出计划、人工点头、自动编码并跑完验证」的规范流程，把客户验收返工率压到最低。</p>
+      <div class="row-meta">
+        <span class="meta-dot" style="background:#9ca3af" aria-hidden="true"></span>
+        <a class="meta-agent" href="/agent-cases/agent/other-custom/">开源 / 自研框架</a>
+        
+        <span class="meta-sep">·</span>
+        <span class="meta-heat">GitHub 5.0k★</span>
+        <span class="meta-sep">·</span>
+        <a class="meta-host" href="https://github.com/darrenhinde/OpenAgentsControl" target="_blank" rel="noopener noreferrer">github.com ↗</a>
+        <span class="meta-sep">·</span>
+        <span class="meta-date">2026-12-11</span>
+      </div>
+      <div class="row-actions">
+        <button type="button" class="row-btn" data-open-case="openagentscontrol-plan-first-approval-workflow">查看指令</button>
+        <button type="button" class="row-btn" data-share-slug="openagentscontrol-plan-first-approval-workflow">分享</button>
+        <a class="row-btn" href="https://github.com/darrenhinde/OpenAgentsControl" target="_blank" rel="noopener noreferrer">全球原帖 ↗</a>
+      </div>
+    </div>
+    <div class="row-rail">
+      <button type="button" class="rail-btn upvote-btn" data-needs-api data-like-slug="openagentscontrol-plan-first-approval-workflow" aria-label="赞同">
+        <span class="up-tri" aria-hidden="true">▲</span>
+        <span class="like-num">0</span>
+      </button>
+      <button type="button" class="rail-btn save-btn" data-save-slug="openagentscontrol-plan-first-approval-workflow" aria-pressed="false" aria-label="收藏">
+        <span class="save-ico"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></span>
+        <span class="save-lbl">收藏</span>
+      </button>
+    </div>
+  </article>
+
+  <article class="case-row" data-monetizable="1">
+    <div class="row-icon-col"><span class="agent-badge" style="background:#9575f5;color:#111827;" aria-hidden="true">CC</span></div>
+    <div class="row-body">
+      <h3 class="row-title">
+        <a href="/agent-cases/case/agentsys-automate-everything-after-coding/">AgentSys：AI 写完代码之后，用 24 款插件与 49 个代理包办发版和杂活</a>
+        <span class="money-tag">💰 可赚钱</span>
+      </h3>
+      <p class="row-summary">1.0k 星研发后链路自动化套件，把写完代码后的测试、文档、发布、同步与工单收尾全交给插件军团。</p>
+      <p class="row-money-note"><strong>变现逻辑：</strong>独立开发者与一人 SaaS 公司省去专职 DevOps 与发布助理人力，写完核心功能后一条命令触发全套发版、变更日志更新与线上冒烟检查。</p>
+      <div class="row-meta">
+        <span class="meta-dot" style="background:#8b5cf6" aria-hidden="true"></span>
+        <a class="meta-agent" href="/agent-cases/agent/claude-code/">Claude Code</a>
+        
+        <span class="meta-sep">·</span>
+        <span class="meta-heat">GitHub 1.0k★</span>
+        <span class="meta-sep">·</span>
+        <a class="meta-host" href="https://github.com/agent-sh/agentsys" target="_blank" rel="noopener noreferrer">github.com ↗</a>
+        <span class="meta-sep">·</span>
+        <span class="meta-date">2026-12-11</span>
+      </div>
+      <div class="row-actions">
+        <button type="button" class="row-btn" data-open-case="agentsys-automate-everything-after-coding">查看指令</button>
+        <button type="button" class="row-btn" data-share-slug="agentsys-automate-everything-after-coding">分享</button>
+        <a class="row-btn" href="https://github.com/agent-sh/agentsys" target="_blank" rel="noopener noreferrer">全球原帖 ↗</a>
+      </div>
+    </div>
+    <div class="row-rail">
+      <button type="button" class="rail-btn upvote-btn" data-needs-api data-like-slug="agentsys-automate-everything-after-coding" aria-label="赞同">
+        <span class="up-tri" aria-hidden="true">▲</span>
+        <span class="like-num">0</span>
+      </button>
+      <button type="button" class="rail-btn save-btn" data-save-slug="agentsys-automate-everything-after-coding" aria-pressed="false" aria-label="收藏">
+        <span class="save-ico"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></span>
+        <span class="save-lbl">收藏</span>
+      </button>
+    </div>
+  </article>
+
+  <article class="case-row" data-monetizable="1">
+    <div class="row-icon-col"><span class="agent-badge" style="background:#9575f5;color:#111827;" aria-hidden="true">CC</span></div>
+    <div class="row-body">
+      <h3 class="row-title">
+        <a href="/agent-cases/case/mattpocock-real-engineer-agent-skills/">Matt Pocock 工程技能包：把资深架构师的真实工作习惯直接装进编程智能体</a>
+        <span class="money-tag">💰 可赚钱</span>
+      </h3>
+      <p class="row-summary">34.4 万星一线工程师公开的 .agents 技能库，把真实项目拆解、类型校验与代码审校习惯沉淀为即装即用的智能体规范。</p>
+      <p class="row-money-note"><strong>变现逻辑：</strong>独立全栈开发者与外包团队把成熟技能包预装进交付仓库，新接单首日就能稳定输出一致代码质量，大幅缩短返工时间并提高单人并发接单上限。</p>
+      <div class="row-meta">
+        <span class="meta-dot" style="background:#8b5cf6" aria-hidden="true"></span>
+        <a class="meta-agent" href="/agent-cases/agent/claude-code/">Claude Code</a>
+        
+        <span class="meta-sep">·</span>
+        <span class="meta-heat">GitHub 344.0k★</span>
+        <span class="meta-sep">·</span>
+        <a class="meta-host" href="https://github.com/mattpocock/skills" target="_blank" rel="noopener noreferrer">github.com ↗</a>
+        <span class="meta-sep">·</span>
+        <span class="meta-date">2026-12-10</span>
+      </div>
+      <div class="row-actions">
+        <button type="button" class="row-btn" data-open-case="mattpocock-real-engineer-agent-skills">查看指令</button>
+        <button type="button" class="row-btn" data-share-slug="mattpocock-real-engineer-agent-skills">分享</button>
+        <a class="row-btn" href="https://github.com/mattpocock/skills" target="_blank" rel="noopener noreferrer">全球原帖 ↗</a>
+      </div>
+    </div>
+    <div class="row-rail">
+      <button type="button" class="rail-btn upvote-btn" data-needs-api data-like-slug="mattpocock-real-engineer-agent-skills" aria-label="赞同">
+        <span class="up-tri" aria-hidden="true">▲</span>
+        <span class="like-num">0</span>
+      </button>
+      <button type="button" class="rail-btn save-btn" data-save-slug="mattpocock-real-engineer-agent-skills" aria-pressed="false" aria-label="收藏">
+        <span class="save-ico"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></span>
+        <span class="save-lbl">收藏</span>
+      </button>
+    </div>
+  </article>
+
+  <article class="case-row" data-monetizable="1">
+    <div class="row-icon-col"><span class="agent-badge" style="background:#9575f5;color:#111827;" aria-hidden="true">CC</span></div>
+    <div class="row-body">
+      <h3 class="row-title">
+        <a href="/agent-cases/case/obra-superpowers-subagent-dev-workflow/">Superpowers：给编程智能体装上头脑风暴、拆任务与子代理协同开发流水线</a>
+        <span class="money-tag">💰 可赚钱</span>
+      </h3>
+      <p class="row-summary">33.5 万星智能体研发方法论框架，把大需求拆成头脑风暴、计划评审与多子代理并行交付的完整工程闭环。</p>
+      <p class="row-money-note"><strong>变现逻辑：</strong>一人 SaaS 创业者与微型软件外包工作室借助这套流水线，把原本需要产品加前后后端三名工程师配合的 MVP 开发压到单人三天交付，按固定报价单收高毛利。</p>
+      <div class="row-meta">
+        <span class="meta-dot" style="background:#8b5cf6" aria-hidden="true"></span>
+        <a class="meta-agent" href="/agent-cases/agent/claude-code/">Claude Code</a>
+        
+        <span class="meta-sep">·</span>
+        <span class="meta-heat">GitHub 335.8k★</span>
+        <span class="meta-sep">·</span>
+        <a class="meta-host" href="https://github.com/obra/superpowers" target="_blank" rel="noopener noreferrer">github.com ↗</a>
+        <span class="meta-sep">·</span>
+        <span class="meta-date">2026-12-10</span>
+      </div>
+      <div class="row-actions">
+        <button type="button" class="row-btn" data-open-case="obra-superpowers-subagent-dev-workflow">查看指令</button>
+        <button type="button" class="row-btn" data-share-slug="obra-superpowers-subagent-dev-workflow">分享</button>
+        <a class="row-btn" href="https://github.com/obra/superpowers" target="_blank" rel="noopener noreferrer">全球原帖 ↗</a>
+      </div>
+    </div>
+    <div class="row-rail">
+      <button type="button" class="rail-btn upvote-btn" data-needs-api data-like-slug="obra-superpowers-subagent-dev-workflow" aria-label="赞同">
+        <span class="up-tri" aria-hidden="true">▲</span>
+        <span class="like-num">0</span>
+      </button>
+      <button type="button" class="rail-btn save-btn" data-save-slug="obra-superpowers-subagent-dev-workflow" aria-pressed="false" aria-label="收藏">
+        <span class="save-ico"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></span>
+        <span class="save-lbl">收藏</span>
+      </button>
+    </div>
+  </article>
+
+  <article class="case-row" data-monetizable="1">
+    <div class="row-icon-col"><span class="agent-badge is-dashed" style="" aria-hidden="true">⋯</span></div>
+    <div class="row-body">
+      <h3 class="row-title">
+        <a href="/agent-cases/case/opencode-open-source-terminal-coding-agent/">OpenCode：23 万星开源终端编程智能体，自由切换多模型低成本接单开发</a>
+        <span class="money-tag">💰 可赚钱</span>
+      </h3>
+      <p class="row-summary">完全开源的命令行编程智能体，不绑定单一厂商，支持按任务难度灵活切换旗舰模型与高性价比模型。</p>
+      <p class="row-money-note"><strong>变现逻辑：</strong>高频写代码的独立开发者与外包团队通过分层路由（难架构用旗舰模型、批量写样板用低价模型），直接把每月大模型账单压低一半以上。</p>
+      <div class="row-meta">
+        <span class="meta-dot" style="background:#9ca3af" aria-hidden="true"></span>
+        <a class="meta-agent" href="/agent-cases/agent/other-custom/">开源 / 自研框架</a>
+        
+        <span class="meta-sep">·</span>
+        <span class="meta-heat">GitHub 232.2k★</span>
+        <span class="meta-sep">·</span>
+        <a class="meta-host" href="https://github.com/anomalyco/opencode" target="_blank" rel="noopener noreferrer">github.com ↗</a>
+        <span class="meta-sep">·</span>
+        <span class="meta-date">2026-12-10</span>
+      </div>
+      <div class="row-actions">
+        <button type="button" class="row-btn" data-open-case="opencode-open-source-terminal-coding-agent">查看指令</button>
+        <button type="button" class="row-btn" data-share-slug="opencode-open-source-terminal-coding-agent">分享</button>
+        <a class="row-btn" href="https://github.com/anomalyco/opencode" target="_blank" rel="noopener noreferrer">全球原帖 ↗</a>
+      </div>
+    </div>
+    <div class="row-rail">
+      <button type="button" class="rail-btn upvote-btn" data-needs-api data-like-slug="opencode-open-source-terminal-coding-agent" aria-label="赞同">
+        <span class="up-tri" aria-hidden="true">▲</span>
+        <span class="like-num">0</span>
+      </button>
+      <button type="button" class="rail-btn save-btn" data-save-slug="opencode-open-source-terminal-coding-agent" aria-pressed="false" aria-label="收藏">
+        <span class="save-ico"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></span>
+        <span class="save-lbl">收藏</span>
+      </button>
+    </div>
+  </article>
+
+  <article class="case-row" data-monetizable="1">
+    <div class="row-icon-col"><span class="agent-badge" style="background:#9575f5;color:#111827;" aria-hidden="true">CC</span></div>
+    <div class="row-body">
+      <h3 class="row-title">
+        <a href="/agent-cases/case/ponytail-lean-senior-dev-agent-skill/">Ponytail：逼 AI 像资深老鸟一样少写废代码、专删冗余逻辑的极简技能</a>
+        <span class="money-tag">💰 可赚钱</span>
+      </h3>
+      <p class="row-summary">20.8 万星反过度工程技能插件，专门治好编程智能体动辄造框架、加无用抽象层与堆几百行冗余代码的毛病。</p>
+      <p class="row-money-note"><strong>变现逻辑：</strong>帮创业公司做旧项目重构和性能救火的技术顾问，可用这套准则快速砍掉 AI 生成的臃肿包装层，按代码瘦身与线上故障率下降收取咨询费。</p>
+      <div class="row-meta">
+        <span class="meta-dot" style="background:#8b5cf6" aria-hidden="true"></span>
+        <a class="meta-agent" href="/agent-cases/agent/claude-code/">Claude Code</a>
+        
+        <span class="meta-sep">·</span>
+        <span class="meta-heat">GitHub 208.2k★</span>
+        <span class="meta-sep">·</span>
+        <a class="meta-host" href="https://github.com/DietrichGebert/ponytail" target="_blank" rel="noopener noreferrer">github.com ↗</a>
+        <span class="meta-sep">·</span>
+        <span class="meta-date">2026-12-10</span>
+      </div>
+      <div class="row-actions">
+        <button type="button" class="row-btn" data-open-case="ponytail-lean-senior-dev-agent-skill">查看指令</button>
+        <button type="button" class="row-btn" data-share-slug="ponytail-lean-senior-dev-agent-skill">分享</button>
+        <a class="row-btn" href="https://github.com/DietrichGebert/ponytail" target="_blank" rel="noopener noreferrer">全球原帖 ↗</a>
+      </div>
+    </div>
+    <div class="row-rail">
+      <button type="button" class="rail-btn upvote-btn" data-needs-api data-like-slug="ponytail-lean-senior-dev-agent-skill" aria-label="赞同">
+        <span class="up-tri" aria-hidden="true">▲</span>
+        <span class="like-num">0</span>
+      </button>
+      <button type="button" class="rail-btn save-btn" data-save-slug="ponytail-lean-senior-dev-agent-skill" aria-pressed="false" aria-label="收藏">
+        <span class="save-ico"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></span>
+        <span class="save-lbl">收藏</span>
+      </button>
+    </div>
+  </article>
+
+  <article class="case-row" data-monetizable="1">
+    <div class="row-icon-col"><span class="agent-badge" style="background:#60a5fa;color:#0f172a;" aria-hidden="true">GM</span></div>
+    <div class="row-body">
+      <h3 class="row-title">
+        <a href="/agent-cases/case/google-gemini-cli-terminal-agent/">Gemini CLI：把 Gemini 直接搬进命令行，原生打通 MCP 工具链与大上下文批处理</a>
+        <span class="money-tag">💰 可赚钱</span>
+      </h3>
+      <p class="row-summary">10.9 万星谷歌官方开源终端智能体，适合一次性吃进整库文档、批量整理素材与串联本地脚本任务。</p>
+      <p class="row-money-note"><strong>变现逻辑：</strong>做企业知识库整理、长文档尽调与多仓库代码体检的服务商，可用它超大上下文窗口配合免费及低价额度批量扫完海量资料，显著压低单项目交付成本。</p>
+      <div class="row-meta">
+        <span class="meta-dot" style="background:#3b82f6" aria-hidden="true"></span>
+        <a class="meta-agent" href="/agent-cases/agent/gemini/">Gemini</a>
+        
+        <span class="meta-sep">·</span>
+        <span class="meta-heat">GitHub 109.9k★</span>
+        <span class="meta-sep">·</span>
+        <a class="meta-host" href="https://github.com/google-gemini/gemini-cli" target="_blank" rel="noopener noreferrer">github.com ↗</a>
+        <span class="meta-sep">·</span>
+        <span class="meta-date">2026-12-10</span>
+      </div>
+      <div class="row-actions">
+        <button type="button" class="row-btn" data-open-case="google-gemini-cli-terminal-agent">查看指令</button>
+        <button type="button" class="row-btn" data-share-slug="google-gemini-cli-terminal-agent">分享</button>
+        <a class="row-btn" href="https://github.com/google-gemini/gemini-cli" target="_blank" rel="noopener noreferrer">全球原帖 ↗</a>
+      </div>
+    </div>
+    <div class="row-rail">
+      <button type="button" class="rail-btn upvote-btn" data-needs-api data-like-slug="google-gemini-cli-terminal-agent" aria-label="赞同">
+        <span class="up-tri" aria-hidden="true">▲</span>
+        <span class="like-num">0</span>
+      </button>
+      <button type="button" class="rail-btn save-btn" data-save-slug="google-gemini-cli-terminal-agent" aria-pressed="false" aria-label="收藏">
+        <span class="save-ico"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></span>
+        <span class="save-lbl">收藏</span>
+      </button>
+    </div>
+  </article>
+
+  <article class="case-row" data-monetizable="1">
+    <div class="row-icon-col"><span class="agent-badge" style="background:#34b89a;color:#111827;" aria-hidden="true">DE</span></div>
+    <div class="row-body">
+      <h3 class="row-title">
+        <a href="/agent-cases/case/opencomputer-self-hosted-cloud-coding-agent/">OpenComputer：可装在自家云账户的开源版 Devin，24 秒落地首个提交</a>
+        <span class="money-tag">💰 可赚钱</span>
+      </h3>
+      <p class="row-summary">团队可部署在自有 AWS、GCP 或 Azure 账户里的开源云端编程代理，把代理底座与沙盒装在同一持久虚机，大幅缩短启动耗时。</p>
+      <p class="row-money-note"><strong>变现逻辑：</strong>代码不能出私网的中型研发团队与软件外包商，可用它在自家云上批量跑自动化修 Bug、补单测与依赖升级任务，省下高昂的商业云代理按席位年费。</p>
+      <div class="row-meta">
+        <span class="meta-dot" style="background:#14b8a6" aria-hidden="true"></span>
+        <a class="meta-agent" href="/agent-cases/agent/devin/">Devin</a>
+        
+        <span class="meta-sep">·</span>
+        <span class="meta-heat">HN 131 赞 · 36 评论</span>
+        <span class="meta-sep">·</span>
+        <a class="meta-host" href="https://news.ycombinator.com/item?id=50581403" target="_blank" rel="noopener noreferrer">news.ycombinator.com ↗</a>
+        <span class="meta-sep">·</span>
+        <span class="meta-date">2026-12-10</span>
+      </div>
+      <div class="row-actions">
+        <button type="button" class="row-btn" data-open-case="opencomputer-self-hosted-cloud-coding-agent">查看指令</button>
+        <button type="button" class="row-btn" data-share-slug="opencomputer-self-hosted-cloud-coding-agent">分享</button>
+        <a class="row-btn" href="https://news.ycombinator.com/item?id=50581403" target="_blank" rel="noopener noreferrer">全球原帖 ↗</a>
+      </div>
+    </div>
+    <div class="row-rail">
+      <button type="button" class="rail-btn upvote-btn" data-needs-api data-like-slug="opencomputer-self-hosted-cloud-coding-agent" aria-label="赞同">
+        <span class="up-tri" aria-hidden="true">▲</span>
+        <span class="like-num">0</span>
+      </button>
+      <button type="button" class="rail-btn save-btn" data-save-slug="opencomputer-self-hosted-cloud-coding-agent" aria-pressed="false" aria-label="收藏">
+        <span class="save-ico"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></span>
+        <span class="save-lbl">收藏</span>
+      </button>
+    </div>
+  </article>
+
+  <article class="case-row" data-monetizable="1">
+    <div class="row-icon-col"><span class="agent-badge" style="background:#a3e635;color:#1a2e05;" aria-hidden="true">BU</span></div>
+    <div class="row-body">
+      <h3 class="row-title">
+        <a href="/agent-cases/case/momentic-yc-autonomous-qa-agents/">Momentic (YC W24)：像真用户一样自己点遍全站抓 Bug 的全自动 QA 智能体</a>
+        <span class="money-tag">💰 可赚钱</span>
+      </h3>
+      <p class="row-summary">YC W24 孵化项目，AI 测试代理自主规划路径、点按钮、填表单探索全站流程，提前揪出上线前的隐蔽故障。</p>
+      <p class="row-money-note"><strong>变现逻辑：</strong>小团队省下专职测试工程师高薪；外包开发工作室可把它包装成「网站每周自动巡检防掉单」按月续费服务卖给电商与 SaaS 客户。</p>
+      <div class="row-meta">
+        <span class="meta-dot" style="background:#65a30d" aria-hidden="true"></span>
+        <a class="meta-agent" href="/agent-cases/agent/browser-use/">Browser Use</a>
+        
+        <span class="meta-sep">·</span>
+        <span class="meta-heat">HN 168 赞 · 136 评论</span>
+        <span class="meta-sep">·</span>
+        <a class="meta-host" href="https://news.ycombinator.com/item?id=50339913" target="_blank" rel="noopener noreferrer">news.ycombinator.com ↗</a>
+        <span class="meta-sep">·</span>
+        <span class="meta-date">2026-12-08</span>
+      </div>
+      <div class="row-actions">
+        <button type="button" class="row-btn" data-open-case="momentic-yc-autonomous-qa-agents">查看指令</button>
+        <button type="button" class="row-btn" data-share-slug="momentic-yc-autonomous-qa-agents">分享</button>
+        <a class="row-btn" href="https://news.ycombinator.com/item?id=50339913" target="_blank" rel="noopener noreferrer">全球原帖 ↗</a>
+      </div>
+    </div>
+    <div class="row-rail">
+      <button type="button" class="rail-btn upvote-btn" data-needs-api data-like-slug="momentic-yc-autonomous-qa-agents" aria-label="赞同">
+        <span class="up-tri" aria-hidden="true">▲</span>
+        <span class="like-num">0</span>
+      </button>
+      <button type="button" class="rail-btn save-btn" data-save-slug="momentic-yc-autonomous-qa-agents" aria-pressed="false" aria-label="收藏">
+        <span class="save-ico"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></span>
+        <span class="save-lbl">收藏</span>
+      </button>
+    </div>
+  </article>
+
+  <article class="case-row" data-monetizable="1">
+    <div class="row-icon-col"><span class="agent-badge" style="background:#c4b5fd;color:#2e1065;" aria-hidden="true">CL</span></div>
+    <div class="row-body">
+      <h3 class="row-title">
+        <a href="/agent-cases/case/aircad-browser-ai-3d-cad/">Aircad：浏览器里直接带 AI 深度建模与工程制图的在线 CAD 工作台</a>
+        <span class="money-tag">💰 可赚钱</span>
+      </h3>
+      <p class="row-summary">跑在浏览器里的专业级 3D 建模与工程出图软件，深度集成 AI 辅助参数化设计与工程文档生成。</p>
+      <p class="row-money-note"><strong>变现逻辑：</strong>硬件创业者、定制首饰/包装结构打样工作室与独立工业设计师可大幅压缩出图周期，快速把客户草图转成可打样 3D 模型接定制单。</p>
+      <div class="row-meta">
+        <span class="meta-dot" style="background:#a78bfa" aria-hidden="true"></span>
+        <a class="meta-agent" href="/agent-cases/agent/claude/">Claude</a>
+        
+        <span class="meta-sep">·</span>
+        <span class="meta-heat">HN 97 赞 · 48 评论</span>
+        <span class="meta-sep">·</span>
+        <a class="meta-host" href="https://news.ycombinator.com/item?id=50441350" target="_blank" rel="noopener noreferrer">news.ycombinator.com ↗</a>
+        <span class="meta-sep">·</span>
+        <span class="meta-date">2026-12-08</span>
+      </div>
+      <div class="row-actions">
+        <button type="button" class="row-btn" data-open-case="aircad-browser-ai-3d-cad">查看指令</button>
+        <button type="button" class="row-btn" data-share-slug="aircad-browser-ai-3d-cad">分享</button>
+        <a class="row-btn" href="https://news.ycombinator.com/item?id=50441350" target="_blank" rel="noopener noreferrer">全球原帖 ↗</a>
+      </div>
+    </div>
+    <div class="row-rail">
+      <button type="button" class="rail-btn upvote-btn" data-needs-api data-like-slug="aircad-browser-ai-3d-cad" aria-label="赞同">
+        <span class="up-tri" aria-hidden="true">▲</span>
+        <span class="like-num">0</span>
+      </button>
+      <button type="button" class="rail-btn save-btn" data-save-slug="aircad-browser-ai-3d-cad" aria-pressed="false" aria-label="收藏">
+        <span class="save-ico"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></span>
+        <span class="save-lbl">收藏</span>
+      </button>
+    </div>
+  </article>
+
+  <article class="case-row" data-monetizable="1">
+    <div class="row-icon-col"><span class="agent-badge" style="background:#9575f5;color:#111827;" aria-hidden="true">CC</span></div>
+    <div class="row-body">
+      <h3 class="row-title">
+        <a href="/agent-cases/case/ecc-agent-harness-optimizer/">31万星神级外挂ECC：给编程AI装上记忆与安全护栏</a>
+        <span class="money-tag">💰 可赚钱</span>
+      </h3>
+      <p class="row-summary">开源Agent性能调度系统，帮Claude Code与Cursor补齐长期记忆、技能树与防删库安全规则。</p>
+      <p class="row-money-note"><strong>变现逻辑：</strong>接软件外包或技术咨询时，直接帮客户团队部署这套标准化开发约束与技能库，按人头或项目收定制费并大幅压缩返工工时。</p>
+      <div class="row-meta">
+        <span class="meta-dot" style="background:#8b5cf6" aria-hidden="true"></span>
+        <a class="meta-agent" href="/agent-cases/agent/claude-code/">Claude Code</a>
+        
+        <span class="meta-sep">·</span>
+        <span class="meta-heat">GitHub 314.2k★</span>
+        <span class="meta-sep">·</span>
+        <a class="meta-host" href="https://github.com/affaan-m/ECC" target="_blank" rel="noopener noreferrer">github.com ↗</a>
+        <span class="meta-sep">·</span>
+        <span class="meta-date">2026-12-01</span>
+      </div>
+      <div class="row-actions">
+        <button type="button" class="row-btn" data-open-case="ecc-agent-harness-optimizer">查看指令</button>
+        <button type="button" class="row-btn" data-share-slug="ecc-agent-harness-optimizer">分享</button>
+        <a class="row-btn" href="https://github.com/affaan-m/ECC" target="_blank" rel="noopener noreferrer">全球原帖 ↗</a>
+      </div>
+    </div>
+    <div class="row-rail">
+      <button type="button" class="rail-btn upvote-btn" data-needs-api data-like-slug="ecc-agent-harness-optimizer" aria-label="赞同">
+        <span class="up-tri" aria-hidden="true">▲</span>
+        <span class="like-num">0</span>
+      </button>
+      <button type="button" class="rail-btn save-btn" data-save-slug="ecc-agent-harness-optimizer" aria-pressed="false" aria-label="收藏">
+        <span class="save-ico"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></span>
+        <span class="save-lbl">收藏</span>
+      </button>
+    </div>
+  </article>
+
+  <article class="case-row" data-monetizable="0">
+    <div class="row-icon-col"><span class="agent-badge" style="background:#9575f5;color:#111827;" aria-hidden="true">CC</span></div>
+    <div class="row-body">
+      <h3 class="row-title">
+        <a href="/agent-cases/case/karpathy-claude-code-pitfalls-rules/">23万星单文件规则：治好Claude Code写代码瞎改毛病</a>
+        
+      </h3>
+      <p class="row-summary">把Karpathy总结的编码踩坑规律浓缩成一份CLAUDE.md，让编程智能体改代码不越界、少返工。</p>
+      <p class="row-money-note"><strong>核心价值：</strong>虽不直接对外收费，但能大幅压低Claude Code瞎改文件导致的返工与Token账单，直接帮独立开发者和外包团队省钱省时。</p>
+      <div class="row-meta">
+        <span class="meta-dot" style="background:#8b5cf6" aria-hidden="true"></span>
+        <a class="meta-agent" href="/agent-cases/agent/claude-code/">Claude Code</a>
+        
+        <span class="meta-sep">·</span>
+        <span class="meta-heat">GitHub 237.7k★</span>
+        <span class="meta-sep">·</span>
+        <a class="meta-host" href="https://github.com/multica-ai/andrej-karpathy-skills" target="_blank" rel="noopener noreferrer">github.com ↗</a>
+        <span class="meta-sep">·</span>
+        <span class="meta-date">2026-12-01</span>
+      </div>
+      <div class="row-actions">
+        <button type="button" class="row-btn" data-open-case="karpathy-claude-code-pitfalls-rules">查看指令</button>
+        <button type="button" class="row-btn" data-share-slug="karpathy-claude-code-pitfalls-rules">分享</button>
+        <a class="row-btn" href="https://github.com/multica-ai/andrej-karpathy-skills" target="_blank" rel="noopener noreferrer">全球原帖 ↗</a>
+      </div>
+    </div>
+    <div class="row-rail">
+      <button type="button" class="rail-btn upvote-btn" data-needs-api data-like-slug="karpathy-claude-code-pitfalls-rules" aria-label="赞同">
+        <span class="up-tri" aria-hidden="true">▲</span>
+        <span class="like-num">0</span>
+      </button>
+      <button type="button" class="rail-btn save-btn" data-save-slug="karpathy-claude-code-pitfalls-rules" aria-pressed="false" aria-label="收藏">
+        <span class="save-ico"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></span>
+        <span class="save-lbl">收藏</span>
+      </button>
+    </div>
+  </article>
+
+  <article class="case-row" data-monetizable="1">
+    <div class="row-icon-col"><span class="agent-badge" style="background:#9575f5;color:#111827;" aria-hidden="true">CC</span></div>
+    <div class="row-body">
+      <h3 class="row-title">
+        <a href="/agent-cases/case/claude-code-terminal-ship-saas/">终端里直接写整套项目：Claude Code 极速交付微 SaaS</a>
+        <span class="money-tag">💰 可赚钱</span>
+      </h3>
+      <p class="row-summary">Anthropic 官方终端编程智能体，直接读懂整库代码并自动改文件、跑测试、修 Bug 交付上线。</p>
+      <p class="row-money-note"><strong>变现逻辑：</strong>独立开发者和外包团队用它把微 SaaS 交付周期压缩到周末两天，按项目固定报价接单或快速上线订阅制工具收款。</p>
+      <div class="row-meta">
+        <span class="meta-dot" style="background:#8b5cf6" aria-hidden="true"></span>
+        <a class="meta-agent" href="/agent-cases/agent/claude-code/">Claude Code</a>
+        
+        <span class="meta-sep">·</span>
+        <span class="meta-heat">GitHub 157.7k★</span>
+        <span class="meta-sep">·</span>
+        <a class="meta-host" href="https://github.com/anthropics/claude-code" target="_blank" rel="noopener noreferrer">github.com ↗</a>
+        <span class="meta-sep">·</span>
+        <span class="meta-date">2026-12-01</span>
+      </div>
+      <div class="row-actions">
+        <button type="button" class="row-btn" data-open-case="claude-code-terminal-ship-saas">查看指令</button>
+        <button type="button" class="row-btn" data-share-slug="claude-code-terminal-ship-saas">分享</button>
+        <a class="row-btn" href="https://github.com/anthropics/claude-code" target="_blank" rel="noopener noreferrer">全球原帖 ↗</a>
+      </div>
+    </div>
+    <div class="row-rail">
+      <button type="button" class="rail-btn upvote-btn" data-needs-api data-like-slug="claude-code-terminal-ship-saas" aria-label="赞同">
+        <span class="up-tri" aria-hidden="true">▲</span>
+        <span class="like-num">0</span>
+      </button>
+      <button type="button" class="rail-btn save-btn" data-save-slug="claude-code-terminal-ship-saas" aria-pressed="false" aria-label="收藏">
+        <span class="save-ico"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></span>
+        <span class="save-lbl">收藏</span>
+      </button>
+    </div>
+  </article>
+
+  <article class="case-row" data-monetizable="1">
+    <div class="row-icon-col"><span class="agent-badge" style="background:#9575f5;color:#111827;" aria-hidden="true">CC</span></div>
+    <div class="row-body">
+      <h3 class="row-title">
+        <a href="/agent-cases/case/graphify-codebase-knowledge-graph-skill/">Graphify：把整套代码库、SQL 与文档变成智能体秒懂的知识图谱</a>
+        <span class="money-tag">💰 可赚钱</span>
+      </h3>
+      <p class="row-summary">15.5 万星超级技能包，将源码 AST、数据库表结构、配置与 PDF 转为可检索图谱，让编程代理不再瞎猜调用链。</p>
+      <p class="row-money-note"><strong>变现逻辑：</strong>接手几十万行祖传代码重构或系统审计外包时，能把原本两周的人工摸底缩到半天；同时大幅减少智能体全库盲搜带来的巨额上下文 Token 浪费。</p>
+      <div class="row-meta">
+        <span class="meta-dot" style="background:#8b5cf6" aria-hidden="true"></span>
+        <a class="meta-agent" href="/agent-cases/agent/claude-code/">Claude Code</a>
+        
+        <span class="meta-sep">·</span>
+        <span class="meta-heat">GitHub 155.7k★</span>
+        <span class="meta-sep">·</span>
+        <a class="meta-host" href="https://github.com/Graphify-Labs/graphify" target="_blank" rel="noopener noreferrer">github.com ↗</a>
+        <span class="meta-sep">·</span>
+        <span class="meta-date">2026-12-01</span>
+      </div>
+      <div class="row-actions">
+        <button type="button" class="row-btn" data-open-case="graphify-codebase-knowledge-graph-skill">查看指令</button>
+        <button type="button" class="row-btn" data-share-slug="graphify-codebase-knowledge-graph-skill">分享</button>
+        <a class="row-btn" href="https://github.com/Graphify-Labs/graphify" target="_blank" rel="noopener noreferrer">全球原帖 ↗</a>
+      </div>
+    </div>
+    <div class="row-rail">
+      <button type="button" class="rail-btn upvote-btn" data-needs-api data-like-slug="graphify-codebase-knowledge-graph-skill" aria-label="赞同">
+        <span class="up-tri" aria-hidden="true">▲</span>
+        <span class="like-num">0</span>
+      </button>
+      <button type="button" class="rail-btn save-btn" data-save-slug="graphify-codebase-knowledge-graph-skill" aria-pressed="false" aria-label="收藏">
+        <span class="save-ico"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></span>
+        <span class="save-lbl">收藏</span>
+      </button>
+    </div>
+  </article>
+
+  <article class="case-row" data-monetizable="1">
+    <div class="row-icon-col"><span class="agent-badge is-bordered" style="background:#e5e7eb;color:#111827;" aria-hidden="true">CR</span></div>
+    <div class="row-body">
+      <h3 class="row-title">
+        <a href="/agent-cases/case/top-ai-tools-system-prompts-archive/">14.5 万星标硬核金矿：头部商业 AI 工具完整提示词拆解库</a>
+        <span class="money-tag">💰 可赚钱</span>
+      </h3>
+      <p class="row-summary">集齐 Cursor、Devin、Lovable、Manus 等商业级提示词与模型架构，创业做垂直 SaaS 的现成蓝图。</p>
+      <p class="row-money-note"><strong>变现逻辑：</strong>拆解 Cursor、Lovable、Devin 等头部商业工具的完整系统提示词与工具调度规范，低成本复刻垂直行业付费微 SaaS，避开试错成本。</p>
+      <div class="row-meta">
+        <span class="meta-dot" style="background:#6b7280" aria-hidden="true"></span>
+        <a class="meta-agent" href="/agent-cases/agent/cursor/">Cursor</a>
+        
+        <span class="meta-sep">·</span>
+        <span class="meta-heat">GitHub 145.0k★</span>
+        <span class="meta-sep">·</span>
+        <a class="meta-host" href="https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools" target="_blank" rel="noopener noreferrer">github.com ↗</a>
+        <span class="meta-sep">·</span>
+        <span class="meta-date">2026-12-01</span>
+      </div>
+      <div class="row-actions">
+        <button type="button" class="row-btn" data-open-case="top-ai-tools-system-prompts-archive">查看指令</button>
+        <button type="button" class="row-btn" data-share-slug="top-ai-tools-system-prompts-archive">分享</button>
+        <a class="row-btn" href="https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools" target="_blank" rel="noopener noreferrer">全球原帖 ↗</a>
+      </div>
+    </div>
+    <div class="row-rail">
+      <button type="button" class="rail-btn upvote-btn" data-needs-api data-like-slug="top-ai-tools-system-prompts-archive" aria-label="赞同">
+        <span class="up-tri" aria-hidden="true">▲</span>
+        <span class="like-num">0</span>
+      </button>
+      <button type="button" class="rail-btn save-btn" data-save-slug="top-ai-tools-system-prompts-archive" aria-pressed="false" aria-label="收藏">
+        <span class="save-ico"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></span>
+        <span class="save-lbl">收藏</span>
+      </button>
+    </div>
+  </article>
+
+  <article class="case-row" data-monetizable="1">
+    <div class="row-icon-col"><span class="agent-badge" style="background:#9575f5;color:#111827;" aria-hidden="true">CC</span></div>
+    <div class="row-body">
+      <h3 class="row-title">
+        <a href="/agent-cases/case/gstack-qa-guard-coding-agents/">14.3 万星标防翻车套件，给写代码的 AI 套上 QA 与防删库铁笼</a>
+        <span class="money-tag">💰 可赚钱</span>
+      </h3>
+      <p class="row-summary">Garry Tan 开源的智能体研发护栏套件，用自动 QA、高危命令拦截和可验证 PR 守住上线底线。</p>
+      <p class="row-money-note"><strong>变现逻辑：</strong>接外包或做独立 SaaS 时用它兜底代码质量与回归测试，大幅压缩返工工时，提升项目交付报价与利润率。</p>
+      <div class="row-meta">
+        <span class="meta-dot" style="background:#8b5cf6" aria-hidden="true"></span>
+        <a class="meta-agent" href="/agent-cases/agent/claude-code/">Claude Code</a>
+        
+        <span class="meta-sep">·</span>
+        <span class="meta-heat">GitHub 143.2k★</span>
+        <span class="meta-sep">·</span>
+        <a class="meta-host" href="https://github.com/garrytan/gstack" target="_blank" rel="noopener noreferrer">github.com ↗</a>
+        <span class="meta-sep">·</span>
+        <span class="meta-date">2026-12-01</span>
+      </div>
+      <div class="row-actions">
+        <button type="button" class="row-btn" data-open-case="gstack-qa-guard-coding-agents">查看指令</button>
+        <button type="button" class="row-btn" data-share-slug="gstack-qa-guard-coding-agents">分享</button>
+        <a class="row-btn" href="https://github.com/garrytan/gstack" target="_blank" rel="noopener noreferrer">全球原帖 ↗</a>
+      </div>
+    </div>
+    <div class="row-rail">
+      <button type="button" class="rail-btn upvote-btn" data-needs-api data-like-slug="gstack-qa-guard-coding-agents" aria-label="赞同">
+        <span class="up-tri" aria-hidden="true">▲</span>
+        <span class="like-num">0</span>
+      </button>
+      <button type="button" class="rail-btn save-btn" data-save-slug="gstack-qa-guard-coding-agents" aria-pressed="false" aria-label="收藏">
+        <span class="save-ico"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></span>
+        <span class="save-lbl">收藏</span>
+      </button>
+    </div>
+  </article>
+
+  <article class="case-row" data-monetizable="1">
+    <div class="row-icon-col"><span class="agent-badge" style="background:#9575f5;color:#111827;" aria-hidden="true">CC</span></div>
+    <div class="row-body">
+      <h3 class="row-title">
+        <a href="/agent-cases/case/claude-mem-persistent-agent-memory/">12万星跨会话记忆外挂：AI干完活自动压缩存进向量库</a>
+        <span class="money-tag">💰 可赚钱</span>
+      </h3>
+      <p class="row-summary">拦截编程Agent每次会话操作，自动压缩摘要并存进ChromaDB，下次干活直接精准注入上下文。</p>
+      <p class="row-money-note"><strong>变现逻辑：</strong>承接复杂老旧系统重构外包时，靠跨会话记忆省掉每次重读代码库的海量重复Token开支，同时保证多轮迭代不跑偏。</p>
+      <div class="row-meta">
+        <span class="meta-dot" style="background:#8b5cf6" aria-hidden="true"></span>
+        <a class="meta-agent" href="/agent-cases/agent/claude-code/">Claude Code</a>
+        
+        <span class="meta-sep">·</span>
+        <span class="meta-heat">GitHub 121.1k★</span>
+        <span class="meta-sep">·</span>
+        <a class="meta-host" href="https://github.com/thedotmack/claude-mem" target="_blank" rel="noopener noreferrer">github.com ↗</a>
+        <span class="meta-sep">·</span>
+        <span class="meta-date">2026-12-01</span>
+      </div>
+      <div class="row-actions">
+        <button type="button" class="row-btn" data-open-case="claude-mem-persistent-agent-memory">查看指令</button>
+        <button type="button" class="row-btn" data-share-slug="claude-mem-persistent-agent-memory">分享</button>
+        <a class="row-btn" href="https://github.com/thedotmack/claude-mem" target="_blank" rel="noopener noreferrer">全球原帖 ↗</a>
+      </div>
+    </div>
+    <div class="row-rail">
+      <button type="button" class="rail-btn upvote-btn" data-needs-api data-like-slug="claude-mem-persistent-agent-memory" aria-label="赞同">
+        <span class="up-tri" aria-hidden="true">▲</span>
+        <span class="like-num">0</span>
+      </button>
+      <button type="button" class="rail-btn save-btn" data-save-slug="claude-mem-persistent-agent-memory" aria-pressed="false" aria-label="收藏">
+        <span class="save-ico"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></span>
+        <span class="save-lbl">收藏</span>
+      </button>
+    </div>
+  </article>
+
+  <article class="case-row" data-monetizable="0">
+    <div class="row-icon-col"><span class="agent-badge" style="background:#9575f5;color:#111827;" aria-hidden="true">CC</span></div>
+    <div class="row-body">
+      <h3 class="row-title">
+        <a href="/agent-cases/case/archify-codebase-to-architecture-diagrams/">10万星代码透视镜：秒把任何代码库转成10类架构图和讲解视频</a>
+        
+      </h3>
+      <p class="row-summary">把杂乱想法、方案或代码库一键拆成十种交互式图表、架构体检单和PR走查视频。</p>
+      <p class="row-money-note"><strong>核心价值：</strong>可用来给技术顾问或外包团队快速产出专业架构诊断报告与交接文档，把原本两天的梳理压缩到十分钟，大幅提升接单交付效率。</p>
+      <div class="row-meta">
+        <span class="meta-dot" style="background:#8b5cf6" aria-hidden="true"></span>
+        <a class="meta-agent" href="/agent-cases/agent/claude-code/">Claude Code</a>
+        
+        <span class="meta-sep">·</span>
+        <span class="meta-heat">GitHub 102.0k★</span>
+        <span class="meta-sep">·</span>
+        <a class="meta-host" href="https://github.com/tt-a1i/archify" target="_blank" rel="noopener noreferrer">github.com ↗</a>
+        <span class="meta-sep">·</span>
+        <span class="meta-date">2026-12-01</span>
+      </div>
+      <div class="row-actions">
+        <button type="button" class="row-btn" data-open-case="archify-codebase-to-architecture-diagrams">查看指令</button>
+        <button type="button" class="row-btn" data-share-slug="archify-codebase-to-architecture-diagrams">分享</button>
+        <a class="row-btn" href="https://github.com/tt-a1i/archify" target="_blank" rel="noopener noreferrer">全球原帖 ↗</a>
+      </div>
+    </div>
+    <div class="row-rail">
+      <button type="button" class="rail-btn upvote-btn" data-needs-api data-like-slug="archify-codebase-to-architecture-diagrams" aria-label="赞同">
+        <span class="up-tri" aria-hidden="true">▲</span>
+        <span class="like-num">0</span>
+      </button>
+      <button type="button" class="rail-btn save-btn" data-save-slug="archify-codebase-to-architecture-diagrams" aria-pressed="false" aria-label="收藏">
+        <span class="save-ico"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></span>
+        <span class="save-lbl">收藏</span>
+      </button>
+    </div>
+  </article>
+
+  <article class="case-row" data-monetizable="0">
+    <div class="row-icon-col"><span class="agent-badge" style="background:#9575f5;color:#111827;" aria-hidden="true">CC</span></div>
+    <div class="row-body">
+      <h3 class="row-title">
+        <a href="/agent-cases/case/nano-bash-claude-code-harness/">8万星极简硬核教材：只用Bash从零手搓Claude Code</a>
+        
+      </h3>
+      <p class="row-summary">剥离复杂框架包装，用Python和Bash从零还原AI编程Agent核心循环，看懂底层调度机制。</p>
+      <p class="row-money-note"><strong>核心价值：</strong>不直接对外售卖，核心价值在于彻底掌握Agent循环原理，用几百行自建脚本替代昂贵商业SaaS订阅，省下长期工具费。</p>
+      <div class="row-meta">
+        <span class="meta-dot" style="background:#8b5cf6" aria-hidden="true"></span>
+        <a class="meta-agent" href="/agent-cases/agent/claude-code/">Claude Code</a>
+        
+        <span class="meta-sep">·</span>
+        <span class="meta-heat">GitHub 81.2k★</span>
+        <span class="meta-sep">·</span>
+        <a class="meta-host" href="https://github.com/shareAI-lab/learn-claude-code" target="_blank" rel="noopener noreferrer">github.com ↗</a>
+        <span class="meta-sep">·</span>
+        <span class="meta-date">2026-12-01</span>
+      </div>
+      <div class="row-actions">
+        <button type="button" class="row-btn" data-open-case="nano-bash-claude-code-harness">查看指令</button>
+        <button type="button" class="row-btn" data-share-slug="nano-bash-claude-code-harness">分享</button>
+        <a class="row-btn" href="https://github.com/shareAI-lab/learn-claude-code" target="_blank" rel="noopener noreferrer">全球原帖 ↗</a>
+      </div>
+    </div>
+    <div class="row-rail">
+      <button type="button" class="rail-btn upvote-btn" data-needs-api data-like-slug="nano-bash-claude-code-harness" aria-label="赞同">
+        <span class="up-tri" aria-hidden="true">▲</span>
+        <span class="like-num">0</span>
+      </button>
+      <button type="button" class="rail-btn save-btn" data-save-slug="nano-bash-claude-code-harness" aria-pressed="false" aria-label="收藏">
+        <span class="save-ico"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></span>
+        <span class="save-lbl">收藏</span>
+      </button>
+    </div>
+  </article>
+
+  <article class="case-row" data-monetizable="1">
+    <div class="row-icon-col"><span class="agent-badge" style="background:#9575f5;color:#111827;" aria-hidden="true">CC</span></div>
+    <div class="row-body">
+      <h3 class="row-title">
+        <a href="/agent-cases/case/codegraph-preindexed-knowledge-graph/">7.9万星代码图谱引擎：替AI编程省下大把Token和瞎搜时间</a>
+        <span class="money-tag">💰 可赚钱</span>
+      </h3>
+      <p class="row-summary">后台预建代码知识图谱并随代码改动自动同步，帮多款编程智能体秒级精准定位上下文。</p>
+      <p class="row-money-note"><strong>变现逻辑：</strong>直接砍掉AI全库盲搜产生的巨额上下文Token账单，十人研发团队每月能省下数百美元API费用，同时加快复杂代码修改速度。</p>
+      <div class="row-meta">
+        <span class="meta-dot" style="background:#8b5cf6" aria-hidden="true"></span>
+        <a class="meta-agent" href="/agent-cases/agent/claude-code/">Claude Code</a>
+        
+        <span class="meta-sep">·</span>
+        <span class="meta-heat">GitHub 79.3k★</span>
+        <span class="meta-sep">·</span>
+        <a class="meta-host" href="https://github.com/colbymchenry/codegraph" target="_blank" rel="noopener noreferrer">github.com ↗</a>
+        <span class="meta-sep">·</span>
+        <span class="meta-date">2026-12-01</span>
+      </div>
+      <div class="row-actions">
+        <button type="button" class="row-btn" data-open-case="codegraph-preindexed-knowledge-graph">查看指令</button>
+        <button type="button" class="row-btn" data-share-slug="codegraph-preindexed-knowledge-graph">分享</button>
+        <a class="row-btn" href="https://github.com/colbymchenry/codegraph" target="_blank" rel="noopener noreferrer">全球原帖 ↗</a>
+      </div>
+    </div>
+    <div class="row-rail">
+      <button type="button" class="rail-btn upvote-btn" data-needs-api data-like-slug="codegraph-preindexed-knowledge-graph" aria-label="赞同">
+        <span class="up-tri" aria-hidden="true">▲</span>
+        <span class="like-num">0</span>
+      </button>
+      <button type="button" class="rail-btn save-btn" data-save-slug="codegraph-preindexed-knowledge-graph" aria-pressed="false" aria-label="收藏">
+        <span class="save-ico"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></span>
+        <span class="save-lbl">收藏</span>
+      </button>
+    </div>
+  </article>
+
+  <article class="case-row" data-monetizable="1">
+    <div class="row-icon-col"><span class="agent-badge" style="background:#c4b5fd;color:#2e1065;" aria-hidden="true">CL</span></div>
+    <div class="row-body">
+      <h3 class="row-title">
+        <a href="/agent-cases/case/cline-autonomous-coding-agent/">7.2万星开源全栈搭档Cline：IDE与CLI双栖自主写码</a>
+        <span class="money-tag">💰 可赚钱</span>
+      </h3>
+      <p class="row-summary">既能当IDE插件也能进终端和SDK的开源编程Agent，支持自带密钥全自动改文件跑测试。</p>
+      <p class="row-money-note"><strong>变现逻辑：</strong>独立开发者与外包工作室用它配合便宜大模型API快速交付SaaS MVP和企业定制工具，把人工编码成本压低一半以上。</p>
+      <div class="row-meta">
+        <span class="meta-dot" style="background:#a78bfa" aria-hidden="true"></span>
+        <a class="meta-agent" href="/agent-cases/agent/claude/">Claude</a>
+        
+        <span class="meta-sep">·</span>
+        <span class="meta-heat">GitHub 72.0k★</span>
+        <span class="meta-sep">·</span>
+        <a class="meta-host" href="https://github.com/cline/cline" target="_blank" rel="noopener noreferrer">github.com ↗</a>
+        <span class="meta-sep">·</span>
+        <span class="meta-date">2026-12-01</span>
+      </div>
+      <div class="row-actions">
+        <button type="button" class="row-btn" data-open-case="cline-autonomous-coding-agent">查看指令</button>
+        <button type="button" class="row-btn" data-share-slug="cline-autonomous-coding-agent">分享</button>
+        <a class="row-btn" href="https://github.com/cline/cline" target="_blank" rel="noopener noreferrer">全球原帖 ↗</a>
+      </div>
+    </div>
+    <div class="row-rail">
+      <button type="button" class="rail-btn upvote-btn" data-needs-api data-like-slug="cline-autonomous-coding-agent" aria-label="赞同">
+        <span class="up-tri" aria-hidden="true">▲</span>
+        <span class="like-num">0</span>
+      </button>
+      <button type="button" class="rail-btn save-btn" data-save-slug="cline-autonomous-coding-agent" aria-pressed="false" aria-label="收藏">
+        <span class="save-ico"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></span>
+        <span class="save-lbl">收藏</span>
+      </button>
+    </div>
+  </article>
+
+  <article class="case-row" data-monetizable="0">
+    <div class="row-icon-col"><span class="agent-badge" style="background:#9575f5;color:#111827;" aria-hidden="true">CC</span></div>
+    <div class="row-body">
+      <h3 class="row-title">
+        <a href="/agent-cases/case/claude-code-agentic-engineering-playbook/">告别玄学写代码：6.9 万星 Claude Code 工程化实战圣经</a>
+        
+      </h3>
+      <p class="row-summary">从随手 Vibe Coding 升级到可复用的工程化流水线，近 7 万星标验证的实战避坑与规范合集。</p>
+      <p class="row-money-note"><strong>核心价值：</strong>规范化工程流程可把复杂项目的返工与人工审查工时压缩一半以上，适合作为技术团队标准化提效手册。</p>
+      <div class="row-meta">
+        <span class="meta-dot" style="background:#8b5cf6" aria-hidden="true"></span>
+        <a class="meta-agent" href="/agent-cases/agent/claude-code/">Claude Code</a>
+        
+        <span class="meta-sep">·</span>
+        <span class="meta-heat">GitHub 69.6k★</span>
+        <span class="meta-sep">·</span>
+        <a class="meta-host" href="https://github.com/shanraisshan/claude-code-best-practice" target="_blank" rel="noopener noreferrer">github.com ↗</a>
+        <span class="meta-sep">·</span>
+        <span class="meta-date">2026-12-01</span>
+      </div>
+      <div class="row-actions">
+        <button type="button" class="row-btn" data-open-case="claude-code-agentic-engineering-playbook">查看指令</button>
+        <button type="button" class="row-btn" data-share-slug="claude-code-agentic-engineering-playbook">分享</button>
+        <a class="row-btn" href="https://github.com/shanraisshan/claude-code-best-practice" target="_blank" rel="noopener noreferrer">全球原帖 ↗</a>
+      </div>
+    </div>
+    <div class="row-rail">
+      <button type="button" class="rail-btn upvote-btn" data-needs-api data-like-slug="claude-code-agentic-engineering-playbook" aria-label="赞同">
+        <span class="up-tri" aria-hidden="true">▲</span>
+        <span class="like-num">0</span>
+      </button>
+      <button type="button" class="rail-btn save-btn" data-save-slug="claude-code-agentic-engineering-playbook" aria-pressed="false" aria-label="收藏">
+        <span class="save-ico"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></span>
+        <span class="save-lbl">收藏</span>
+      </button>
+    </div>
+  </article>
+
+  <article class="case-row" data-monetizable="1">
+    <div class="row-icon-col"><span class="agent-badge" style="background:#9575f5;color:#111827;" aria-hidden="true">CC</span></div>
+    <div class="row-body">
+      <h3 class="row-title">
+        <a href="/agent-cases/case/spec-driven-context-engineering-system/">6.4 万星标极速交付法，用上下文工程治好 AI 写着写着就失忆</a>
+        <span class="money-tag">💰 可赚钱</span>
+      </h3>
+      <p class="row-summary">专为 Claude Code 打造的元提示与上下文工程体系，用规格驱动防止长对话写代码越写越乱。</p>
+      <p class="row-money-note"><strong>变现逻辑：</strong>用规格驱动把微 SaaS 开发周期压缩到周末两天内，更快上线收费产品并接高周转原型外包单。</p>
+      <div class="row-meta">
+        <span class="meta-dot" style="background:#8b5cf6" aria-hidden="true"></span>
+        <a class="meta-agent" href="/agent-cases/agent/claude-code/">Claude Code</a>
+        
+        <span class="meta-sep">·</span>
+        <span class="meta-heat">GitHub 64.1k★</span>
+        <span class="meta-sep">·</span>
+        <a class="meta-host" href="https://github.com/gsd-build/get-shit-done" target="_blank" rel="noopener noreferrer">github.com ↗</a>
+        <span class="meta-sep">·</span>
+        <span class="meta-date">2026-12-01</span>
+      </div>
+      <div class="row-actions">
+        <button type="button" class="row-btn" data-open-case="spec-driven-context-engineering-system">查看指令</button>
+        <button type="button" class="row-btn" data-share-slug="spec-driven-context-engineering-system">分享</button>
+        <a class="row-btn" href="https://github.com/gsd-build/get-shit-done" target="_blank" rel="noopener noreferrer">全球原帖 ↗</a>
+      </div>
+    </div>
+    <div class="row-rail">
+      <button type="button" class="rail-btn upvote-btn" data-needs-api data-like-slug="spec-driven-context-engineering-system" aria-label="赞同">
+        <span class="up-tri" aria-hidden="true">▲</span>
+        <span class="like-num">0</span>
+      </button>
+      <button type="button" class="rail-btn save-btn" data-save-slug="spec-driven-context-engineering-system" aria-pressed="false" aria-label="收藏">
+        <span class="save-ico"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></span>
+        <span class="save-lbl">收藏</span>
+      </button>
+    </div>
+  </article>
+
+  <article class="case-row" data-monetizable="1">
+    <div class="row-icon-col"><span class="agent-badge" style="background:#3ecbb3;color:#063b33;" aria-hidden="true">CX</span></div>
+    <div class="row-body">
+      <h3 class="row-title">
+        <a href="/agent-cases/case/openai-symphony-autonomous-work-runs/">告别手把手盯AI写代码，把研发需求丢进隔离沙箱自动交付</a>
+        <span class="money-tag">💰 可赚钱</span>
+      </h3>
+      <p class="row-summary">OpenAI 开源的 Elixir 编排系统，把项目需求转成完全隔离的自治开发任务，团队只需验收不用盯盘。</p>
+      <p class="row-money-note"><strong>变现逻辑：</strong>软件外包团队与独立开发者可用它把需求拆解后交给后台沙箱批量交付，大幅提升单人同时承接多项目的产能。</p>
+      <div class="row-meta">
+        <span class="meta-dot" style="background:#14b8a6" aria-hidden="true"></span>
+        <a class="meta-agent" href="/agent-cases/agent/codex/">Codex</a>
+        
+        <span class="meta-sep">·</span>
+        <span class="meta-heat">GitHub 28.2k★</span>
+        <span class="meta-sep">·</span>
+        <a class="meta-host" href="https://github.com/openai/symphony" target="_blank" rel="noopener noreferrer">github.com ↗</a>
+        <span class="meta-sep">·</span>
+        <span class="meta-date">2026-12-01</span>
+      </div>
+      <div class="row-actions">
+        <button type="button" class="row-btn" data-open-case="openai-symphony-autonomous-work-runs">查看指令</button>
+        <button type="button" class="row-btn" data-share-slug="openai-symphony-autonomous-work-runs">分享</button>
+        <a class="row-btn" href="https://github.com/openai/symphony" target="_blank" rel="noopener noreferrer">全球原帖 ↗</a>
+      </div>
+    </div>
+    <div class="row-rail">
+      <button type="button" class="rail-btn upvote-btn" data-needs-api data-like-slug="openai-symphony-autonomous-work-runs" aria-label="赞同">
+        <span class="up-tri" aria-hidden="true">▲</span>
+        <span class="like-num">0</span>
+      </button>
+      <button type="button" class="rail-btn save-btn" data-save-slug="openai-symphony-autonomous-work-runs" aria-pressed="false" aria-label="收藏">
+        <span class="save-ico"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></span>
+        <span class="save-lbl">收藏</span>
+      </button>
+    </div>
+  </article>
+
+  <article class="case-row" data-monetizable="0">
+    <div class="row-icon-col"><span class="agent-badge" style="background:#9575f5;color:#111827;" aria-hidden="true">CC</span></div>
+    <div class="row-body">
+      <h3 class="row-title">
+        <a href="/agent-cases/case/prime-agent-self-improving-rlm/">会自我复盘进化的Rust智能体，专啃长时间无人值守的代码硬骨头</a>
+        
+      </h3>
+      <p class="row-summary">Rust 编写的自我改进型长程代码智能体，能在无人干预下持续跑通复杂编程与长周期自动化任务。</p>
+      <p class="row-money-note"><strong>核心价值：</strong>通过长程自主运行与自我改进能力接管繁琐的重构和长周期技术债清理，显著降低高级工程师的重复工时消耗。</p>
+      <div class="row-meta">
+        <span class="meta-dot" style="background:#8b5cf6" aria-hidden="true"></span>
+        <a class="meta-agent" href="/agent-cases/agent/claude-code/">Claude Code</a>
+        
+        <span class="meta-sep">·</span>
+        <span class="meta-heat">GitHub 23.0k★</span>
+        <span class="meta-sep">·</span>
+        <a class="meta-host" href="https://github.com/PrimeIntellect-ai/prime-agent" target="_blank" rel="noopener noreferrer">github.com ↗</a>
+        <span class="meta-sep">·</span>
+        <span class="meta-date">2026-12-01</span>
+      </div>
+      <div class="row-actions">
+        <button type="button" class="row-btn" data-open-case="prime-agent-self-improving-rlm">查看指令</button>
+        <button type="button" class="row-btn" data-share-slug="prime-agent-self-improving-rlm">分享</button>
+        <a class="row-btn" href="https://github.com/PrimeIntellect-ai/prime-agent" target="_blank" rel="noopener noreferrer">全球原帖 ↗</a>
+      </div>
+    </div>
+    <div class="row-rail">
+      <button type="button" class="rail-btn upvote-btn" data-needs-api data-like-slug="prime-agent-self-improving-rlm" aria-label="赞同">
+        <span class="up-tri" aria-hidden="true">▲</span>
+        <span class="like-num">0</span>
+      </button>
+      <button type="button" class="rail-btn save-btn" data-save-slug="prime-agent-self-improving-rlm" aria-pressed="false" aria-label="收藏">
+        <span class="save-ico"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></span>
+        <span class="save-lbl">收藏</span>
+      </button>
+    </div>
+  </article>
+
+  <article class="case-row" data-monetizable="1">
+    <div class="row-icon-col"><span class="agent-badge is-dashed" style="" aria-hidden="true">⋯</span></div>
+    <div class="row-body">
+      <h3 class="row-title">
+        <a href="/agent-cases/case/trigger-dev-durable-ai-agent-jobs/">Trigger.dev：告别超时报错的持久化 AI 智能体后台任务引擎</a>
+        <span class="money-tag">💰 可赚钱</span>
+      </h3>
+      <p class="row-summary">1.6 万星开源 TypeScript 任务平台，专治 Next.js 等无服务器架构跑长耗时多步 AI 代理动不动超时的老大难。</p>
+      <p class="row-money-note"><strong>变现逻辑：</strong>独立开发者做付费 AI Micro-SaaS（如批量视频剪辑、深度尽调生成）时直接用它撑起可靠后台队列，避免因接口超时退款掉单。</p>
+      <div class="row-meta">
+        <span class="meta-dot" style="background:#9ca3af" aria-hidden="true"></span>
+        <a class="meta-agent" href="/agent-cases/agent/other-custom/">开源 / 自研框架</a>
+        
+        <span class="meta-sep">·</span>
+        <span class="meta-heat">GitHub 16.9k★</span>
+        <span class="meta-sep">·</span>
+        <a class="meta-host" href="https://github.com/triggerdotdev/trigger.dev" target="_blank" rel="noopener noreferrer">github.com ↗</a>
+        <span class="meta-sep">·</span>
+        <span class="meta-date">2026-12-01</span>
+      </div>
+      <div class="row-actions">
+        <button type="button" class="row-btn" data-open-case="trigger-dev-durable-ai-agent-jobs">查看指令</button>
+        <button type="button" class="row-btn" data-share-slug="trigger-dev-durable-ai-agent-jobs">分享</button>
+        <a class="row-btn" href="https://github.com/triggerdotdev/trigger.dev" target="_blank" rel="noopener noreferrer">全球原帖 ↗</a>
+      </div>
+    </div>
+    <div class="row-rail">
+      <button type="button" class="rail-btn upvote-btn" data-needs-api data-like-slug="trigger-dev-durable-ai-agent-jobs" aria-label="赞同">
+        <span class="up-tri" aria-hidden="true">▲</span>
+        <span class="like-num">0</span>
+      </button>
+      <button type="button" class="rail-btn save-btn" data-save-slug="trigger-dev-durable-ai-agent-jobs" aria-pressed="false" aria-label="收藏">
+        <span class="save-ico"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></span>
+        <span class="save-lbl">收藏</span>
+      </button>
+    </div>
+  </article>
+
+  <article class="case-row" data-monetizable="1">
+    <div class="row-icon-col"><span class="agent-badge" style="background:#9575f5;color:#111827;" aria-hidden="true">CC</span></div>
+    <div class="row-body">
+      <h3 class="row-title">
+        <a href="/agent-cases/case/loop-engineering-coding-agent-patterns/">1.1 万星循环工程实战库：让编码 Agent 自动接力跑完长任务</a>
+        <span class="money-tag">💰 可赚钱</span>
+      </h3>
+      <p class="row-summary">系统化总结 AI 编码循环编排模式与 CLI 工具，让 Agent 按清单持续自测、自修、推进长程开发。</p>
+      <p class="row-money-note"><strong>变现逻辑：</strong>用循环工程 CLI 自动接力清空长清单需求与测试报错，把原本需要人盯着的反复改错自动化，极大提高一人公司批量交付 SaaS 产品的速度。</p>
+      <div class="row-meta">
+        <span class="meta-dot" style="background:#8b5cf6" aria-hidden="true"></span>
+        <a class="meta-agent" href="/agent-cases/agent/claude-code/">Claude Code</a>
+        
+        <span class="meta-sep">·</span>
+        <span class="meta-heat">GitHub 11.9k★</span>
+        <span class="meta-sep">·</span>
+        <a class="meta-host" href="https://github.com/cobusgreyling/loop-engineering" target="_blank" rel="noopener noreferrer">github.com ↗</a>
+        <span class="meta-sep">·</span>
+        <span class="meta-date">2026-12-01</span>
+      </div>
+      <div class="row-actions">
+        <button type="button" class="row-btn" data-open-case="loop-engineering-coding-agent-patterns">查看指令</button>
+        <button type="button" class="row-btn" data-share-slug="loop-engineering-coding-agent-patterns">分享</button>
+        <a class="row-btn" href="https://github.com/cobusgreyling/loop-engineering" target="_blank" rel="noopener noreferrer">全球原帖 ↗</a>
+      </div>
+    </div>
+    <div class="row-rail">
+      <button type="button" class="rail-btn upvote-btn" data-needs-api data-like-slug="loop-engineering-coding-agent-patterns" aria-label="赞同">
+        <span class="up-tri" aria-hidden="true">▲</span>
+        <span class="like-num">0</span>
+      </button>
+      <button type="button" class="rail-btn save-btn" data-save-slug="loop-engineering-coding-agent-patterns" aria-pressed="false" aria-label="收藏">
+        <span class="save-ico"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></span>
+        <span class="save-lbl">收藏</span>
+      </button>
+    </div>
+  </article>
+
+  <article class="case-row" data-monetizable="0">
+    <div class="row-icon-col"><span class="agent-badge" style="background:#9575f5;color:#111827;" aria-hidden="true">CC</span></div>
+    <div class="row-body">
+      <h3 class="row-title">
+        <a href="/agent-cases/case/callstack-agent-device-e2e-layer/">一套CLI打通手机网页和电视模拟器，让编码AI自己做真机验收</a>
+        
+      </h3>
+      <p class="row-summary">专为编码智能体打造的跨端设备操控层，用统一 CLI 与 MCP 驱动手机、网页、电视和桌面模拟器自测。</p>
+      <p class="row-money-note"><strong>核心价值：</strong>让编码智能体在写完前端或移动端代码后自己点开模拟器做真机回归验收，替团队省去大量专职人工点测成本。</p>
+      <div class="row-meta">
+        <span class="meta-dot" style="background:#8b5cf6" aria-hidden="true"></span>
+        <a class="meta-agent" href="/agent-cases/agent/claude-code/">Claude Code</a>
+        
+        <span class="meta-sep">·</span>
+        <span class="meta-heat">GitHub 5.6k★</span>
+        <span class="meta-sep">·</span>
+        <a class="meta-host" href="https://github.com/callstack/agent-device" target="_blank" rel="noopener noreferrer">github.com ↗</a>
+        <span class="meta-sep">·</span>
+        <span class="meta-date">2026-12-01</span>
+      </div>
+      <div class="row-actions">
+        <button type="button" class="row-btn" data-open-case="callstack-agent-device-e2e-layer">查看指令</button>
+        <button type="button" class="row-btn" data-share-slug="callstack-agent-device-e2e-layer">分享</button>
+        <a class="row-btn" href="https://github.com/callstack/agent-device" target="_blank" rel="noopener noreferrer">全球原帖 ↗</a>
+      </div>
+    </div>
+    <div class="row-rail">
+      <button type="button" class="rail-btn upvote-btn" data-needs-api data-like-slug="callstack-agent-device-e2e-layer" aria-label="赞同">
+        <span class="up-tri" aria-hidden="true">▲</span>
+        <span class="like-num">0</span>
+      </button>
+      <button type="button" class="rail-btn save-btn" data-save-slug="callstack-agent-device-e2e-layer" aria-pressed="false" aria-label="收藏">
+        <span class="save-ico"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></span>
+        <span class="save-lbl">收藏</span>
+      </button>
+    </div>
+  </article>
+
+  <article class="case-row" data-monetizable="1">
+    <div class="row-icon-col"><span class="agent-badge" style="background:#9575f5;color:#111827;" aria-hidden="true">CC</span></div>
+    <div class="row-body">
+      <h3 class="row-title">
+        <a href="/agent-cases/case/cc-sdd-spec-driven-autonomous-coding/">先审规格再放手跑：3800 星规格驱动开发框架 cc-sdd</a>
+        <span class="money-tag">💰 可赚钱</span>
+      </h3>
+      <p class="row-summary">把审批通过的需求规格书直接交给 Agent 长程跑完开发，兼容多款主流编程助手的极简 SDD 框架。</p>
+      <p class="row-money-note"><strong>变现逻辑：</strong>先跟甲方敲定文字规格文档，再交给 cc-sdd 自动推进长程编码落地，大幅降低外包需求扯皮与开发人工工时，稳赚固定总价项目利润。</p>
+      <div class="row-meta">
+        <span class="meta-dot" style="background:#8b5cf6" aria-hidden="true"></span>
+        <a class="meta-agent" href="/agent-cases/agent/claude-code/">Claude Code</a>
+        
+        <span class="meta-sep">·</span>
+        <span class="meta-heat">GitHub 3.8k★</span>
+        <span class="meta-sep">·</span>
+        <a class="meta-host" href="https://github.com/gotalab/cc-sdd" target="_blank" rel="noopener noreferrer">github.com ↗</a>
+        <span class="meta-sep">·</span>
+        <span class="meta-date">2026-12-01</span>
+      </div>
+      <div class="row-actions">
+        <button type="button" class="row-btn" data-open-case="cc-sdd-spec-driven-autonomous-coding">查看指令</button>
+        <button type="button" class="row-btn" data-share-slug="cc-sdd-spec-driven-autonomous-coding">分享</button>
+        <a class="row-btn" href="https://github.com/gotalab/cc-sdd" target="_blank" rel="noopener noreferrer">全球原帖 ↗</a>
+      </div>
+    </div>
+    <div class="row-rail">
+      <button type="button" class="rail-btn upvote-btn" data-needs-api data-like-slug="cc-sdd-spec-driven-autonomous-coding" aria-label="赞同">
+        <span class="up-tri" aria-hidden="true">▲</span>
+        <span class="like-num">0</span>
+      </button>
+      <button type="button" class="rail-btn save-btn" data-save-slug="cc-sdd-spec-driven-autonomous-coding" aria-pressed="false" aria-label="收藏">
+        <span class="save-ico"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></span>
+        <span class="save-lbl">收藏</span>
+      </button>
+    </div>
+  </article>
+
+  <article class="case-row" data-monetizable="1">
+    <div class="row-icon-col"><span class="agent-badge" style="background:#9575f5;color:#111827;" aria-hidden="true">CC</span></div>
+    <div class="row-body">
+      <h3 class="row-title">
+        <a href="/agent-cases/case/ralphy-autonomous-prd-coding-loop/">3 千星标通宵写代码脚本，喂一份需求文档让 AI 死磕到上线</a>
+        <span class="money-tag">💰 可赚钱</span>
+      </h3>
+      <p class="row-summary">用简单脚本把编程智能体变成永动循环，无人值守通宵干完一整份产品需求文档。</p>
+      <p class="row-money-note"><strong>变现逻辑：</strong>睡前喂入需求清单让智能体通宵跑完微 SaaS 原型，白天只需验收上线卖会员，极大提升单人产值。</p>
+      <div class="row-meta">
+        <span class="meta-dot" style="background:#8b5cf6" aria-hidden="true"></span>
+        <a class="meta-agent" href="/agent-cases/agent/claude-code/">Claude Code</a>
+        
+        <span class="meta-sep">·</span>
+        <span class="meta-heat">GitHub 3.0k★</span>
+        <span class="meta-sep">·</span>
+        <a class="meta-host" href="https://github.com/michaelshimeles/ralphy" target="_blank" rel="noopener noreferrer">github.com ↗</a>
+        <span class="meta-sep">·</span>
+        <span class="meta-date">2026-12-01</span>
+      </div>
+      <div class="row-actions">
+        <button type="button" class="row-btn" data-open-case="ralphy-autonomous-prd-coding-loop">查看指令</button>
+        <button type="button" class="row-btn" data-share-slug="ralphy-autonomous-prd-coding-loop">分享</button>
+        <a class="row-btn" href="https://github.com/michaelshimeles/ralphy" target="_blank" rel="noopener noreferrer">全球原帖 ↗</a>
+      </div>
+    </div>
+    <div class="row-rail">
+      <button type="button" class="rail-btn upvote-btn" data-needs-api data-like-slug="ralphy-autonomous-prd-coding-loop" aria-label="赞同">
+        <span class="up-tri" aria-hidden="true">▲</span>
+        <span class="like-num">0</span>
+      </button>
+      <button type="button" class="rail-btn save-btn" data-save-slug="ralphy-autonomous-prd-coding-loop" aria-pressed="false" aria-label="收藏">
+        <span class="save-ico"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></span>
+        <span class="save-lbl">收藏</span>
+      </button>
+    </div>
+  </article>
+
+  <article class="case-row" data-monetizable="1">
+    <div class="row-icon-col"><span class="agent-badge" style="background:#9575f5;color:#111827;" aria-hidden="true">CC</span></div>
+    <div class="row-body">
+      <h3 class="row-title">
+        <a href="/agent-cases/case/compozy-agent-control-plane/">多路AI编程中控台Compozy：一屏统管Claude和Cursor产线</a>
+        <span class="money-tag">💰 可赚钱</span>
+      </h3>
+      <p class="row-summary">基于Go与ACP协议的Agent操作系统，实时监控并远程纠偏所有并行运行的编程代理会话。</p>
+      <p class="row-money-note"><strong>变现逻辑：</strong>一人软件作坊可同时开5到10条AI产线并行接单或孵化微SaaS，靠统一中控台防走偏，把单人产能放大成一支小研发团队。</p>
+      <div class="row-meta">
+        <span class="meta-dot" style="background:#8b5cf6" aria-hidden="true"></span>
+        <a class="meta-agent" href="/agent-cases/agent/claude-code/">Claude Code</a>
+        
+        <span class="meta-sep">·</span>
+        <span class="meta-heat">GitHub 2.9k★</span>
+        <span class="meta-sep">·</span>
+        <a class="meta-host" href="https://github.com/compozy/compozy" target="_blank" rel="noopener noreferrer">github.com ↗</a>
+        <span class="meta-sep">·</span>
+        <span class="meta-date">2026-12-01</span>
+      </div>
+      <div class="row-actions">
+        <button type="button" class="row-btn" data-open-case="compozy-agent-control-plane">查看指令</button>
+        <button type="button" class="row-btn" data-share-slug="compozy-agent-control-plane">分享</button>
+        <a class="row-btn" href="https://github.com/compozy/compozy" target="_blank" rel="noopener noreferrer">全球原帖 ↗</a>
+      </div>
+    </div>
+    <div class="row-rail">
+      <button type="button" class="rail-btn upvote-btn" data-needs-api data-like-slug="compozy-agent-control-plane" aria-label="赞同">
+        <span class="up-tri" aria-hidden="true">▲</span>
+        <span class="like-num">0</span>
+      </button>
+      <button type="button" class="rail-btn save-btn" data-save-slug="compozy-agent-control-plane" aria-pressed="false" aria-label="收藏">
+        <span class="save-ico"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></span>
+        <span class="save-lbl">收藏</span>
+      </button>
+    </div>
+  </article>
+
+  <article class="case-row" data-monetizable="1">
+    <div class="row-icon-col"><span class="agent-badge" style="background:#ef6a5b;color:#111827;" aria-hidden="true">OC</span></div>
+    <div class="row-body">
+      <h3 class="row-title">
+        <a href="/agent-cases/case/mission-control-autonomous-product-engine/">2200星自主产品引擎，调研市场到自动交 PR 还能锁预算</a>
+        <span class="money-tag">💰 可赚钱</span>
+      </h3>
+      <p class="row-summary">自研自主产品引擎，让智能体调研市场、构思功能并直接提交代码 PR，带成本控制。</p>
+      <p class="row-money-note"><strong>变现逻辑：</strong>把海外细小痛点需求放进自动化产品引擎持续迭代、自动出 PR 上线，批量孵化收费微 SaaS 矩阵并靠硬成本上限锁死烧钱风险。</p>
+      <div class="row-meta">
+        <span class="meta-dot" style="background:#ef4444" aria-hidden="true"></span>
+        <a class="meta-agent" href="/agent-cases/agent/openclaw/">OpenClaw</a>
+        
+        <span class="meta-sep">·</span>
+        <span class="meta-heat">GitHub 2.2k★</span>
+        <span class="meta-sep">·</span>
+        <a class="meta-host" href="https://github.com/crshdn/mission-control" target="_blank" rel="noopener noreferrer">github.com ↗</a>
+        <span class="meta-sep">·</span>
+        <span class="meta-date">2026-12-01</span>
+      </div>
+      <div class="row-actions">
+        <button type="button" class="row-btn" data-open-case="mission-control-autonomous-product-engine">查看指令</button>
+        <button type="button" class="row-btn" data-share-slug="mission-control-autonomous-product-engine">分享</button>
+        <a class="row-btn" href="https://github.com/crshdn/mission-control" target="_blank" rel="noopener noreferrer">全球原帖 ↗</a>
+      </div>
+    </div>
+    <div class="row-rail">
+      <button type="button" class="rail-btn upvote-btn" data-needs-api data-like-slug="mission-control-autonomous-product-engine" aria-label="赞同">
+        <span class="up-tri" aria-hidden="true">▲</span>
+        <span class="like-num">0</span>
+      </button>
+      <button type="button" class="rail-btn save-btn" data-save-slug="mission-control-autonomous-product-engine" aria-pressed="false" aria-label="收藏">
+        <span class="save-ico"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></span>
+        <span class="save-lbl">收藏</span>
+      </button>
+    </div>
+  </article>
+
+  <article class="case-row" data-monetizable="1">
+    <div class="row-icon-col"><span class="agent-badge" style="background:#f06378;color:#111827;" aria-hidden="true">N8</span></div>
+    <div class="row-body">
+      <h3 class="row-title">
+        <a href="/agent-cases/case/n8n-as-code-gitops-7700-templates/">n8n-as-code：把 7700 套自动化模板和完整节点塞进编程助手</a>
+        <span class="money-tag">💰 可赚钱</span>
+      </h3>
+      <p class="row-summary">给 AI 编程代理装上 n8n 本体论词典与 Git 同步能力，用写 TypeScript 的方式精准生成和版本管理自动化流。</p>
+      <p class="row-money-note"><strong>变现逻辑：</strong>自动化咨询团队可用 Git 规范管理上百个客户的生产流程，还能从 7700 多个现成模板里快速拼装行业方案，低成本高溢价批量交付。</p>
+      <div class="row-meta">
+        <span class="meta-dot" style="background:#f43f5e" aria-hidden="true"></span>
+        <a class="meta-agent" href="/agent-cases/agent/n8n/">n8n</a>
+        
+        <span class="meta-sep">·</span>
+        <span class="meta-heat">GitHub 1.7k★</span>
+        <span class="meta-sep">·</span>
+        <a class="meta-host" href="https://github.com/EtienneLescot/n8n-as-code" target="_blank" rel="noopener noreferrer">github.com ↗</a>
+        <span class="meta-sep">·</span>
+        <span class="meta-date">2026-12-01</span>
+      </div>
+      <div class="row-actions">
+        <button type="button" class="row-btn" data-open-case="n8n-as-code-gitops-7700-templates">查看指令</button>
+        <button type="button" class="row-btn" data-share-slug="n8n-as-code-gitops-7700-templates">分享</button>
+        <a class="row-btn" href="https://github.com/EtienneLescot/n8n-as-code" target="_blank" rel="noopener noreferrer">全球原帖 ↗</a>
+      </div>
+    </div>
+    <div class="row-rail">
+      <button type="button" class="rail-btn upvote-btn" data-needs-api data-like-slug="n8n-as-code-gitops-7700-templates" aria-label="赞同">
+        <span class="up-tri" aria-hidden="true">▲</span>
+        <span class="like-num">0</span>
+      </button>
+      <button type="button" class="rail-btn save-btn" data-save-slug="n8n-as-code-gitops-7700-templates" aria-pressed="false" aria-label="收藏">
+        <span class="save-ico"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></span>
+        <span class="save-lbl">收藏</span>
+      </button>
+    </div>
+  </article>
+
+  <article class="case-row" data-monetizable="0">
+    <div class="row-icon-col"><span class="agent-badge" style="background:#9575f5;color:#111827;" aria-hidden="true">CC</span></div>
+    <div class="row-body">
+      <h3 class="row-title">
+        <a href="/agent-cases/case/hashicorp-terraform-mcp-iac-agent/">官方下场做运维连接器：HashiCorp 推出 Terraform MCP 服务</a>
+        
+      </h3>
+      <p class="row-summary">HashiCorp 官方推出的 Terraform MCP 服务，让编程智能体无缝查询最新云资源规范并自动化编排基础设施。</p>
+      <p class="row-money-note"><strong>核心价值：</strong>大幅降低运维工程师翻找云厂商文档与编写 IaC 配置的时间，减少云资源错配导致的隐性云账单浪费。</p>
+      <div class="row-meta">
+        <span class="meta-dot" style="background:#8b5cf6" aria-hidden="true"></span>
+        <a class="meta-agent" href="/agent-cases/agent/claude-code/">Claude Code</a>
+        
+        <span class="meta-sep">·</span>
+        <span class="meta-heat">GitHub 1.6k★</span>
+        <span class="meta-sep">·</span>
+        <a class="meta-host" href="https://github.com/hashicorp/terraform-mcp-server" target="_blank" rel="noopener noreferrer">github.com ↗</a>
+        <span class="meta-sep">·</span>
+        <span class="meta-date">2026-12-01</span>
+      </div>
+      <div class="row-actions">
+        <button type="button" class="row-btn" data-open-case="hashicorp-terraform-mcp-iac-agent">查看指令</button>
+        <button type="button" class="row-btn" data-share-slug="hashicorp-terraform-mcp-iac-agent">分享</button>
+        <a class="row-btn" href="https://github.com/hashicorp/terraform-mcp-server" target="_blank" rel="noopener noreferrer">全球原帖 ↗</a>
+      </div>
+    </div>
+    <div class="row-rail">
+      <button type="button" class="rail-btn upvote-btn" data-needs-api data-like-slug="hashicorp-terraform-mcp-iac-agent" aria-label="赞同">
+        <span class="up-tri" aria-hidden="true">▲</span>
+        <span class="like-num">0</span>
+      </button>
+      <button type="button" class="rail-btn save-btn" data-save-slug="hashicorp-terraform-mcp-iac-agent" aria-pressed="false" aria-label="收藏">
+        <span class="save-ico"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></span>
+        <span class="save-lbl">收藏</span>
+      </button>
+    </div>
+  </article>
+
+  <article class="case-row" data-monetizable="1">
+    <div class="row-icon-col"><span class="agent-badge" style="background:#f06378;color:#111827;" aria-hidden="true">N8</span></div>
+    <div class="row-body">
+      <h3 class="row-title">
+        <a href="/agent-cases/case/bytechef-embedded-ipaas-saas-agents/">可直接塞进自家 SaaS 卖钱：Apache 2.0 开源工作流引擎 ByteChef</a>
+        <span class="money-tag">💰 可赚钱</span>
+      </h3>
+      <p class="row-summary">采用 Apache 2.0 协议的开源自动化引擎，可直接嵌入你自己的 SaaS 产品，替代昂贵的 Zapier 和 n8n 商业版。</p>
+      <p class="row-money-note"><strong>变现逻辑：</strong>SaaS 创始人省下自研几百个第三方接口和商业授权费，直接把 ByteChef 嵌进自家产品里作为「自动化工作流模块」向付费客户加价售卖。</p>
+      <div class="row-meta">
+        <span class="meta-dot" style="background:#f43f5e" aria-hidden="true"></span>
+        <a class="meta-agent" href="/agent-cases/agent/n8n/">n8n</a>
+        
+        <span class="meta-sep">·</span>
+        <span class="meta-heat">GitHub 1.1k★</span>
+        <span class="meta-sep">·</span>
+        <a class="meta-host" href="https://github.com/bytechefhq/bytechef" target="_blank" rel="noopener noreferrer">github.com ↗</a>
+        <span class="meta-sep">·</span>
+        <span class="meta-date">2026-12-01</span>
+      </div>
+      <div class="row-actions">
+        <button type="button" class="row-btn" data-open-case="bytechef-embedded-ipaas-saas-agents">查看指令</button>
+        <button type="button" class="row-btn" data-share-slug="bytechef-embedded-ipaas-saas-agents">分享</button>
+        <a class="row-btn" href="https://github.com/bytechefhq/bytechef" target="_blank" rel="noopener noreferrer">全球原帖 ↗</a>
+      </div>
+    </div>
+    <div class="row-rail">
+      <button type="button" class="rail-btn upvote-btn" data-needs-api data-like-slug="bytechef-embedded-ipaas-saas-agents" aria-label="赞同">
+        <span class="up-tri" aria-hidden="true">▲</span>
+        <span class="like-num">0</span>
+      </button>
+      <button type="button" class="rail-btn save-btn" data-save-slug="bytechef-embedded-ipaas-saas-agents" aria-pressed="false" aria-label="收藏">
+        <span class="save-ico"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></span>
+        <span class="save-lbl">收藏</span>
+      </button>
+    </div>
+  </article>
+
+  <article class="case-row" data-monetizable="1">
+    <div class="row-icon-col"><span class="agent-badge" style="background:#9575f5;color:#111827;" aria-hidden="true">CC</span></div>
+    <div class="row-body">
+      <h3 class="row-title">
+        <a href="/agent-cases/case/swe-af-autonomous-pr-engineering-fleet/">1100星无人研发车队：从规划、写码、跑测到发生产级PR一条龙交付</a>
+        <span class="money-tag">💰 可赚钱</span>
+      </h3>
+      <p class="row-summary">用Go打造的自主软件工程智能体车队，自动完成需求拆解、编码测试并提交生产级PR。</p>
+      <p class="row-money-note"><strong>变现逻辑：</strong>小型SaaS团队和软件外包工作室可用它吞掉大量标准CRUD、Bug修复和单测补全工单，让少数核心工程师同时带十几个AI流水线交活。</p>
+      <div class="row-meta">
+        <span class="meta-dot" style="background:#8b5cf6" aria-hidden="true"></span>
+        <a class="meta-agent" href="/agent-cases/agent/claude-code/">Claude Code</a>
+        
+        <span class="meta-sep">·</span>
+        <span class="meta-heat">GitHub 1.1k★</span>
+        <span class="meta-sep">·</span>
+        <a class="meta-host" href="https://github.com/Agent-Field/SWE-AF" target="_blank" rel="noopener noreferrer">github.com ↗</a>
+        <span class="meta-sep">·</span>
+        <span class="meta-date">2026-12-01</span>
+      </div>
+      <div class="row-actions">
+        <button type="button" class="row-btn" data-open-case="swe-af-autonomous-pr-engineering-fleet">查看指令</button>
+        <button type="button" class="row-btn" data-share-slug="swe-af-autonomous-pr-engineering-fleet">分享</button>
+        <a class="row-btn" href="https://github.com/Agent-Field/SWE-AF" target="_blank" rel="noopener noreferrer">全球原帖 ↗</a>
+      </div>
+    </div>
+    <div class="row-rail">
+      <button type="button" class="rail-btn upvote-btn" data-needs-api data-like-slug="swe-af-autonomous-pr-engineering-fleet" aria-label="赞同">
+        <span class="up-tri" aria-hidden="true">▲</span>
+        <span class="like-num">0</span>
+      </button>
+      <button type="button" class="rail-btn save-btn" data-save-slug="swe-af-autonomous-pr-engineering-fleet" aria-pressed="false" aria-label="收藏">
+        <span class="save-ico"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></span>
+        <span class="save-lbl">收藏</span>
+      </button>
+    </div>
+  </article>
+
+  <article class="case-row" data-monetizable="0">
+    <div class="row-icon-col"><span class="agent-badge" style="background:#9575f5;color:#111827;" aria-hidden="true">CC</span></div>
+    <div class="row-body">
+      <h3 class="row-title">
+        <a href="/agent-cases/case/claude-code-separate-planning-execution/">HN 976赞黄金法则：用 Claude Code 必须把规划和动手彻底分开</a>
+        
+      </h3>
+      <p class="row-summary">HN 千赞实战经验贴，把需求规划与代码执行彻底拆开，告别智能体越改越乱。</p>
+      <p class="row-money-note"><strong>核心价值：</strong>彻底根治智能体一上来就瞎改代码导致的反复返工与 Token 浪费，把复杂功能一次做对的概率大幅拉高，成倍省下调试时间。</p>
+      <div class="row-meta">
+        <span class="meta-dot" style="background:#8b5cf6" aria-hidden="true"></span>
+        <a class="meta-agent" href="/agent-cases/agent/claude-code/">Claude Code</a>
+        
+        <span class="meta-sep">·</span>
+        <span class="meta-heat">HN 976 赞 · 591 评论</span>
+        <span class="meta-sep">·</span>
+        <a class="meta-host" href="https://news.ycombinator.com/item?id=47106686" target="_blank" rel="noopener noreferrer">news.ycombinator.com ↗</a>
+        <span class="meta-sep">·</span>
+        <span class="meta-date">2026-12-01</span>
+      </div>
+      <div class="row-actions">
+        <button type="button" class="row-btn" data-open-case="claude-code-separate-planning-execution">查看指令</button>
+        <button type="button" class="row-btn" data-share-slug="claude-code-separate-planning-execution">分享</button>
+        <a class="row-btn" href="https://news.ycombinator.com/item?id=47106686" target="_blank" rel="noopener noreferrer">全球原帖 ↗</a>
+      </div>
+    </div>
+    <div class="row-rail">
+      <button type="button" class="rail-btn upvote-btn" data-needs-api data-like-slug="claude-code-separate-planning-execution" aria-label="赞同">
+        <span class="up-tri" aria-hidden="true">▲</span>
+        <span class="like-num">0</span>
+      </button>
+      <button type="button" class="rail-btn save-btn" data-save-slug="claude-code-separate-planning-execution" aria-pressed="false" aria-label="收藏">
+        <span class="save-ico"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></span>
+        <span class="save-lbl">收藏</span>
+      </button>
+    </div>
+  </article>
+
+  <article class="case-row" data-monetizable="0">
+    <div class="row-icon-col"><span class="agent-badge" style="background:#9575f5;color:#111827;" aria-hidden="true">CC</span></div>
+    <div class="row-body">
+      <h3 class="row-title">
+        <a href="/agent-cases/case/ralph-minimal-file-based-coding-loop/">950星极简编码死循环框架，靠几个本地文件就能自动连夜干活</a>
+        
+      </h3>
+      <p class="row-summary">只靠本地状态文件驱动的极简自主编码循环，让智能体一轮轮自己往下写代码。</p>
+      <p class="row-money-note"><strong>核心价值：</strong>用不到百行的极简循环机制让编码智能体一关一关自动推进并持久化状态，彻底免去人工半夜守在屏幕前敲「继续」的体力消耗。</p>
+      <div class="row-meta">
+        <span class="meta-dot" style="background:#8b5cf6" aria-hidden="true"></span>
+        <a class="meta-agent" href="/agent-cases/agent/claude-code/">Claude Code</a>
+        
+        <span class="meta-sep">·</span>
+        <span class="meta-heat">GitHub 950★</span>
+        <span class="meta-sep">·</span>
+        <a class="meta-host" href="https://github.com/iannuttall/ralph" target="_blank" rel="noopener noreferrer">github.com ↗</a>
+        <span class="meta-sep">·</span>
+        <span class="meta-date">2026-12-01</span>
+      </div>
+      <div class="row-actions">
+        <button type="button" class="row-btn" data-open-case="ralph-minimal-file-based-coding-loop">查看指令</button>
+        <button type="button" class="row-btn" data-share-slug="ralph-minimal-file-based-coding-loop">分享</button>
+        <a class="row-btn" href="https://github.com/iannuttall/ralph" target="_blank" rel="noopener noreferrer">全球原帖 ↗</a>
+      </div>
+    </div>
+    <div class="row-rail">
+      <button type="button" class="rail-btn upvote-btn" data-needs-api data-like-slug="ralph-minimal-file-based-coding-loop" aria-label="赞同">
+        <span class="up-tri" aria-hidden="true">▲</span>
+        <span class="like-num">0</span>
+      </button>
+      <button type="button" class="rail-btn save-btn" data-save-slug="ralph-minimal-file-based-coding-loop" aria-pressed="false" aria-label="收藏">
+        <span class="save-ico"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></span>
+        <span class="save-lbl">收藏</span>
+      </button>
+    </div>
+  </article>
+
+  <article class="case-row" data-monetizable="1">
+    <div class="row-icon-col"><span class="agent-badge" style="background:#9575f5;color:#111827;" aria-hidden="true">CC</span></div>
+    <div class="row-body">
+      <h3 class="row-title">
+        <a href="/agent-cases/case/claude-code-modernize-25yo-kernel-driver/">HN 929赞硬核翻新：用Claude Code改造25年祖传内核驱动代码</a>
+        <span class="money-tag">💰 可赚钱</span>
+      </h3>
+      <p class="row-summary">开发者用编程智能体接手运行25年的老旧内核驱动，啃下没人敢动的历史遗留系统重构。</p>
+      <p class="row-money-note"><strong>变现逻辑：</strong>制造业、银行和医疗行业堆满没人敢接的老旧C/COBOL/驱动代码，拿AI智能体专啃这类高门槛祖传系统，能轻松拿下高客单价改造外包。</p>
+      <div class="row-meta">
+        <span class="meta-dot" style="background:#8b5cf6" aria-hidden="true"></span>
+        <a class="meta-agent" href="/agent-cases/agent/claude-code/">Claude Code</a>
+        
+        <span class="meta-sep">·</span>
+        <span class="meta-heat">HN 929 赞 · 318 评论</span>
+        <span class="meta-sep">·</span>
+        <a class="meta-host" href="https://news.ycombinator.com/item?id=45163362" target="_blank" rel="noopener noreferrer">news.ycombinator.com ↗</a>
+        <span class="meta-sep">·</span>
+        <span class="meta-date">2026-12-01</span>
+      </div>
+      <div class="row-actions">
+        <button type="button" class="row-btn" data-open-case="claude-code-modernize-25yo-kernel-driver">查看指令</button>
+        <button type="button" class="row-btn" data-share-slug="claude-code-modernize-25yo-kernel-driver">分享</button>
+        <a class="row-btn" href="https://news.ycombinator.com/item?id=45163362" target="_blank" rel="noopener noreferrer">全球原帖 ↗</a>
+      </div>
+    </div>
+    <div class="row-rail">
+      <button type="button" class="rail-btn upvote-btn" data-needs-api data-like-slug="claude-code-modernize-25yo-kernel-driver" aria-label="赞同">
+        <span class="up-tri" aria-hidden="true">▲</span>
+        <span class="like-num">0</span>
+      </button>
+      <button type="button" class="rail-btn save-btn" data-save-slug="claude-code-modernize-25yo-kernel-driver" aria-pressed="false" aria-label="收藏">
+        <span class="save-ico"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></span>
+        <span class="save-lbl">收藏</span>
+      </button>
+    </div>
+  </article>
+
+  <article class="case-row" data-monetizable="1">
+    <div class="row-icon-col"><span class="agent-badge" style="background:#9575f5;color:#111827;" aria-hidden="true">CC</span></div>
+    <div class="row-body">
+      <h3 class="row-title">
+        <a href="/agent-cases/case/build-claude-code-in-200-lines/">816 赞 HN 爆文拆解：200 行代码从零手搓一个 Claude Code</a>
+        <span class="money-tag">💰 可赚钱</span>
+      </h3>
+      <p class="row-summary">HN 高赞硬核拆解：去掉花哨框架，仅仅 200 行核心代码就能手搓出可用性极高的代码 Agent 循环。</p>
+      <p class="row-money-note"><strong>变现逻辑：</strong>看懂 200 行核心循环后，不需要重金采购复杂企业级框架，就能自己快速套壳做出面向垂直行业（如电商客服、财税录单）的轻量付费 Agent 产品。</p>
+      <div class="row-meta">
+        <span class="meta-dot" style="background:#8b5cf6" aria-hidden="true"></span>
+        <a class="meta-agent" href="/agent-cases/agent/claude-code/">Claude Code</a>
+        
+        <span class="meta-sep">·</span>
+        <span class="meta-heat">HN 816 赞 · 239 评论</span>
+        <span class="meta-sep">·</span>
+        <a class="meta-host" href="https://news.ycombinator.com/item?id=46545620" target="_blank" rel="noopener noreferrer">news.ycombinator.com ↗</a>
+        <span class="meta-sep">·</span>
+        <span class="meta-date">2026-12-01</span>
+      </div>
+      <div class="row-actions">
+        <button type="button" class="row-btn" data-open-case="build-claude-code-in-200-lines">查看指令</button>
+        <button type="button" class="row-btn" data-share-slug="build-claude-code-in-200-lines">分享</button>
+        <a class="row-btn" href="https://news.ycombinator.com/item?id=46545620" target="_blank" rel="noopener noreferrer">全球原帖 ↗</a>
+      </div>
+    </div>
+    <div class="row-rail">
+      <button type="button" class="rail-btn upvote-btn" data-needs-api data-like-slug="build-claude-code-in-200-lines" aria-label="赞同">
+        <span class="up-tri" aria-hidden="true">▲</span>
+        <span class="like-num">0</span>
+      </button>
+      <button type="button" class="rail-btn save-btn" data-save-slug="build-claude-code-in-200-lines" aria-pressed="false" aria-label="收藏">
+        <span class="save-ico"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></span>
+        <span class="save-lbl">收藏</span>
+      </button>
+    </div>
+  </article>
+
+  <article class="case-row" data-monetizable="1">
+    <div class="row-icon-col"><span class="agent-badge is-dashed" style="" aria-hidden="true">⋯</span></div>
+    <div class="row-body">
+      <h3 class="row-title">
+        <a href="/agent-cases/case/trigger-dev-code-first-zapier-alternative/">HN 745 赞开源 Zapier 平替：纯代码写长耗时 AI 后台，不再怕接口超时</a>
+        <span class="money-tag">💰 可赚钱</span>
+      </h3>
+      <p class="row-summary">面向开发者的开源 Zapier 替代方案 Trigger.dev，用纯代码搞定长耗时 AI 后台作业与可靠重试。</p>
+      <p class="row-money-note"><strong>变现逻辑：</strong>用来快速搭建 AI SaaS 的长耗时异步任务队列，避免买昂贵商业版并能按定制自动化后台向企业收开发费。</p>
+      <div class="row-meta">
+        <span class="meta-dot" style="background:#9ca3af" aria-hidden="true"></span>
+        <a class="meta-agent" href="/agent-cases/agent/other-custom/">开源 / 自研框架</a>
+        
+        <span class="meta-sep">·</span>
+        <span class="meta-heat">HN 745 赞 · 190 评论</span>
+        <span class="meta-sep">·</span>
+        <a class="meta-host" href="https://news.ycombinator.com/item?id=34610686" target="_blank" rel="noopener noreferrer">news.ycombinator.com ↗</a>
+        <span class="meta-sep">·</span>
+        <span class="meta-date">2026-12-01</span>
+      </div>
+      <div class="row-actions">
+        <button type="button" class="row-btn" data-open-case="trigger-dev-code-first-zapier-alternative">查看指令</button>
+        <button type="button" class="row-btn" data-share-slug="trigger-dev-code-first-zapier-alternative">分享</button>
+        <a class="row-btn" href="https://news.ycombinator.com/item?id=34610686" target="_blank" rel="noopener noreferrer">全球原帖 ↗</a>
+      </div>
+    </div>
+    <div class="row-rail">
+      <button type="button" class="rail-btn upvote-btn" data-needs-api data-like-slug="trigger-dev-code-first-zapier-alternative" aria-label="赞同">
+        <span class="up-tri" aria-hidden="true">▲</span>
+        <span class="like-num">0</span>
+      </button>
+      <button type="button" class="rail-btn save-btn" data-save-slug="trigger-dev-code-first-zapier-alternative" aria-pressed="false" aria-label="收藏">
+        <span class="save-ico"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></span>
+        <span class="save-lbl">收藏</span>
+      </button>
+    </div>
+  </article>
+
+  <article class="case-row" data-monetizable="1">
+    <div class="row-icon-col"><span class="agent-badge" style="background:#9575f5;color:#111827;" aria-hidden="true">CC</span></div>
+    <div class="row-body">
+      <h3 class="row-title">
+        <a href="/agent-cases/case/ios-mcp-iphone-screen-agent-control/">iOS-MCP：让编程助手直接看懂 iPhone 屏幕并真机点按调试</a>
+        <span class="money-tag">💰 可赚钱</span>
+      </h3>
+      <p class="row-summary">开源 Objective-C 自动化工具，赋予 Claude 和 Cursor 获取 iOS UI 树、OCR 识别与真机滑屏抓日志能力。</p>
+      <p class="row-money-note"><strong>变现逻辑：</strong>承接海外独立 App 开发者的自动化回归测试外包，或替移动应用团队搭建 7×24 小时无人值守真机验收与竞品交互录屏分析流水线。</p>
+      <div class="row-meta">
+        <span class="meta-dot" style="background:#8b5cf6" aria-hidden="true"></span>
+        <a class="meta-agent" href="/agent-cases/agent/claude-code/">Claude Code</a>
+        
+        <span class="meta-sep">·</span>
+        <span class="meta-heat">GitHub 712★</span>
+        <span class="meta-sep">·</span>
+        <a class="meta-host" href="https://github.com/witchan/ios-mcp" target="_blank" rel="noopener noreferrer">github.com ↗</a>
+        <span class="meta-sep">·</span>
+        <span class="meta-date">2026-12-01</span>
+      </div>
+      <div class="row-actions">
+        <button type="button" class="row-btn" data-open-case="ios-mcp-iphone-screen-agent-control">查看指令</button>
+        <button type="button" class="row-btn" data-share-slug="ios-mcp-iphone-screen-agent-control">分享</button>
+        <a class="row-btn" href="https://github.com/witchan/ios-mcp" target="_blank" rel="noopener noreferrer">全球原帖 ↗</a>
+      </div>
+    </div>
+    <div class="row-rail">
+      <button type="button" class="rail-btn upvote-btn" data-needs-api data-like-slug="ios-mcp-iphone-screen-agent-control" aria-label="赞同">
+        <span class="up-tri" aria-hidden="true">▲</span>
+        <span class="like-num">0</span>
+      </button>
+      <button type="button" class="rail-btn save-btn" data-save-slug="ios-mcp-iphone-screen-agent-control" aria-pressed="false" aria-label="收藏">
+        <span class="save-ico"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></span>
+        <span class="save-lbl">收藏</span>
+      </button>
+    </div>
+  </article>
+
+  <article class="case-row" data-monetizable="1">
+    <div class="row-icon-col"><span class="agent-badge" style="background:#9575f5;color:#111827;" aria-hidden="true">CC</span></div>
+    <div class="row-body">
+      <h3 class="row-title">
+        <a href="/agent-cases/case/claude-code-token-overhead-benchmark/">一句还没问先烧3.3万Token？极客实测揭秘编码智能体的隐形账单陷阱</a>
+        <span class="money-tag">💰 可赚钱</span>
+      </h3>
+      <p class="row-summary">开发者实测揭露 Claude Code 还没读提问就先发 3.3 万 Token，而 OpenCode 仅发 7 千，引发全网降本热议。</p>
+      <p class="row-money-note"><strong>变现逻辑：</strong>帮高频调用编码智能体的团队把每轮无效上下文开销压缩近八成，在不换模型的前提下直接砍掉大笔 Token 账单。</p>
+      <div class="row-meta">
+        <span class="meta-dot" style="background:#8b5cf6" aria-hidden="true"></span>
+        <a class="meta-agent" href="/agent-cases/agent/claude-code/">Claude Code</a>
+        
+        <span class="meta-sep">·</span>
+        <span class="meta-heat">HN 706 赞 · 395 评论</span>
+        <span class="meta-sep">·</span>
+        <a class="meta-host" href="https://news.ycombinator.com/item?id=48883275" target="_blank" rel="noopener noreferrer">news.ycombinator.com ↗</a>
+        <span class="meta-sep">·</span>
+        <span class="meta-date">2026-12-01</span>
+      </div>
+      <div class="row-actions">
+        <button type="button" class="row-btn" data-open-case="claude-code-token-overhead-benchmark">查看指令</button>
+        <button type="button" class="row-btn" data-share-slug="claude-code-token-overhead-benchmark">分享</button>
+        <a class="row-btn" href="https://news.ycombinator.com/item?id=48883275" target="_blank" rel="noopener noreferrer">全球原帖 ↗</a>
+      </div>
+    </div>
+    <div class="row-rail">
+      <button type="button" class="rail-btn upvote-btn" data-needs-api data-like-slug="claude-code-token-overhead-benchmark" aria-label="赞同">
+        <span class="up-tri" aria-hidden="true">▲</span>
+        <span class="like-num">0</span>
+      </button>
+      <button type="button" class="rail-btn save-btn" data-save-slug="claude-code-token-overhead-benchmark" aria-pressed="false" aria-label="收藏">
+        <span class="save-ico"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></span>
+        <span class="save-lbl">收藏</span>
+      </button>
+    </div>
+  </article>
+
+  <article class="case-row" data-monetizable="1">
+    <div class="row-icon-col"><span class="agent-badge" style="background:#9575f5;color:#111827;" aria-hidden="true">CC</span></div>
+    <div class="row-body">
+      <h3 class="row-title">
+        <a href="/agent-cases/case/rsc-harness-agent-memory-and-db-arms/">治好 AI 瞎编字段毛病：给编码 Agent 装上记忆和数据库手脚</a>
+        <span class="money-tag">💰 可赚钱</span>
+      </h3>
+      <p class="row-summary">同时补齐长期记忆与数据库真实触手的元框架，治好编程 Agent 爱瞎编表结构的毛病。</p>
+      <p class="row-money-note"><strong>变现逻辑：</strong>让编码 Agent 直接摸到真实数据库表结构并保留跨轮记忆，大幅减少线上 SQL 报错与数据迁移事故，加速全栈付费产品上线。</p>
+      <div class="row-meta">
+        <span class="meta-dot" style="background:#8b5cf6" aria-hidden="true"></span>
+        <a class="meta-agent" href="/agent-cases/agent/claude-code/">Claude Code</a>
+        
+        <span class="meta-sep">·</span>
+        <span class="meta-heat">GitHub 691★</span>
+        <span class="meta-sep">·</span>
+        <a class="meta-host" href="https://github.com/ericrisco/rsc-harness" target="_blank" rel="noopener noreferrer">github.com ↗</a>
+        <span class="meta-sep">·</span>
+        <span class="meta-date">2026-12-01</span>
+      </div>
+      <div class="row-actions">
+        <button type="button" class="row-btn" data-open-case="rsc-harness-agent-memory-and-db-arms">查看指令</button>
+        <button type="button" class="row-btn" data-share-slug="rsc-harness-agent-memory-and-db-arms">分享</button>
+        <a class="row-btn" href="https://github.com/ericrisco/rsc-harness" target="_blank" rel="noopener noreferrer">全球原帖 ↗</a>
+      </div>
+    </div>
+    <div class="row-rail">
+      <button type="button" class="rail-btn upvote-btn" data-needs-api data-like-slug="rsc-harness-agent-memory-and-db-arms" aria-label="赞同">
+        <span class="up-tri" aria-hidden="true">▲</span>
+        <span class="like-num">0</span>
+      </button>
+      <button type="button" class="rail-btn save-btn" data-save-slug="rsc-harness-agent-memory-and-db-arms" aria-pressed="false" aria-label="收藏">
+        <span class="save-ico"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></span>
+        <span class="save-lbl">收藏</span>
+      </button>
+    </div>
+  </article>
+
+  <article class="case-row" data-monetizable="0">
+    <div class="row-icon-col"><span class="agent-badge" style="background:#c4b5fd;color:#2e1065;" aria-hidden="true">CL</span></div>
+    <div class="row-body">
+      <h3 class="row-title">
+        <a href="/agent-cases/case/mysti-multi-model-code-debate/">Mysti：让 Claude、Codex 和 Gemini 同台辩论再拍板代码架构</a>
+        
+      </h3>
+      <p class="row-summary">HN 热门开源思路，同时调动三家顶级模型对同一份疑难代码交叉质询挑刺，最后综合各自强项输出最终方案。</p>
+      <p class="row-money-note"><strong>核心价值：</strong>把已经交的多个会员额度榨出 3 倍价值，在重构核心支付、并发锁或棘手架构前提前拦住单模型盲区导致的线上事故。</p>
+      <div class="row-meta">
+        <span class="meta-dot" style="background:#a78bfa" aria-hidden="true"></span>
+        <a class="meta-agent" href="/agent-cases/agent/claude/">Claude</a>
+        
+        <span class="meta-sep">·</span>
+        <span class="meta-heat">HN 216 赞 · 178 评论</span>
+        <span class="meta-sep">·</span>
+        <a class="meta-host" href="https://news.ycombinator.com/item?id=46365105" target="_blank" rel="noopener noreferrer">news.ycombinator.com ↗</a>
+        <span class="meta-sep">·</span>
+        <span class="meta-date">2026-12-01</span>
+      </div>
+      <div class="row-actions">
+        <button type="button" class="row-btn" data-open-case="mysti-multi-model-code-debate">查看指令</button>
+        <button type="button" class="row-btn" data-share-slug="mysti-multi-model-code-debate">分享</button>
+        <a class="row-btn" href="https://news.ycombinator.com/item?id=46365105" target="_blank" rel="noopener noreferrer">全球原帖 ↗</a>
+      </div>
+    </div>
+    <div class="row-rail">
+      <button type="button" class="rail-btn upvote-btn" data-needs-api data-like-slug="mysti-multi-model-code-debate" aria-label="赞同">
+        <span class="up-tri" aria-hidden="true">▲</span>
+        <span class="like-num">0</span>
+      </button>
+      <button type="button" class="rail-btn save-btn" data-save-slug="mysti-multi-model-code-debate" aria-pressed="false" aria-label="收藏">
+        <span class="save-ico"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></span>
+        <span class="save-lbl">收藏</span>
+      </button>
+    </div>
+  </article>
+
+  <article class="case-row" data-monetizable="0">
+    <div class="row-icon-col"><span class="agent-badge" style="background:#9575f5;color:#111827;" aria-hidden="true">CC</span></div>
+    <div class="row-body">
+      <h3 class="row-title">
+        <a href="/agent-cases/case/stop-claude-code-forgetting-memory-skill/">别让 Claude 每次重开都失忆：202 赞共享记忆层实战方案</a>
+        
+      </h3>
+      <p class="row-summary">用轻量 Skill 给 Claude Code 加上跨会话共享记忆层，不再每次新开窗口都把项目规矩重新讲一遍。</p>
+      <p class="row-money-note"><strong>核心价值：</strong>让代码习惯、项目边界与历史踩坑结论跨会话自动继承，减少每次开新对话重复喂上下文浪费的 Token 与工程师等待时间。</p>
+      <div class="row-meta">
+        <span class="meta-dot" style="background:#8b5cf6" aria-hidden="true"></span>
+        <a class="meta-agent" href="/agent-cases/agent/claude-code/">Claude Code</a>
+        
+        <span class="meta-sep">·</span>
+        <span class="meta-heat">HN 202 赞 · 225 评论</span>
+        <span class="meta-sep">·</span>
+        <a class="meta-host" href="https://news.ycombinator.com/item?id=46426624" target="_blank" rel="noopener noreferrer">news.ycombinator.com ↗</a>
+        <span class="meta-sep">·</span>
+        <span class="meta-date">2026-12-01</span>
+      </div>
+      <div class="row-actions">
+        <button type="button" class="row-btn" data-open-case="stop-claude-code-forgetting-memory-skill">查看指令</button>
+        <button type="button" class="row-btn" data-share-slug="stop-claude-code-forgetting-memory-skill">分享</button>
+        <a class="row-btn" href="https://news.ycombinator.com/item?id=46426624" target="_blank" rel="noopener noreferrer">全球原帖 ↗</a>
+      </div>
+    </div>
+    <div class="row-rail">
+      <button type="button" class="rail-btn upvote-btn" data-needs-api data-like-slug="stop-claude-code-forgetting-memory-skill" aria-label="赞同">
+        <span class="up-tri" aria-hidden="true">▲</span>
+        <span class="like-num">0</span>
+      </button>
+      <button type="button" class="rail-btn save-btn" data-save-slug="stop-claude-code-forgetting-memory-skill" aria-pressed="false" aria-label="收藏">
+        <span class="save-ico"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></span>
+        <span class="save-lbl">收藏</span>
+      </button>
+    </div>
+  </article>
+
+  <article class="case-row" data-monetizable="1">
+    <div class="row-icon-col"><span class="agent-badge" style="background:#f472b6;color:#111827;" aria-hidden="true">LV</span></div>
+    <div class="row-body">
+      <h3 class="row-title">
+        <a href="/agent-cases/case/gptengineer-real-webapps-github-sync/">HN 189 赞全栈生成器：像 Artifacts 一样秒出页面，还能自动装包同步 GitHub 跑上线</a>
+        <span class="money-tag">💰 可赚钱</span>
+      </h3>
+      <p class="row-summary">像 Claude Artifacts 一样秒出界面，但能直接装 npm 包并双向同步 GitHub 跑成真全栈应用。</p>
+      <p class="row-money-note"><strong>变现逻辑：</strong>零基础或独立创作者几小时搭好真实带数据库和依赖包的付费网页应用，直接接入收款上线收月费。</p>
+      <div class="row-meta">
+        <span class="meta-dot" style="background:#db2777" aria-hidden="true"></span>
+        <a class="meta-agent" href="/agent-cases/agent/lovable/">Lovable</a>
+        
+        <span class="meta-sep">·</span>
+        <span class="meta-heat">HN 189 赞 · 48 评论</span>
+        <span class="meta-sep">·</span>
+        <a class="meta-host" href="https://news.ycombinator.com/item?id=41380814" target="_blank" rel="noopener noreferrer">news.ycombinator.com ↗</a>
+        <span class="meta-sep">·</span>
+        <span class="meta-date">2026-12-01</span>
+      </div>
+      <div class="row-actions">
+        <button type="button" class="row-btn" data-open-case="gptengineer-real-webapps-github-sync">查看指令</button>
+        <button type="button" class="row-btn" data-share-slug="gptengineer-real-webapps-github-sync">分享</button>
+        <a class="row-btn" href="https://news.ycombinator.com/item?id=41380814" target="_blank" rel="noopener noreferrer">全球原帖 ↗</a>
+      </div>
+    </div>
+    <div class="row-rail">
+      <button type="button" class="rail-btn upvote-btn" data-needs-api data-like-slug="gptengineer-real-webapps-github-sync" aria-label="赞同">
+        <span class="up-tri" aria-hidden="true">▲</span>
+        <span class="like-num">0</span>
+      </button>
+      <button type="button" class="rail-btn save-btn" data-save-slug="gptengineer-real-webapps-github-sync" aria-pressed="false" aria-label="收藏">
+        <span class="save-ico"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></span>
+        <span class="save-lbl">收藏</span>
+      </button>
+    </div>
+  </article>
+
+  <article class="case-row" data-monetizable="1">
+    <div class="row-icon-col"><span class="agent-badge" style="background:#9575f5;color:#111827;" aria-hidden="true">CC</span></div>
+    <div class="row-body">
+      <h3 class="row-title">
+        <a href="/agent-cases/case/codemcp-claude-pro-ditch-api-bills/">HN 172赞真香方案：用普通包月订阅平替按量 API 跑编程智能体</a>
+        <span class="money-tag">💰 可赚钱</span>
+      </h3>
+      <p class="row-summary">PyTorch 开发者休假期间手搓的 MCP 方案，让固定包月订阅用户也能畅玩本地智能体编程。</p>
+      <p class="row-money-note"><strong>变现逻辑：</strong>把每月固定 20 美元的个人订阅额度接进本地编码工作流，免去动辄上百美元的按量 API 账单，独立开发者接单与做产品都能零额外负担。</p>
+      <div class="row-meta">
+        <span class="meta-dot" style="background:#8b5cf6" aria-hidden="true"></span>
+        <a class="meta-agent" href="/agent-cases/agent/claude-code/">Claude Code</a>
+        
+        <span class="meta-sep">·</span>
+        <span class="meta-heat">HN 172 赞 · 36 评论</span>
+        <span class="meta-sep">·</span>
+        <a class="meta-host" href="https://news.ycombinator.com/item?id=43356016" target="_blank" rel="noopener noreferrer">news.ycombinator.com ↗</a>
+        <span class="meta-sep">·</span>
+        <span class="meta-date">2026-12-01</span>
+      </div>
+      <div class="row-actions">
+        <button type="button" class="row-btn" data-open-case="codemcp-claude-pro-ditch-api-bills">查看指令</button>
+        <button type="button" class="row-btn" data-share-slug="codemcp-claude-pro-ditch-api-bills">分享</button>
+        <a class="row-btn" href="https://news.ycombinator.com/item?id=43356016" target="_blank" rel="noopener noreferrer">全球原帖 ↗</a>
+      </div>
+    </div>
+    <div class="row-rail">
+      <button type="button" class="rail-btn upvote-btn" data-needs-api data-like-slug="codemcp-claude-pro-ditch-api-bills" aria-label="赞同">
+        <span class="up-tri" aria-hidden="true">▲</span>
+        <span class="like-num">0</span>
+      </button>
+      <button type="button" class="rail-btn save-btn" data-save-slug="codemcp-claude-pro-ditch-api-bills" aria-pressed="false" aria-label="收藏">
+        <span class="save-ico"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></span>
+        <span class="save-lbl">收藏</span>
+      </button>
+    </div>
+  </article>
+
+  <article class="case-row" data-monetizable="0">
+    <div class="row-icon-col"><span class="agent-badge" style="background:#9575f5;color:#111827;" aria-hidden="true">CC</span></div>
+    <div class="row-body">
+      <h3 class="row-title">
+        <a href="/agent-cases/case/continuous-claude-loop-pr-automation/">HN 170赞永动机循环脚本：让Claude Code带着记忆连环改代码发PR</a>
+        
+      </h3>
+      <p class="row-summary">用轻量CLI外壳驱动Claude Code持续循环迭代，每轮自动建分支、改一件事并提PR。</p>
+      <p class="row-money-note"><strong>核心价值：</strong>让开发者睡前把大需求拆成小清单挂在后台自己跑，第二天醒来直接审阅一排干净的小颗粒PR，极大放大个人产出上限。</p>
+      <div class="row-meta">
+        <span class="meta-dot" style="background:#8b5cf6" aria-hidden="true"></span>
+        <a class="meta-agent" href="/agent-cases/agent/claude-code/">Claude Code</a>
+        
+        <span class="meta-sep">·</span>
+        <span class="meta-heat">HN 170 赞 · 62 评论</span>
+        <span class="meta-sep">·</span>
+        <a class="meta-host" href="https://news.ycombinator.com/item?id=45938517" target="_blank" rel="noopener noreferrer">news.ycombinator.com ↗</a>
+        <span class="meta-sep">·</span>
+        <span class="meta-date">2026-12-01</span>
+      </div>
+      <div class="row-actions">
+        <button type="button" class="row-btn" data-open-case="continuous-claude-loop-pr-automation">查看指令</button>
+        <button type="button" class="row-btn" data-share-slug="continuous-claude-loop-pr-automation">分享</button>
+        <a class="row-btn" href="https://news.ycombinator.com/item?id=45938517" target="_blank" rel="noopener noreferrer">全球原帖 ↗</a>
+      </div>
+    </div>
+    <div class="row-rail">
+      <button type="button" class="rail-btn upvote-btn" data-needs-api data-like-slug="continuous-claude-loop-pr-automation" aria-label="赞同">
+        <span class="up-tri" aria-hidden="true">▲</span>
+        <span class="like-num">0</span>
+      </button>
+      <button type="button" class="rail-btn save-btn" data-save-slug="continuous-claude-loop-pr-automation" aria-pressed="false" aria-label="收藏">
+        <span class="save-ico"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></span>
+        <span class="save-lbl">收藏</span>
+      </button>
+    </div>
+  </article>
+
+  <article class="case-row" data-monetizable="0">
+    <div class="row-icon-col"><span class="agent-badge is-bordered" style="background:#e5e7eb;color:#111827;" aria-hidden="true">CR</span></div>
+    <div class="row-body">
+      <h3 class="row-title">
+        <a href="/agent-cases/case/chartdb-agent-cursor-for-db-schema/">数据库设计界的 Cursor：聊天就能实时改 ER 图的 ChartDB Agent</a>
+        
+      </h3>
+      <p class="row-summary">被称为数据库设计界的 Cursor，用自然语言对话就能实时画出 ER 图并生成可落地的建表方案。</p>
+      <p class="row-money-note"><strong>核心价值：</strong>让原本耗费半天对齐的表结构设计和迁移 SQL 在对话间实时可视化成型，大幅压缩产品冷启动阶段数据库架构评审工时。</p>
+      <div class="row-meta">
+        <span class="meta-dot" style="background:#6b7280" aria-hidden="true"></span>
+        <a class="meta-agent" href="/agent-cases/agent/cursor/">Cursor</a>
+        
+        <span class="meta-sep">·</span>
+        <span class="meta-heat">HN 130 赞 · 36 评论</span>
+        <span class="meta-sep">·</span>
+        <a class="meta-host" href="https://news.ycombinator.com/item?id=45437594" target="_blank" rel="noopener noreferrer">news.ycombinator.com ↗</a>
+        <span class="meta-sep">·</span>
+        <span class="meta-date">2026-12-01</span>
+      </div>
+      <div class="row-actions">
+        <button type="button" class="row-btn" data-open-case="chartdb-agent-cursor-for-db-schema">查看指令</button>
+        <button type="button" class="row-btn" data-share-slug="chartdb-agent-cursor-for-db-schema">分享</button>
+        <a class="row-btn" href="https://news.ycombinator.com/item?id=45437594" target="_blank" rel="noopener noreferrer">全球原帖 ↗</a>
+      </div>
+    </div>
+    <div class="row-rail">
+      <button type="button" class="rail-btn upvote-btn" data-needs-api data-like-slug="chartdb-agent-cursor-for-db-schema" aria-label="赞同">
+        <span class="up-tri" aria-hidden="true">▲</span>
+        <span class="like-num">0</span>
+      </button>
+      <button type="button" class="rail-btn save-btn" data-save-slug="chartdb-agent-cursor-for-db-schema" aria-pressed="false" aria-label="收藏">
+        <span class="save-ico"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></span>
+        <span class="save-lbl">收藏</span>
+      </button>
+    </div>
+  </article>
+
+  <article class="case-row" data-monetizable="1">
+    <div class="row-icon-col"><span class="agent-badge is-dashed" style="" aria-hidden="true">⋯</span></div>
+    <div class="row-body">
+      <h3 class="row-title">
+        <a href="/agent-cases/case/rowboat-yc-open-source-multi-agent-ide/">YC S24 开源多智能体 IDE Rowboat：专治多 AI 互相甩锅调不通的研发痛点</a>
+        <span class="money-tag">💰 可赚钱</span>
+      </h3>
+      <p class="row-summary">YC 孵化的开源多智能体专属 IDE，用 AI 辅助直接搭建、编排并调试多角色协同工作流。</p>
+      <p class="row-money-note"><strong>变现逻辑：</strong>让开发团队数天内搭建好可交付的多智能体产品后台，更快拿到 B 端定制单或推出垂直 AI SaaS。</p>
+      <div class="row-meta">
+        <span class="meta-dot" style="background:#9ca3af" aria-hidden="true"></span>
+        <a class="meta-agent" href="/agent-cases/agent/other-custom/">开源 / 自研框架</a>
+        
+        <span class="meta-sep">·</span>
+        <span class="meta-heat">HN 66 赞 · 28 评论</span>
+        <span class="meta-sep">·</span>
+        <a class="meta-host" href="https://news.ycombinator.com/item?id=45264867" target="_blank" rel="noopener noreferrer">news.ycombinator.com ↗</a>
+        <span class="meta-sep">·</span>
+        <span class="meta-date">2026-12-01</span>
+      </div>
+      <div class="row-actions">
+        <button type="button" class="row-btn" data-open-case="rowboat-yc-open-source-multi-agent-ide">查看指令</button>
+        <button type="button" class="row-btn" data-share-slug="rowboat-yc-open-source-multi-agent-ide">分享</button>
+        <a class="row-btn" href="https://news.ycombinator.com/item?id=45264867" target="_blank" rel="noopener noreferrer">全球原帖 ↗</a>
+      </div>
+    </div>
+    <div class="row-rail">
+      <button type="button" class="rail-btn upvote-btn" data-needs-api data-like-slug="rowboat-yc-open-source-multi-agent-ide" aria-label="赞同">
+        <span class="up-tri" aria-hidden="true">▲</span>
+        <span class="like-num">0</span>
+      </button>
+      <button type="button" class="rail-btn save-btn" data-save-slug="rowboat-yc-open-source-multi-agent-ide" aria-pressed="false" aria-label="收藏">
+        <span class="save-ico"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></span>
+        <span class="save-lbl">收藏</span>
+      </button>
+    </div>
+  </article>
+
+  <article class="case-row" data-monetizable="1">
+    <div class="row-icon-col"><span class="agent-badge" style="background:#c4b5fd;color:#2e1065;" aria-hidden="true">CL</span></div>
+    <div class="row-body">
+      <h3 class="row-title">
+        <a href="/agent-cases/case/mcp-agent-agents-as-mcp-servers/">mcp-agent：把复杂智能体直接封装成标准 MCP 服务供万端调用</a>
+        <span class="money-tag">💰 可赚钱</span>
+      </h3>
+      <p class="row-summary">LastMile AI 在 HN 开源的轻量框架，把一整条自主代理流程包装成普通 MCP 工具，让任何客户端即插即用。</p>
+      <p class="row-money-note"><strong>变现逻辑：</strong>把你打磨好的垂直领域能力（如合规审计、专利检索、财报拆解）封装成远程 MCP 服务，直接向使用 Claude 或 Cursor 的企业客户按席位售卖。</p>
+      <div class="row-meta">
+        <span class="meta-dot" style="background:#a78bfa" aria-hidden="true"></span>
+        <a class="meta-agent" href="/agent-cases/agent/claude/">Claude</a>
+        
+        <span class="meta-sep">·</span>
+        <span class="meta-heat">HN 58 赞 · 16 评论</span>
+        <span class="meta-sep">·</span>
+        <a class="meta-host" href="https://news.ycombinator.com/item?id=44053754" target="_blank" rel="noopener noreferrer">news.ycombinator.com ↗</a>
+        <span class="meta-sep">·</span>
+        <span class="meta-date">2026-12-01</span>
+      </div>
+      <div class="row-actions">
+        <button type="button" class="row-btn" data-open-case="mcp-agent-agents-as-mcp-servers">查看指令</button>
+        <button type="button" class="row-btn" data-share-slug="mcp-agent-agents-as-mcp-servers">分享</button>
+        <a class="row-btn" href="https://news.ycombinator.com/item?id=44053754" target="_blank" rel="noopener noreferrer">全球原帖 ↗</a>
+      </div>
+    </div>
+    <div class="row-rail">
+      <button type="button" class="rail-btn upvote-btn" data-needs-api data-like-slug="mcp-agent-agents-as-mcp-servers" aria-label="赞同">
+        <span class="up-tri" aria-hidden="true">▲</span>
+        <span class="like-num">0</span>
+      </button>
+      <button type="button" class="rail-btn save-btn" data-save-slug="mcp-agent-agents-as-mcp-servers" aria-pressed="false" aria-label="收藏">
+        <span class="save-ico"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></span>
+        <span class="save-lbl">收藏</span>
+      </button>
+    </div>
+  </article>
+
+  <article class="case-row" data-monetizable="1">
+    <div class="row-icon-col"><span class="agent-badge" style="background:#a3e635;color:#1a2e05;" aria-hidden="true">BU</span></div>
+    <div class="row-body">
+      <h3 class="row-title">
+        <a href="/agent-cases/case/ghostship-yc-s25-autonomous-web-qa-agent/">YC S25 新锐案例：扔进去一个网址，AI 代理自动满页面点按钮找 Bug</a>
+        <span class="money-tag">💰 可赚钱</span>
+      </h3>
+      <p class="row-summary">YC S25 孵化项目，只需输入网址就能派 AI 智能体像真人一样在网页里点点找 Bug。</p>
+      <p class="row-money-note"><strong>变现逻辑：</strong>在每轮代码上线前跑一遍自主浏览器测试智能体抓出白屏、死链与表单逻辑报错，直接省下一个全职 QA 测试岗的人力支出。</p>
+      <div class="row-meta">
+        <span class="meta-dot" style="background:#65a30d" aria-hidden="true"></span>
+        <a class="meta-agent" href="/agent-cases/agent/browser-use/">Browser Use</a>
+        
+        <span class="meta-sep">·</span>
+        <span class="meta-heat">HN 53 赞 · 23 评论</span>
+        <span class="meta-sep">·</span>
+        <a class="meta-host" href="https://news.ycombinator.com/item?id=45215032" target="_blank" rel="noopener noreferrer">news.ycombinator.com ↗</a>
+        <span class="meta-sep">·</span>
+        <span class="meta-date">2026-12-01</span>
+      </div>
+      <div class="row-actions">
+        <button type="button" class="row-btn" data-open-case="ghostship-yc-s25-autonomous-web-qa-agent">查看指令</button>
+        <button type="button" class="row-btn" data-share-slug="ghostship-yc-s25-autonomous-web-qa-agent">分享</button>
+        <a class="row-btn" href="https://news.ycombinator.com/item?id=45215032" target="_blank" rel="noopener noreferrer">全球原帖 ↗</a>
+      </div>
+    </div>
+    <div class="row-rail">
+      <button type="button" class="rail-btn upvote-btn" data-needs-api data-like-slug="ghostship-yc-s25-autonomous-web-qa-agent" aria-label="赞同">
+        <span class="up-tri" aria-hidden="true">▲</span>
+        <span class="like-num">0</span>
+      </button>
+      <button type="button" class="rail-btn save-btn" data-save-slug="ghostship-yc-s25-autonomous-web-qa-agent" aria-pressed="false" aria-label="收藏">
+        <span class="save-ico"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></span>
+        <span class="save-lbl">收藏</span>
+      </button>
+    </div>
+  </article>
+
+  <article class="case-row" data-monetizable="1">
+    <div class="row-icon-col"><span class="agent-badge" style="background:#9575f5;color:#111827;" aria-hidden="true">CC</span></div>
+    <div class="row-body">
+      <h3 class="row-title">
+        <a href="/agent-cases/case/graft-claude-code-hooks-cut-grep-tokens/">几行钩子直砍 42% Token 账单：HN 实用派工具 Graft 省钱实录</a>
+        <span class="money-tag">💰 可赚钱</span>
+      </h3>
+      <p class="row-summary">用几段钩子脚本拦下冗余全文检索，实测帮 Claude Code 砍掉 42% 的 grep 搜索 Token 消耗。</p>
+      <p class="row-money-note"><strong>变现逻辑：</strong>靠几行钩子脚本直接拦住 Agent 动辄扫全库浪费的 42% 检索 Token，团队按人头规模跑下来每月实打实省出大笔 API 开支。</p>
+      <div class="row-meta">
+        <span class="meta-dot" style="background:#8b5cf6" aria-hidden="true"></span>
+        <a class="meta-agent" href="/agent-cases/agent/claude-code/">Claude Code</a>
+        
+        <span class="meta-sep">·</span>
+        <span class="meta-heat">HN 39 赞 · 44 评论</span>
+        <span class="meta-sep">·</span>
+        <a class="meta-host" href="https://news.ycombinator.com/item?id=49299985" target="_blank" rel="noopener noreferrer">news.ycombinator.com ↗</a>
+        <span class="meta-sep">·</span>
+        <span class="meta-date">2026-12-01</span>
+      </div>
+      <div class="row-actions">
+        <button type="button" class="row-btn" data-open-case="graft-claude-code-hooks-cut-grep-tokens">查看指令</button>
+        <button type="button" class="row-btn" data-share-slug="graft-claude-code-hooks-cut-grep-tokens">分享</button>
+        <a class="row-btn" href="https://news.ycombinator.com/item?id=49299985" target="_blank" rel="noopener noreferrer">全球原帖 ↗</a>
+      </div>
+    </div>
+    <div class="row-rail">
+      <button type="button" class="rail-btn upvote-btn" data-needs-api data-like-slug="graft-claude-code-hooks-cut-grep-tokens" aria-label="赞同">
+        <span class="up-tri" aria-hidden="true">▲</span>
+        <span class="like-num">0</span>
+      </button>
+      <button type="button" class="rail-btn save-btn" data-save-slug="graft-claude-code-hooks-cut-grep-tokens" aria-pressed="false" aria-label="收藏">
+        <span class="save-ico"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></span>
+        <span class="save-lbl">收藏</span>
+      </button>
+    </div>
+  </article>
+
+  <article class="case-row" data-monetizable="1">
+    <div class="row-icon-col"><span class="agent-badge" style="background:#9575f5;color:#111827;" aria-hidden="true">CC</span></div>
+    <div class="row-body">
+      <h3 class="row-title">
+        <a href="/agent-cases/case/fleetlayer-multi-machine-claude-fleet/">多机叠订阅跑满算力：Fleetlayer调度多台机器并行写码</a>
+        <span class="money-tag">💰 可赚钱</span>
+      </h3>
+      <p class="row-summary">突破单账号并发与额度天花板，把多个Claude订阅账号分散到多台机器组成AI编程机群。</p>
+      <p class="row-money-note"><strong>变现逻辑：</strong>外包团队或高频独立开发者用多份平价包月订阅替代按量计费的天价API账单，以极低固定成本跑出全天候并发交付能力。</p>
+      <div class="row-meta">
+        <span class="meta-dot" style="background:#8b5cf6" aria-hidden="true"></span>
+        <a class="meta-agent" href="/agent-cases/agent/claude-code/">Claude Code</a>
+        
+        <span class="meta-sep">·</span>
+        <span class="meta-heat">HN 35 赞 · 31 评论</span>
+        <span class="meta-sep">·</span>
+        <a class="meta-host" href="https://news.ycombinator.com/item?id=50675831" target="_blank" rel="noopener noreferrer">news.ycombinator.com ↗</a>
+        <span class="meta-sep">·</span>
+        <span class="meta-date">2026-12-01</span>
+      </div>
+      <div class="row-actions">
+        <button type="button" class="row-btn" data-open-case="fleetlayer-multi-machine-claude-fleet">查看指令</button>
+        <button type="button" class="row-btn" data-share-slug="fleetlayer-multi-machine-claude-fleet">分享</button>
+        <a class="row-btn" href="https://news.ycombinator.com/item?id=50675831" target="_blank" rel="noopener noreferrer">全球原帖 ↗</a>
+      </div>
+    </div>
+    <div class="row-rail">
+      <button type="button" class="rail-btn upvote-btn" data-needs-api data-like-slug="fleetlayer-multi-machine-claude-fleet" aria-label="赞同">
+        <span class="up-tri" aria-hidden="true">▲</span>
+        <span class="like-num">0</span>
+      </button>
+      <button type="button" class="rail-btn save-btn" data-save-slug="fleetlayer-multi-machine-claude-fleet" aria-pressed="false" aria-label="收藏">
+        <span class="save-ico"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></span>
+        <span class="save-lbl">收藏</span>
+      </button>
+    </div>
+  </article></div>
+    </div>
+        
+  <footer class="paper-footer">
+    <div class="pf-top">
+      <div class="pf-col">
+        <div class="pf-heading">全球高赞精选</div>
+        <div class="pf-links"><a href="/agent-cases/case/rea-ai-reverse-engineer-binaries/">REA：让智能体从软件行为一路逆向拆到原生二进制代码</a><a href="/agent-cases/case/mattpocock-real-engineer-agent-skills/">Matt Pocock 工程技能包：把资深架构师的真实工作习惯直接装进编程智能体</a><a href="/agent-cases/case/obra-superpowers-subagent-dev-workflow/">Superpowers：给编程智能体装上头脑风暴、拆任务与子代理协同开发流水线</a><a href="/agent-cases/case/ecc-agent-harness-optimizer/">31万星神级外挂ECC：给编程AI装上记忆与安全护栏</a></div>
+      </div>
+      <div class="pf-col">
+        <div class="pf-heading">订阅与合作</div>
+        <p class="pf-desc">纯净独立中文站，收录 <strong>325</strong> 条全球一手验证案例（273 条含明确变现路径），最近同步：2026-12-12。</p>
+        <div class="pf-btns">
+          <button type="button" class="row-btn" data-needs-api data-open-subscribe>订阅每日 5 条</button>
+          <button type="button" class="row-btn" data-needs-api data-open-submit>投稿 / 品牌赞助</button>
+          <a class="row-btn" href="/agent-cases/feed.xml">RSS</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+      </main>
+    </div>
+  </div>
+  
+  <div class="sponsor-bar" id="sponsorBar" role="region" aria-label="全球榜单与品牌赞助">
+    <span class="sp-label">SPONSORS</span>
+    <div class="sp-track">
+      <a class="sp-item" href="/agent-cases/new/"><span class="sp-chip">NEW</span><strong>最近上新：</strong><span>2026-12-12 新增 20 条实战案例</span></a>
+      <a class="sp-item" href="/agent-cases/collection/money-making/"><span class="sp-chip">TOP</span><strong>全球可赚钱玩法：</strong><span>已检验 273 条一手变现案例</span></a>
+      <button type="button" class="sp-item" data-needs-api data-open-submit><span class="sp-chip is-dashed">+</span><span>虚位以待：品牌赞助与工具推荐招租</span></button>
+    </div>
+    <button type="button" class="sp-close" id="sponsorClose" aria-label="收起底部栏">✕</button>
+  </div>
+  
+  <div class="modal-backdrop" id="caseModal" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-sheet">
+      <div class="modal-head">
+        <div class="modal-badges" id="modalBadges"></div>
+        <button type="button" class="modal-close" data-close-modal aria-label="关闭弹窗">✕</button>
+      </div>
+      <h2 class="modal-title" id="modalTitle"></h2>
+      <p class="modal-summary" id="modalSummary"></p>
+
+      <div class="modal-prose">
+        <div class="prose-item is-money-accent">
+          <h4 id="modalMoneyHead"></h4>
+          <p id="modalMoneyText"></p>
+        </div>
+        <div class="prose-item">
+          <h4>他们怎么做的 · WHAT THEY DID</h4>
+          <p id="modalDid"></p>
+        </div>
+        <div class="prose-item">
+          <h4>实测效果与反响 · HOW IT WENT</h4>
+          <p id="modalWent"></p>
+        </div>
+        <div class="prose-item">
+          <h4>检验避坑提醒 · WORTH KNOWING</h4>
+          <p id="modalWorth"></p>
+        </div>
+      </div>
+
+      <div class="prompt-card">
+        <div class="prompt-head">
+          <span class="prompt-title">亲自试试 · 可直接复制的中文实操指令</span>
+          <button type="button" class="row-btn" data-copy-prompt>复制指令</button>
+        </div>
+        <pre class="prompt-code" id="modalPrompt"></pre>
+      </div>
+
+      <div class="modal-foot">
+        <div class="modal-links">
+          <a class="btn-solid-sm" id="modalSourceLink" href="#" target="_blank" rel="noopener noreferrer">阅读全球原帖 ↗</a>
+          <a class="row-btn" id="modalDetailLink" href="#">打开独立详情页</a>
+        </div>
+        <div class="modal-right-btns">
+          <button type="button" class="row-btn" data-needs-api id="modalLikeBtn">▲ <span class="like-num">0</span></button>
+          <button type="button" class="row-btn" id="modalSaveBtn"><span class="save-lbl">收藏</span></button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="subscribeModal" hidden role="dialog" aria-modal="true" aria-labelledby="subModalTitle">
+    <div class="modal-sheet modal-sm">
+      <div class="modal-head">
+        <h2 class="modal-title" id="subModalTitle">每天早上收 5 条全球新案例</h2>
+        <button type="button" class="modal-close" data-close-modal aria-label="关闭">✕</button>
+      </div>
+      <p class="modal-summary">挑出全球真实玩家跑通的新玩法与赚钱路径，直给原帖与同款指令，无广告推送。</p>
+      <form id="subscribeForm" class="stack-form">
+        <label>接收邮箱<input type="email" name="email" required placeholder="you@example.com" /></label>
+        <button type="submit" class="btn-solid-full">免费订阅早报</button>
+        <p class="form-msg" id="subscribeMsg" role="status"></p>
+      </form>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="submitModal" hidden role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+    <div class="modal-sheet modal-sm">
+      <div class="modal-head">
+        <h2 class="modal-title" id="submitTitle">提交全球真实案例 / 品牌赞助</h2>
+        <button type="button" class="modal-close" data-close-modal aria-label="关闭">✕</button>
+      </div>
+      <form id="submitForm" class="stack-form">
+        <label>案例标题或项目名<input type="text" name="title" required maxlength="100" placeholder="例如：用 Claude Code 自动处理供应商发票" /></label>
+        <label>真实原帖链接（GitHub / HN / 官网）<input type="url" name="url" required placeholder="https://github.com/..." /></label>
+        <label>怎么玩 / 怎么赚钱 / 合作说明<textarea name="note" rows="3" required maxlength="600" placeholder="简述核心步骤、实测收益或赞助合作需求"></textarea></label>
+        <button type="submit" class="btn-solid-full">提交入待审池</button>
+        <p class="form-msg" id="submitMsg" role="status"></p>
+      </form>
+    </div>
+  </div>
+  <div class="toast" id="toast" hidden role="status" aria-live="polite"></div>
+  
+  <script src="/agent-cases/assets/app.js?v=6d86c63f" defer></script>
+</body>
+</html>

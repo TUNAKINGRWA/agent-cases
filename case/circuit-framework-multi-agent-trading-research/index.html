@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>别让单个大模型盲猜涨跌：多角色对抗的 AI 交易投研框架 — Agent实战案例库</title>
+  <meta name="description" content="专为交易研究打造的 Python 多智能体框架，把信息采集、策略辩论和风险评估拆成独立节点协同运行。" />
+  <link rel="canonical" href="https://tunakingrwa.github.io/agent-cases/case/circuit-framework-multi-agent-trading-research/" />
+  <link rel="alternate" type="application/rss+xml" title="Agent实战案例库" href="/agent-cases/feed.xml" />
+  <script>(function(){try{var t=localStorage.getItem('agentcases_theme');if(t==='dark'||t==='light'){document.documentElement.dataset.theme=t;}}catch(e){}})();</script>
+  <link rel="stylesheet" href="/agent-cases/assets/app.css?v=6d86c63f" />
+</head>
+<body>
+  <div class="paper-shell is-narrow">
+    <header class="narrow-header">
+      <a class="nh-brand" href="/agent-cases/"><svg class="pixel-logo" width="26" height="26" viewBox="0 0 39 39" fill="none" aria-hidden="true"><rect x="8" y="0" width="7" height="7" rx="1.5" fill="var(--ink)" /><rect x="16" y="0" width="7" height="7" rx="1.5" fill="var(--ink)" /><rect x="24" y="0" width="7" height="7" rx="1.5" fill="var(--ink)" /><rect x="0" y="8" width="7" height="7" rx="1.5" fill="var(--ink)" /><rect x="32" y="8" width="7" height="7" rx="1.5" fill="var(--ink)" /><rect x="0" y="16" width="7" height="7" rx="1.5" fill="var(--ink)" /><rect x="8" y="16" width="7" height="7" rx="1.5" fill="var(--blue)" /><rect x="16" y="16" width="7" height="7" rx="1.5" fill="var(--blue)" /><rect x="24" y="16" width="7" height="7" rx="1.5" fill="var(--blue)" /><rect x="32" y="16" width="7" height="7" rx="1.5" fill="var(--ink)" /><rect x="0" y="24" width="7" height="7" rx="1.5" fill="var(--ink)" /><rect x="32" y="24" width="7" height="7" rx="1.5" fill="var(--ink)" /><rect x="0" y="32" width="7" height="7" rx="1.5" fill="var(--ink)" /><rect x="32" y="32" width="7" height="7" rx="1.5" fill="var(--ink)" /></svg><span>Agent实战案例库</span></a>
+      <div class="nh-right">
+        <button type="button" class="theme-btn" data-toggle-theme aria-label="切换深浅主题" title="切换深浅主题"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg></button>
+        <a class="nh-all" href="/agent-cases/">全部 325 个案例</a>
+      </div>
+    </header>
+    <main class="narrow-main">
+      
+    <article class="ed-article">
+      <div class="ed-kicker">
+        <a href="/agent-cases/category/money/">金融与变现 · Money, Bills &amp; Monetization</a>
+      </div>
+      <h1 class="ed-title">别让单个大模型盲猜涨跌：多角色对抗的 AI 交易投研框架</h1>
+      <p class="ed-lead">专为交易研究打造的 Python 多智能体框架，把信息采集、策略辩论和风险评估拆成独立节点协同运行。 · <span class="ed-date">2026-12-01</span></p>
+
+      <div class="ed-done-row">
+        <span class="ed-done-label">使用工具</span>
+        <a class="done-pill" href="/agent-cases/agent/langgraph/"><span class="agent-badge is-xs" style="background:#4ade80;color:#052e16;" aria-hidden="true">LG</span><span>LangGraph</span></a><a class="done-pill" href="/agent-cases/agent/other-custom/"><span class="agent-badge is-xs is-dashed" style="" aria-hidden="true">⋯</span><span>开源 / 自研框架</span></a>
+        <span class="money-tag">💰 可赚钱玩法</span>
+        <span class="ed-heat">GitHub 231★</span>
+      </div>
+
+      <div class="dashed-divider"></div>
+
+      <section class="ed-sec">
+        <h2 class="ed-sec-kicker">他们怎么做的 · WHAT THEY DID</h2>
+        <p>作者 EthanXiang777 用 Python 开源了 Circuit Framework，组建了由信息搜集、多空观点辩论和风险控制组成的多智能体投研小组。不同角色互相挑战假设，把零散新闻与市场数据压榨成更有条理的研究结论。</p>
+      </section>
+
+      <section class="ed-sec">
+        <h2 class="ed-sec-kicker">实测效果与社区反响 · HOW IT WENT</h2>
+        <p>GitHub 收获 231★，代表社区从「单模型瞎猜涨跌」转向「多智能体分工投研」的清晰技术路线。</p>
+      </section>
+
+      <section class="ed-sec is-money-accent">
+              <h2 class="ed-sec-kicker">💰 变现与赚钱逻辑 · MONETIZATION</h2>
+              <p>个人投研爱好者或小型量化团队用它自动化生成每日宏观与基本面研报，缩短信息差套利研究周期。</p>
+            </section>
+
+      <section class="ed-sec">
+        <h2 class="ed-sec-kicker">检验避坑提醒 · WORTH KNOWING</h2>
+        <p>只做研究辅助而非自动发单机器；多轮多智能体辩论消耗的推理 Token 不少，日常使用建议按核心观察池标的定期触发而非全市场扫描。</p>
+      </section>
+
+      <section class="prompt-card is-detail">
+        <div class="prompt-head">
+          <span class="prompt-title"><strong>亲自试试</strong> · 用 LangGraph 直接照抄</span>
+          <button type="button" class="row-btn" data-copy-prompt>复制指令</button>
+        </div>
+        <pre class="prompt-code">请用 Circuit Framework 的多智能体分工思路，对 [目标股票或加密资产] 进行一次深度投研评估：情报员汇总最新财报/链上异动，基本面分析师评估估值水位，反方风控员专门列出 3 条做空或看跌反驳论据，最后由主裁合成带有置信度评级的行动备忘录。</pre>
+        <div class="prompt-foot">原始来源：<a href="https://github.com/EthanXiang777/circuit-framework" target="_blank" rel="noopener noreferrer">github.com ↗</a> · 核验入库：2026-12-01</div>
+      </section>
+
+      <div class="ed-actions">
+        <a class="btn-solid-md" href="https://github.com/EthanXiang777/circuit-framework" target="_blank" rel="noopener noreferrer">阅读全球原帖 ↗</a>
+        
+        <button type="button" class="row-btn is-md" data-needs-api data-like-slug="circuit-framework-multi-agent-trading-research">▲ 我也想做 (<span class="like-num">0</span>)</button>
+        <button type="button" class="row-btn is-md save-btn-inline" data-save-slug="circuit-framework-multi-agent-trading-research" aria-pressed="false"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg> <span class="save-lbl">收藏</span></button>
+        <button type="button" class="row-btn is-md" data-share-slug="circuit-framework-multi-agent-trading-research">分享</button>
+      </div>
+    </article>
+
+    <div class="dashed-divider"></div>
+           <section class="ed-related">
+             <div class="ed-rel-head">
+               <span class="ed-sec-kicker">同场景更多实战案例</span>
+               <a class="cat-more-link" href="/agent-cases/category/money/">全部 金融与变现 →</a>
+             </div>
+             <div class="rows-list">
+  <article class="case-row" data-monetizable="1">
+    <div class="row-icon-col"><span class="agent-badge" style="background:#a3e635;color:#1a2e05;" aria-hidden="true">BU</span></div>
+    <div class="row-body">
+      <h3 class="row-title">
+        <a href="/agent-cases/case/webbrain-local-llm-browser-agent/">WebBrain：接入本地免费开源小模型的浏览器智能体，彻底砍掉高昂云端接口费</a>
+        <span class="money-tag">💰 可赚钱</span>
+      </h3>
+      <p class="row-summary">Hacker News 32 赞开源浏览器代理，专为 Ollama 与 llama.cpp 本地大模型优化，实现零接口账单的网页自动化。</p>
+      <p class="row-money-note"><strong>变现逻辑：</strong>需要每天高频跑成千上万次表单填报、后台同步和网页巡检的个人与小团队，用本地小模型替代按量计费的昂贵云端接口，每月直接省下数百到数千美元成本。</p>
+      <div class="row-meta">
+        <span class="meta-dot" style="background:#65a30d" aria-hidden="true"></span>
+        <a class="meta-agent" href="/agent-cases/agent/browser-use/">Browser Use</a>
+        <span class="meta-new">New</span>
+        <span class="meta-sep">·</span>
+        <span class="meta-heat">HN 32 赞 · 13 评论</span>
+        <span class="meta-sep">·</span>
+        <a class="meta-host" href="https://news.ycombinator.com/item?id=50684551" target="_blank" rel="noopener noreferrer">news.ycombinator.com ↗</a>
+        <span class="meta-sep">·</span>
+        <span class="meta-date">2026-12-12</span>
+      </div>
+      <div class="row-actions">
+        <button type="button" class="row-btn" data-open-case="webbrain-local-llm-browser-agent">查看指令</button>
+        <button type="button" class="row-btn" data-share-slug="webbrain-local-llm-browser-agent">分享</button>
+        <a class="row-btn" href="https://news.ycombinator.com/item?id=50684551" target="_blank" rel="noopener noreferrer">全球原帖 ↗</a>
+      </div>
+    </div>
+    <div class="row-rail">
+      <button type="button" class="rail-btn upvote-btn" data-needs-api data-like-slug="webbrain-local-llm-browser-agent" aria-label="赞同">
+        <span class="up-tri" aria-hidden="true">▲</span>
+        <span class="like-num">0</span>
+      </button>
+      <button type="button" class="rail-btn save-btn" data-save-slug="webbrain-local-llm-browser-agent" aria-pressed="false" aria-label="收藏">
+        <span class="save-ico"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></span>
+        <span class="save-lbl">收藏</span>
+      </button>
+    </div>
+  </article>
+
+  <article class="case-row" data-monetizable="1">
+    <div class="row-icon-col"><span class="agent-badge is-dashed" style="" aria-hidden="true">⋯</span></div>
+    <div class="row-body">
+      <h3 class="row-title">
+        <a href="/agent-cases/case/agav-low-token-waste-terminal-agent/">Agav：专为极度省钱设计的开源终端编程代理，大幅砍掉无效上下文 Token 浪费</a>
+        <span class="money-tag">💰 可赚钱</span>
+      </h3>
+      <p class="row-summary">Hacker News 27 赞轻量终端编码智能体，从读文件策略到上下文缓存全面压榨 Token 利用率，显著降低日常开发账单。</p>
+      <p class="row-money-note"><strong>变现逻辑：</strong>高频跑自动化编程与批量脚本生成的独立开发者和工作室，通过压缩无效上下文读取把每月高企的模型账单压低一半以上，直接增厚项目毛利。</p>
+      <div class="row-meta">
+        <span class="meta-dot" style="background:#9ca3af" aria-hidden="true"></span>
+        <a class="meta-agent" href="/agent-cases/agent/other-custom/">开源 / 自研框架</a>
+        <span class="meta-new">New</span>
+        <span class="meta-sep">·</span>
+        <span class="meta-heat">HN 27 赞 · 10 评论</span>
+        <span class="meta-sep">·</span>
+        <a class="meta-host" href="https://news.ycombinator.com/item?id=50531644" target="_blank" rel="noopener noreferrer">news.ycombinator.com ↗</a>
+        <span class="meta-sep">·</span>
+        <span class="meta-date">2026-12-12</span>
+      </div>
+      <div class="row-actions">
+        <button type="button" class="row-btn" data-open-case="agav-low-token-waste-terminal-agent">查看指令</button>
+        <button type="button" class="row-btn" data-share-slug="agav-low-token-waste-terminal-agent">分享</button>
+        <a class="row-btn" href="https://news.ycombinator.com/item?id=50531644" target="_blank" rel="noopener noreferrer">全球原帖 ↗</a>
+      </div>
+    </div>
+    <div class="row-rail">
+      <button type="button" class="rail-btn upvote-btn" data-needs-api data-like-slug="agav-low-token-waste-terminal-agent" aria-label="赞同">
+        <span class="up-tri" aria-hidden="true">▲</span>
+        <span class="like-num">0</span>
+      </button>
+      <button type="button" class="rail-btn save-btn" data-save-slug="agav-low-token-waste-terminal-agent" aria-pressed="false" aria-label="收藏">
+        <span class="save-ico"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></span>
+        <span class="save-lbl">收藏</span>
+      </button>
+    </div>
+  </article>
+
+  <article class="case-row" data-monetizable="1">
+    <div class="row-icon-col"><span class="agent-badge is-dashed" style="" aria-hidden="true">⋯</span></div>
+    <div class="row-body">
+      <h3 class="row-title">
+        <a href="/agent-cases/case/dsh-free-frontier-model-plugin/">dsh-our-free-model：装入插件零 API 账单跑起前沿模型智能体</a>
+        <span class="money-tag">💰 可赚钱</span>
+      </h3>
+      <p class="row-summary">9.6 万星开源插件，装入 DeepSeek Harness 后免注册免填密钥即可调用 DeepSeek V4.1 Flash 与 Kimi K3 等前沿模型。</p>
+      <p class="row-money-note"><strong>变现逻辑：</strong>初期跑批量内容清洗、线索初筛或个人副业测试的创业者，可先用免密钥插件压低前期试错与大模型账单支出，跑通现金流后再切企业稳定通道。</p>
+      <div class="row-meta">
+        <span class="meta-dot" style="background:#9ca3af" aria-hidden="true"></span>
+        <a class="meta-agent" href="/agent-cases/agent/other-custom/">开源 / 自研框架</a>
+        
+        <span class="meta-sep">·</span>
+        <span class="meta-heat">GitHub 96.8k★</span>
+        <span class="meta-sep">·</span>
+        <a class="meta-host" href="https://github.com/Ebony-Vinyl/dsh-our-free-model" target="_blank" rel="noopener noreferrer">github.com ↗</a>
+        <span class="meta-sep">·</span>
+        <span class="meta-date">2026-12-11</span>
+      </div>
+      <div class="row-actions">
+        <button type="button" class="row-btn" data-open-case="dsh-free-frontier-model-plugin">查看指令</button>
+        <button type="button" class="row-btn" data-share-slug="dsh-free-frontier-model-plugin">分享</button>
+        <a class="row-btn" href="https://github.com/Ebony-Vinyl/dsh-our-free-model" target="_blank" rel="noopener noreferrer">全球原帖 ↗</a>
+      </div>
+    </div>
+    <div class="row-rail">
+      <button type="button" class="rail-btn upvote-btn" data-needs-api data-like-slug="dsh-free-frontier-model-plugin" aria-label="赞同">
+        <span class="up-tri" aria-hidden="true">▲</span>
+        <span class="like-num">0</span>
+      </button>
+      <button type="button" class="rail-btn save-btn" data-save-slug="dsh-free-frontier-model-plugin" aria-pressed="false" aria-label="收藏">
+        <span class="save-ico"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></span>
+        <span class="save-lbl">收藏</span>
+      </button>
+    </div>
+  </article>
+
+  <article class="case-row" data-monetizable="1">
+    <div class="row-icon-col"><span class="agent-badge is-dashed" style="" aria-hidden="true">⋯</span></div>
+    <div class="row-body">
+      <h3 class="row-title">
+        <a href="/agent-cases/case/rivet-orchestrate-agents-on-s3-actors/">Rivet：用轻量 Actor 与 S3 持久化跑起高密度长时智能体，砍掉昂贵整机沙盒费</a>
+        <span class="money-tag">💰 可赚钱</span>
+      </h3>
+      <p class="row-summary">HN 123 赞 YC 项目，让每个长周期智能体以轻量 Actor 形态按需休眠唤醒并把状态落在廉价 S3 存储上。</p>
+      <p class="row-money-note"><strong>变现逻辑：</strong>运营多租户智能体产品的 SaaS 创业公司，免去为每个闲置会话长期挂着昂贵容器沙盒的机器费，在同等服务器预算下把单机并发用户数翻几倍，直接拉高订阅毛利。</p>
+      <div class="row-meta">
+        <span class="meta-dot" style="background:#9ca3af" aria-hidden="true"></span>
+        <a class="meta-agent" href="/agent-cases/agent/other-custom/">开源 / 自研框架</a>
+        
+        <span class="meta-sep">·</span>
+        <span class="meta-heat">HN 123 赞 · 60 评论</span>
+        <span class="meta-sep">·</span>
+        <a class="meta-host" href="https://news.ycombinator.com/item?id=50381687" target="_blank" rel="noopener noreferrer">news.ycombinator.com ↗</a>
+        <span class="meta-sep">·</span>
+        <span class="meta-date">2026-12-11</span>
+      </div>
+      <div class="row-actions">
+        <button type="button" class="row-btn" data-open-case="rivet-orchestrate-agents-on-s3-actors">查看指令</button>
+        <button type="button" class="row-btn" data-share-slug="rivet-orchestrate-agents-on-s3-actors">分享</button>
+        <a class="row-btn" href="https://news.ycombinator.com/item?id=50381687" target="_blank" rel="noopener noreferrer">全球原帖 ↗</a>
+      </div>
+    </div>
+    <div class="row-rail">
+      <button type="button" class="rail-btn upvote-btn" data-needs-api data-like-slug="rivet-orchestrate-agents-on-s3-actors" aria-label="赞同">
+        <span class="up-tri" aria-hidden="true">▲</span>
+        <span class="like-num">0</span>
+      </button>
+      <button type="button" class="rail-btn save-btn" data-save-slug="rivet-orchestrate-agents-on-s3-actors" aria-pressed="false" aria-label="收藏">
+        <span class="save-ico"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></span>
+        <span class="save-lbl">收藏</span>
+      </button>
+    </div>
+  </article></div>
+           </section>
+    </main>
+  </div>
+  
+  <div class="sponsor-bar" id="sponsorBar" role="region" aria-label="全球榜单与品牌赞助">
+    <span class="sp-label">SPONSORS</span>
+    <div class="sp-track">
+      <a class="sp-item" href="/agent-cases/new/"><span class="sp-chip">NEW</span><strong>最近上新：</strong><span>2026-12-12 新增 20 条实战案例</span></a>
+      <a class="sp-item" href="/agent-cases/collection/money-making/"><span class="sp-chip">TOP</span><strong>全球可赚钱玩法：</strong><span>已检验 273 条一手变现案例</span></a>
+      <button type="button" class="sp-item" data-needs-api data-open-submit><span class="sp-chip is-dashed">+</span><span>虚位以待：品牌赞助与工具推荐招租</span></button>
+    </div>
+    <button type="button" class="sp-close" id="sponsorClose" aria-label="收起底部栏">✕</button>
+  </div>
+  
+  <div class="modal-backdrop" id="caseModal" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-sheet">
+      <div class="modal-head">
+        <div class="modal-badges" id="modalBadges"></div>
+        <button type="button" class="modal-close" data-close-modal aria-label="关闭弹窗">✕</button>
+      </div>
+      <h2 class="modal-title" id="modalTitle"></h2>
+      <p class="modal-summary" id="modalSummary"></p>
+
+      <div class="modal-prose">
+        <div class="prose-item is-money-accent">
+          <h4 id="modalMoneyHead"></h4>
+          <p id="modalMoneyText"></p>
+        </div>
+        <div class="prose-item">
+          <h4>他们怎么做的 · WHAT THEY DID</h4>
+          <p id="modalDid"></p>
+        </div>
+        <div class="prose-item">
+          <h4>实测效果与反响 · HOW IT WENT</h4>
+          <p id="modalWent"></p>
+        </div>
+        <div class="prose-item">
+          <h4>检验避坑提醒 · WORTH KNOWING</h4>
+          <p id="modalWorth"></p>
+        </div>
+      </div>
+
+      <div class="prompt-card">
+        <div class="prompt-head">
+          <span class="prompt-title">亲自试试 · 可直接复制的中文实操指令</span>
+          <button type="button" class="row-btn" data-copy-prompt>复制指令</button>
+        </div>
+        <pre class="prompt-code" id="modalPrompt"></pre>
+      </div>
+
+      <div class="modal-foot">
+        <div class="modal-links">
+          <a class="btn-solid-sm" id="modalSourceLink" href="#" target="_blank" rel="noopener noreferrer">阅读全球原帖 ↗</a>
+          <a class="row-btn" id="modalDetailLink" href="#">打开独立详情页</a>
+        </div>
+        <div class="modal-right-btns">
+          <button type="button" class="row-btn" data-needs-api id="modalLikeBtn">▲ <span class="like-num">0</span></button>
+          <button type="button" class="row-btn" id="modalSaveBtn"><span class="save-lbl">收藏</span></button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="subscribeModal" hidden role="dialog" aria-modal="true" aria-labelledby="subModalTitle">
+    <div class="modal-sheet modal-sm">
+      <div class="modal-head">
+        <h2 class="modal-title" id="subModalTitle">每天早上收 5 条全球新案例</h2>
+        <button type="button" class="modal-close" data-close-modal aria-label="关闭">✕</button>
+      </div>
+      <p class="modal-summary">挑出全球真实玩家跑通的新玩法与赚钱路径，直给原帖与同款指令，无广告推送。</p>
+      <form id="subscribeForm" class="stack-form">
+        <label>接收邮箱<input type="email" name="email" required placeholder="you@example.com" /></label>
+        <button type="submit" class="btn-solid-full">免费订阅早报</button>
+        <p class="form-msg" id="subscribeMsg" role="status"></p>
+      </form>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="submitModal" hidden role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+    <div class="modal-sheet modal-sm">
+      <div class="modal-head">
+        <h2 class="modal-title" id="submitTitle">提交全球真实案例 / 品牌赞助</h2>
+        <button type="button" class="modal-close" data-close-modal aria-label="关闭">✕</button>
+      </div>
+      <form id="submitForm" class="stack-form">
+        <label>案例标题或项目名<input type="text" name="title" required maxlength="100" placeholder="例如：用 Claude Code 自动处理供应商发票" /></label>
+        <label>真实原帖链接（GitHub / HN / 官网）<input type="url" name="url" required placeholder="https://github.com/..." /></label>
+        <label>怎么玩 / 怎么赚钱 / 合作说明<textarea name="note" rows="3" required maxlength="600" placeholder="简述核心步骤、实测收益或赞助合作需求"></textarea></label>
+        <button type="submit" class="btn-solid-full">提交入待审池</button>
+        <p class="form-msg" id="submitMsg" role="status"></p>
+      </form>
+    </div>
+  </div>
+  <div class="toast" id="toast" hidden role="status" aria-live="polite"></div>
+  <script src="/agent-cases/assets/app.js?v=6d86c63f" defer></script>
+</body>
+</html>
