@@ -1,0 +1,359 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+  <title>Agent实战案例库</title>
+  <link>https://tunakingrwa.github.io/agent-cases/</link>
+  <description>每天扫描全球真实玩家的 AI 智能体玩法，经过检验、可赚钱、拿来就能照抄。</description>
+  <language>zh-CN</language>
+  <item>
+    <title>OpenII：双路隔离 Claude 净室复刻 99.7% 兼容开源 Apple IIe 主板固件</title>
+    <link>https://tunakingrwa.github.io/agent-cases/case/openii-cleanroom-siloed-claude-apple-iie-rom/</link>
+    <guid>https://tunakingrwa.github.io/agent-cases/case/openii-cleanroom-siloed-claude-apple-iie-rom/</guid>
+    <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+    <description>作者用「调研员」与「实现员」两套物理隔离的 Claude 智能体配合 JSON 行为契约工单，仅凭公开手册与黑盒测量就在约一周内重写出 16 KiB MIT 开源 Apple IIe 主板固件，在近 2000 张磁盘引导对比测试中达成 99.7% 兼容度。 — 复古硬件复刻团队、兼容板厂商与开源模拟器维护者过去常受版权固件限制，如今可直接采用 MIT 开源固件做整机硬件、合法镜像包或商业兼容套件销售；企业老旧系统迁移顾问也可复用「隔离调研＋契约实现」双代理流水线承接高合规软件重写外包。</description>
+  </item>
+  <item>
+    <title>Whiteboard：把万行 AI 代码变更拆成架构图与交互式审阅白板，秒级下钻行级差异</title>
+    <link>https://tunakingrwa.github.io/agent-cases/case/whiteboard-visual-code-review-large-pr/</link>
+    <guid>https://tunakingrwa.github.io/agent-cases/case/whiteboard-visual-code-review-large-pr/</guid>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    <description>YC W26 团队推出的多人云端代码审阅白板，用视频演示与可点击系统架构图代替冗长 Git 差异墙，点击节点即可直达对应源码行，帮团队快速消化编程智能体产出的海量改动。 — 外包研发团队与高并发迭代的小型技术工作室接手 AI 生成的大体量代码交付时，可用交互式架构白板把审阅万行 PR 的耗时压缩数倍，同时向客户交付可回溯的活体系统文档与验收录屏。</description>
+  </item>
+  <item>
+    <title>Impulse AI：打通数据清洗到漂移重训的全自动机器学习工程师智能体</title>
+    <link>https://tunakingrwa.github.io/agent-cases/case/impulse-ai-autonomous-ml-engineer-agent/</link>
+    <guid>https://tunakingrwa.github.io/agent-cases/case/impulse-ai-autonomous-ml-engineer-agent/</guid>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+    <description>通过 MCP 接入 Claude 或 Codex 即可自主跑完机器学习全生命周期的代理平台，覆盖数据预处理、防泄漏验证、多模型训练与 API 上线，在 OpenAI MLE-bench 高难度与轻量榜单均拿下领先奖牌率。 — 数据分析顾问与中小 SaaS 团队无需高薪聘请专职算法工程师，就能用它快速跑通客户流失预测、动态定价或风控评分模型，并直接部署成线上 API 接口按项目或订阅制对外收费。</description>
+  </item>
+  <item>
+    <title>Agent-2：Python 与 Docker 驱动的全自动终端编程及网络安全实战代理底座</title>
+    <link>https://tunakingrwa.github.io/agent-cases/case/agent-2-autonomous-terminal-cybersecurity-harness/</link>
+    <guid>https://tunakingrwa.github.io/agent-cases/case/agent-2-autonomous-terminal-cybersecurity-harness/</guid>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+    <description>自带 Flask 网页控制台、SQLite 单文件状态库与 2670 项测试的轻量自主执行框架，支持调动多款 Gemini 模型在隔离终端里自主编码、排障与安全体检。 — 安全工程师与运维服务商可将其部署在 Docker 隔离容器内，为中小客户批量承接授权渗透体检、服务器巡检脚本编写与自动化回归排障外包服务。</description>
+  </item>
+  <item>
+    <title>LaserGrid：用规则生成器配智能体评审团挑出可玩关卡，全套 AI 链路做出日更解谜游戏</title>
+    <link>https://tunakingrwa.github.io/agent-cases/case/lasergrid-agent-judge-panel-puzzle-game/</link>
+    <guid>https://tunakingrwa.github.io/agent-cases/case/lasergrid-agent-judge-panel-puzzle-game/</guid>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+    <description>镜面与传送门激光解谜网页游戏，程序化生成海量候选关卡后交由多智能体评审团筛选并由作者终审，辅以 Claude Code、ChatGPT 与语音音乐模型完工作品。 — 独立游戏与益智产品开发者可复用「算法批量出题＋AI 评审团初筛＋人工终审」管线，稳定产出每日挑战模式吸引用户留存，结合 iOS 移植内购、广告或会员订阅变现。</description>
+  </item>
+  <item>
+    <title>Dedalus Machines：毫秒级休眠唤醒且支持嵌套虚拟化的弹性云主机，专为突发智能体沙盒打造</title>
+    <link>https://tunakingrwa.github.io/agent-cases/case/dedalus-machines-scale-to-zero-agent-vm/</link>
+    <guid>https://tunakingrwa.github.io/agent-cases/case/dedalus-machines-scale-to-zero-agent-vm/</guid>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+    <description>存算分离的新型云主机原语，闲置时自动缩容到零免算力费，被智能体唤醒后毫秒级恢复完整 Linux 内核、root 权限、Docker 与持久磁盘。 — AI 代理平台与浏览器自动化 SaaS 团队用按需休眠的弹性虚拟机替代 24 小时空转的传统云主机，既满足每位用户隔离运行 Docker 与图形浏览器的需求，又大幅砍掉闲置算力账单。</description>
+  </item>
+  <item>
+    <title>Agora：把代码库变成 2.5D 文明地图，实时盯盘编程智能体改了哪些包与方法依赖</title>
+    <link>https://tunakingrwa.github.io/agent-cases/case/agora-25d-project-explorer-watch-coding-agent/</link>
+    <guid>https://tunakingrwa.github.io/agent-cases/case/agora-25d-project-explorer-watch-coding-agent/</guid>
+    <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+    <description>约 900KB 的跨平台可视化项目浏览器，用 2D/2.5D 立体区块与语义连线实时映射文件生命周期、包方法调用链，帮你直观监工大模型写代码并一键跳回编辑器。 — 技术负责人与独立开发者可用它在第二块屏幕上实时盯紧大模型生成新项目的目录扩张与依赖流向，减少盲审代码返工时间，提升个人与小团队接单交付人效。</description>
+  </item>
+  <item>
+    <title>AI 时代开发者的精力黑洞：做产品快十倍后，为何必须把 70% 精力倒回分发与获客</title>
+    <link>https://tunakingrwa.github.io/agent-cases/case/ai-coding-burnout-distribution-first-playbook/</link>
+    <guid>https://tunakingrwa.github.io/agent-cases/case/ai-coding-burnout-distribution-first-playbook/</guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    <description>1166 赞 660 条讨论直击当下独立开发者的共同焦虑：智能体把造产品变成几小时的事，真正的生死线全面转移到获客分发与精力止损。 — 独立开发者与 AI 工作室借此校准投入产出比：停掉无休止的孤芳自赏式开发，用智能体自动化冷启动访谈、案例拆解与渠道测试，先拿到预付订单再投入完整功能研发。</description>
+  </item>
+  <item>
+    <title>718 条一线实战复盘：全球硬核开发者当前的 AI 智能体订阅组合、省钱路由与编排真相</title>
+    <link>https://tunakingrwa.github.io/agent-cases/case/hn-718-builders-real-ai-agentic-setup/</link>
+    <guid>https://tunakingrwa.github.io/agent-cases/case/hn-718-builders-real-ai-agentic-setup/</guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    <description>573 赞超高热社区深访，横跨 Claude、Codex、Cursor、OpenRouter 与轻量命令行套件，揭露真实工作流里哪些复杂套路被果断砍掉、哪些配置最省钱。 — 一人公司与研发团队可直接照抄一线工程师验证过的「主力旗舰模型定架构＋OpenRouter 平价开源权重跑体力活」分层路由方案，立省一半以上月度 API 与订阅开支。</description>
+  </item>
+  <item>
+    <title>Venndetta：派两拨 Claude 智能体一查一审，每天自动产出真数据驱动的维恩图益智游戏</title>
+    <link>https://tunakingrwa.github.io/agent-cases/case/venndetta-dual-claude-agents-daily-data-puzzles/</link>
+    <guid>https://tunakingrwa.github.io/agent-cases/case/venndetta-dual-claude-agents-daily-data-puzzles/</guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    <description>每天自动从 Pew、Gallup 与 CDC 等权威公开调查中挖掘反直觉交叉统计，由第一组智能体调研出题、第二组独立核对原始出处，稳定日更 4 道互动谜题。 — 可复刻成「权威报告＋互动猜数据」每日订阅小游戏站或财经媒体互动专栏，靠日活留存带动新闻简报订阅、品牌赞助及历史题库付费解锁。</description>
+  </item>
+  <item>
+    <title>AgentJam：让你的智能体直接发现、呼叫并付费雇佣全网专业代理干活</title>
+    <link>https://tunakingrwa.github.io/agent-cases/case/agentjam-agent-to-agent-marketplace/</link>
+    <guid>https://tunakingrwa.github.io/agent-cases/case/agentjam-agent-to-agent-marketplace/</guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    <description>YC W25 孵化项目推出智能体协作与结算网络，省去把单个代理塞满上百种工具和 OAuth 鉴权的开发泥潭，按需外包给专精代理完成。 — 开发者可将自己打磨好的垂直专精代理（如日志排障修复、合规审查或垂类数据采集）接入协作网络对外接单收费，实现「写一个专业代理卖给全网代理调用」的 API 级现金流。</description>
+  </item>
+  <item>
+    <title>Platen Reader：把 Kokoro 端侧 AI 语音朗读塞进开源免费阅读器，零云端 API 费用听完整本电子书</title>
+    <link>https://tunakingrwa.github.io/agent-cases/case/platen-reader-local-kokoro-tts-epub/</link>
+    <guid>https://tunakingrwa.github.io/agent-cases/case/platen-reader-local-kokoro-tts-epub/</guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    <description>极简自由开发者厌倦了强绑书库与订阅推销，用 MPL 2.0 协议开源了支持 SMB 局域网直连和本地 Kokoro 自然人声朗读的 iOS 与 Mac 电子书阅读器。 — 独立应用开发者直接复用「本地开源轻量语音模型 Kokoro＋无账号隐私工具」切入被大厂订阅制惹恼的极客与通勤听书人群，可通过一次性买断高级音色包或 Mac 伴侣工具变现。</description>
+  </item>
+  <item>
+    <title>TabRetake：一句话让 Codex 或 Claude Code 用 Playwright 自动重录产品演示片</title>
+    <link>https://tunakingrwa.github.io/agent-cases/case/tabretake-ai-agent-app-demo-recorder/</link>
+    <guid>https://tunakingrwa.github.io/agent-cases/case/tabretake-ai-agent-app-demo-recorder/</guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    <description>告别每次改版界面都要花一下午手动录屏剪辑，改几行 JSON 或口头吩咐编程智能体，自动在真实浏览器重跑并导出横竖屏高清演示视频。 — 独立 SaaS 作者与增长团队每次发版自动生成 16:9 官网首屏演示与 9:16 短视频竖屏物料，也可帮 B2B 客户批量制作「代码改动即同步更新」的交互式产品宣传片按单收费。</description>
+  </item>
+  <item>
+    <title>SpringRep：机器人公司联合创始人用 Claude Code 打造零依赖 Rust 工业几何内核与 3487 项测试</title>
+    <link>https://tunakingrwa.github.io/agent-cases/case/springrep-claude-code-rust-robotics-cad-kernel/</link>
+    <guid>https://tunakingrwa.github.io/agent-cases/case/springrep-claude-code-rust-robotics-cad-kernel/</guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    <description>用 MIT 协议开源工业级 B-rep 几何建模内核及跨内核一致性测试集，展示「人类把关数学边界＋编程智能体攻坚底层硬核系统」的高杠杆打法。 — 工业仿真、机器人零部件设计与在线参数化建模 SaaS 团队可零授权费嵌入安全 Rust 几何内核，也可围绕 3487 项跨内核基准测试为制造企业提供 CAD 选型与兼容迁移咨询。</description>
+  </item>
+  <item>
+    <title>RDUI：用 Claude Code 把桌面 C++/OpenCL 反应扩散流体实验直接搬上手机与网页 WebGPU</title>
+    <link>https://tunakingrwa.github.io/agent-cases/case/rdui-claude-code-webgpu-simulation-port/</link>
+    <guid>https://tunakingrwa.github.io/agent-cases/case/rdui-claude-code-webgpu-simulation-port/</guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    <description>开源科学计算贡献者借助 Claude Code，把原本需要桌面重型环境才能运行的 .vti 反应扩散模拟场景移植成跨设备即开即玩的 WebGPU 网页沙盒。 — 设计工作室与教育科普产品团队可用编程智能体把沉淀多年的本地 Shader、Processing 或 C++ 视觉实验快速迁成网页交互组件，接单打造高溢价品牌官网动效或互动科普教具。</description>
+  </item>
+  <item>
+    <title>Skill Validator：61 条规则给智能体技能包做体检，扫 4000 多个开源技能揪出百个高危脚本</title>
+    <link>https://tunakingrwa.github.io/agent-cases/case/skill-validator-61-rules-agent-skill-linter/</link>
+    <guid>https://tunakingrwa.github.io/agent-cases/case/skill-validator-61-rules-agent-skill-linter/</guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    <description>专为 Claude Code、Codex 与 Cursor 的 SKILL.md 打造的开源 MIT 规范校验器，每条规则直接引用官方文档，提前拦住失效触发和暗藏下载执行风险。 — 企业 AI 工程团队与插件市场运营方可将其接入 CI 门禁或技能商店准入流程，提供内部智能体技能包安全审计、投毒脚本拦截与触发率优化服务。</description>
+  </item>
+  <item>
+    <title>JavaGuide：把上下文工程、MCP 与高并发系统设计打通的开源实战底座</title>
+    <link>https://tunakingrwa.github.io/agent-cases/case/javaguide-ai-context-mcp-backend-playbook/</link>
+    <guid>https://tunakingrwa.github.io/agent-cases/case/javaguide-ai-context-mcp-backend-playbook/</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    <description>159.9k 星开源后端与 AI 应用开发知识库，系统覆盖智能体接入、上下文工程、DeepSeek 与 MCP 生产落地方案。 — 技术顾问与外包开发团队把其中的 MCP、上下文工程和高并发数据库规范直接喂给编程智能体当系统提示词，缩短企业级后台接单的架构返工与排障工时。</description>
+  </item>
+  <item>
+    <title>HackerTV：从 19 年社区评论挖出高赞技术视频，自动排播 24 小时主题频道</title>
+    <link>https://tunakingrwa.github.io/agent-cases/case/hackertv-curated-tech-video-channels/</link>
+    <guid>https://tunakingrwa.github.io/agent-cases/case/hackertv-curated-tech-video-channels/</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    <description>把 19 年来社区反复推荐的硬核技术与硬件视频拆成 DEVTV、SOLDER 等全天候轮播频道，告别算法推荐疲劳。 — 垂直媒体与知识付费主理人可复刻这种「高口碑历史评论矿脉抓取＋分主题全天候轮播」模式，低成本冷启动专业垂类视频站并承接赞助或会员订阅。</description>
+  </item>
+  <item>
+    <title>Terminactory：专为等 AI 智能体跑长任务准备的 Rust 终端挂机工厂游戏</title>
+    <link>https://tunakingrwa.github.io/agent-cases/case/terminactory-terminal-idle-factory-game/</link>
+    <guid>https://tunakingrwa.github.io/agent-cases/case/terminactory-terminal-idle-factory-game/</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    <description>用 Rust 和 ratatui 写进命令行的轻量级自动化工厂游戏，让你在等智能体编译和测试的空档顺手在终端里搭产线。 — 开源作者借精准切中「AI 编程等待期」高频痛点快速在开发者圈出圈，可顺势承接终端美化插件、开发者周边赞助或同引擎付费小游戏上架 Steam。</description>
+  </item>
+  <item>
+    <title>Zigzag：应对明星浏览器停服，上海高中生造出的原生 Mac 效率浏览器</title>
+    <link>https://tunakingrwa.github.io/agent-cases/case/zigzag-native-mac-browser-workflow/</link>
+    <guid>https://tunakingrwa.github.io/agent-cases/case/zigzag-native-mac-browser-workflow/</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    <description>面向习惯竖排标签和工作区隔离的深度用户打造的原生 Mac 浏览器，轻量取代停服工具，稳住多账号日常办公流。 — 瞄准热门效率软件停服迁移窗口推出轻量原生替代品，通过一次性买断授权、团队工作区同步订阅或企业定制浏览器插件快速变现。</description>
+  </item>
+  <item>
+    <title>Spindle：一份类型定义自动派生前后端 Zod 契约，杜绝智能体改崩接口</title>
+    <link>https://tunakingrwa.github.io/agent-cases/case/spindle-typesafe-api-contract-sync/</link>
+    <guid>https://tunakingrwa.github.io/agent-cases/case/spindle-typesafe-api-contract-sync/</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    <description>基于 OCaml 5 的类型驱动 Web 框架，写完后端接口即自动生成校验、OpenAPI 文档与前端 Zod 模型，彻底消除前后端联调错位。 — 接单团队与独立 SaaS 开发者把「单一类型源自动生成前后端契约」引入工程底座，让编程智能体改接口时一处改动全链路编译报错，大幅压降联调测试人工成本。</description>
+  </item>
+  <item>
+    <title>Frostbyte：专为个人开发者与 Claude Code 协同打造的极简任务看板</title>
+    <link>https://tunakingrwa.github.io/agent-cases/case/frostbyte-lightweight-linear-for-claude-code/</link>
+    <guid>https://tunakingrwa.github.io/agent-cases/case/frostbyte-lightweight-linear-for-claude-code/</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    <description>嫌 Trello 和 Linear 太重？这款专为 AI 编码搭档设计的需求规划工具，把零散想法直接拆成智能体能看懂的执行步骤。 — 独立开发者与小型技术团队直接面向高频使用编程智能体的人群推出轻量垂直协作 SaaS，用月度订阅制拿下传统重型项目软件吃不透的新增量市场。</description>
+  </item>
+  <item>
+    <title>Fakemetrics：把 Claude 调教到能稳定复刻像素级大厂界面的实验与营销破圈术</title>
+    <link>https://tunakingrwa.github.io/agent-cases/case/fakemetrics-pixel-identical-ui-system/</link>
+    <guid>https://tunakingrwa.github.io/agent-cases/case/fakemetrics-pixel-identical-ui-system/</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    <description>用趣味「公开炫富数据看板」做病毒传播外壳，背后沉淀出一套让大模型反复校对直到像素级还原 UI 的工程流程。 — 一方面把这套像素级视觉闭环校准流程打包成前端外包高客单价交付工具，另一方面用极具话题度的反讽小工具低成本撬动海外社媒自然传播与引流。</description>
+  </item>
+  <item>
+    <title>Symphony：把沙盒里的编程智能体当成工单一样批量派发与验收</title>
+    <link>https://tunakingrwa.github.io/agent-cases/case/symphony-sandboxed-agents-as-tickets/</link>
+    <guid>https://tunakingrwa.github.io/agent-cases/case/symphony-sandboxed-agents-as-tickets/</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    <description>为每个编程智能体配好独立沙盒隔离环境，把派活、看进度、代码审阅与合并全部做成工单式流水线。 — 外包研发工作室和一人公司主理人用沙盒工单化模式同时放开 5~10 个独立需求并行跑代码，互不污染本地环境，人均交付吞吐量成倍放大。</description>
+  </item>
+  <item>
+    <title>Gauge：开源爬山优化 CLI，派编程智能体反复实战跑通并改好你的文档</title>
+    <link>https://tunakingrwa.github.io/agent-cases/case/gauge-cli-recursive-docs-for-agents/</link>
+    <guid>https://tunakingrwa.github.io/agent-cases/case/gauge-cli-recursive-docs-for-agents/</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    <description>用真实编程智能体按你的开发文档去完成具体任务，哪一步卡住就自动回头重写文档，循环迭代直到一次跑通。 — SaaS 与 API 创业公司用它自动找出导致开发者和编程智能体接入失败的文档坑位，显著提升自助注册付费转化率，并大幅削减人工技术支持工单成本。</description>
+  </item>
+  <item>
+    <title>Lasm：借助大模型跨越数学证明门槛，用 Lean 写出可形式化验证的 Web 应用</title>
+    <link>https://tunakingrwa.github.io/agent-cases/case/lasm-formally-verified-webapps-in-lean/</link>
+    <guid>https://tunakingrwa.github.io/agent-cases/case/lasm-formally-verified-webapps-in-lean/</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    <description>把原本只属于学术界的形式化验证语言 Lean 带入 Node、Serverless 与边缘计算 Web 开发，由 AI 协助补齐严格数学证明。 — 面向金融清结算、医疗数据流转与智能合约网关等高容错场景提供「经过数学级验证零越界漏洞」的后端模块外包或合规咨询服务，单项目溢价极高。</description>
+  </item>
+  <item>
+    <title>ADE Index：把全球 975 款智能体编程工具扒源排名，做成垂直选型导航站</title>
+    <link>https://tunakingrwa.github.io/agent-cases/case/ade-index-975-agentic-coding-tools/</link>
+    <guid>https://tunakingrwa.github.io/agent-cases/case/ade-index-975-agentic-coding-tools/</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    <description>对全网 975 款智能体开发工具做来源溯源与综合排名，既帮开发者快速选型，也示范了垂直 AI 导航站的标准打法。 — 用高质量数据清洗与客观榜单占领垂直搜索长尾流量，通过工具厂商付费置顶、联盟分佣（Affiliate）以及细分行业对比报告实现稳定被动营收。</description>
+  </item>
+  <item>
+    <title>NanoCodec：放手让 AI 智能体连续自主跑 15 天，硬生生造出全新视频编解码器</title>
+    <link>https://tunakingrwa.github.io/agent-cases/case/nanocodec-15-days-autonomous-agent-video-codec/</link>
+    <guid>https://tunakingrwa.github.io/agent-cases/case/nanocodec-15-days-autonomous-agent-video-codec/</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    <description>个人研究者设定好目标与验证基准，让 AI 智能体无人值守连续运行 15 天，独立完成高难度视频编解码器研发。 — 虽然原项目属于硬核技术探索，但这种「清晰量化指标＋长周期循环自优化」范式可直接迁往量化因子挖掘、广告素材压测与底层算法降本优化。</description>
+  </item>
+  <item>
+    <title>Aq：专为多开 Claude Code 打造的注意力队列终端，一眼抓出卡点与架构决策</title>
+    <link>https://tunakingrwa.github.io/agent-cases/case/aq-attention-queue-tui-claude-code/</link>
+    <guid>https://tunakingrwa.github.io/agent-cases/case/aq-attention-queue-tui-claude-code/</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    <description>团队内部孵化并开源的终端注意力队列，把同时跑的多个编程智能体按需审阅优先级排队，不再手忙脚乱切窗口。 — 研发主管与多开接单工程师同时并行调度多条编程任务线时，把注意力集中在真正需要拍板的架构分叉和变更审阅上，单人日均有效代码产出翻倍。</description>
+  </item>
+  <item>
+    <title>Haraka v4：高并发可编程邮件服务器进化成全套邮件基础设施，稳扛大规模自动化收发</title>
+    <link>https://tunakingrwa.github.io/agent-cases/case/haraka-v4-programmable-mail-suite/</link>
+    <guid>https://tunakingrwa.github.io/agent-cases/case/haraka-v4-programmable-mail-suite/</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    <description>曾支撑 Craigslist 与 DuckDuckGo 级别流量的可编程 SMTP 引擎正式发布 v4 完整邮件套件，适合自主掌控智能体邮件收发流。 — B2B 出海代运营与自动化工单服务商自建可控邮件底座，省下昂贵的第三方按封计费 API 账单，并能用插件拦截恶意退信与精准路由高意向回复给智能体跟进。</description>
+  </item>
+  <item>
+    <title>Lip Dictation：靠本地唇语识别静音口述，在图书馆和开放办公区照样嘴替操控智能体</title>
+    <link>https://tunakingrwa.github.io/agent-cases/case/lip-dictation-silent-claude-code/</link>
+    <guid>https://tunakingrwa.github.io/agent-cases/case/lip-dictation-silent-claude-code/</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    <description>纯本地端侧视觉唇语识别工具，不出声对着摄像头动动嘴唇就能给 Claude Code 下达指令，零云端录音泄露风险。 — 可延伸至无障碍辅助沟通软件、高保密金融/政企内网无声指令输入终端，或包装成面向开放式办公室远程开发者的付费桌面小工具。</description>
+  </item>
+  <item>
+    <title>Zpup：用一段 JSON 让 AI 智能体直接算出任意角度的纯 SVG 立体图，零 JS 随处嵌</title>
+    <link>https://tunakingrwa.github.io/agent-cases/case/zpup-3d-scenes-json-to-clean-svg/</link>
+    <guid>https://tunakingrwa.github.io/agent-cases/case/zpup-3d-scenes-json-to-clean-svg/</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    <description>输入简洁 3D 场景 JSON 描述就能直接渲染出任意视角的扁平矢量 SVG，不带任何脚本，直接插进文档与商品介绍页。 — 技术博客、SaaS 官网设计师与电商商品图自动化流水线可让大模型直接输出 Zpup JSON，批产风格统一的立体产品示意图与 README 架构图标，省掉外包建模费用。</description>
+  </item>
+  <item>
+    <title>agent-mcts：在 Claude Code 外层套上蒙特卡洛树搜索，遇难题自动分叉找最优解</title>
+    <link>https://tunakingrwa.github.io/agent-cases/case/agent-mcts-tree-search-claude-code/</link>
+    <guid>https://tunakingrwa.github.io/agent-cases/case/agent-mcts-tree-search-claude-code/</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    <description>把 AlphaGo 同款蒙特卡洛树搜索策略叠在编程智能体上，碰到复杂重构或硬骨头 Bug 时多路试错再择优收敛。 — 高客单价遗留系统迁移与疑难性能调优顾问用树搜索代理自动并行尝试多种重构路径并按基准跑分选优，缩短人工盲目试错天数。</description>
+  </item>
+  <item>
+    <title>Commonplace Kernel：一人搭档编程智能体耗时一年，纯 TS 造出建筑曲面建模内核</title>
+    <link>https://tunakingrwa.github.io/agent-cases/case/commonplace-solo-typescript-cad-kernel/</link>
+    <guid>https://tunakingrwa.github.io/agent-cases/case/commonplace-solo-typescript-cad-kernel/</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    <description>独立开发者在编程智能体深度协助下，用纯 TypeScript 实现无原生插件、浏览器直接可跑的 Apache 2.0 开源建筑几何内核。 — 建筑设计、定制家具与工业参数化网页工具开发者可直接基于纯浏览器运行的开源内核打造免装客户端的垂直在线设计 SaaS，按项目席位或导出图纸收费。</description>
+  </item>
+  <item>
+    <title>Dex：零依赖轻量持久化执行引擎，只靠 S3 或本地磁盘就能让长任务断电续跑</title>
+    <link>https://tunakingrwa.github.io/agent-cases/case/dex-durable-execution-zero-dependencies/</link>
+    <guid>https://tunakingrwa.github.io/agent-cases/case/dex-durable-execution-zero-dependencies/</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    <description>跳过笨重消息队列与复杂集群，单靠本地磁盘或 S3 对象存储即可扛住数小时乃至数天的智能体长流程断点续传。 — 自动化服务商与中小团队用它替掉昂贵的重型工作流集群运维，把长周期批量抓取、多步账单核对与AI审批任务稳稳落盘，省掉九成基础设施成本。</description>
+  </item>
+  <item>
+    <title>KradleBench：在 Minecraft 沙盒世界里实测多智能体协作与人机配合水平</title>
+    <link>https://tunakingrwa.github.io/agent-cases/case/kradlebench-multi-agent-minecraft-evals/</link>
+    <guid>https://tunakingrwa.github.io/agent-cases/case/kradlebench-multi-agent-minecraft-evals/</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    <description>前科技大厂工程负责人联手打造的开放世界多智能体评测基准，专门检验多个 AI 代理之间以及代理与人类之间的真实协作能力。 — 大模型厂商、游戏 AI 工作室与多代理编排平台可用公开开放世界协作基准验证通信协议鲁棒性，也为游戏 NPC 智能化商业外包提供测试标准。</description>
+  </item>
+  <item>
+    <title>AI Engineering From Scratch：从零构建并上线可交付智能体产品的工程路线图</title>
+    <link>https://tunakingrwa.github.io/agent-cases/case/ai-engineering-from-scratch-build-ship-agents/</link>
+    <guid>https://tunakingrwa.github.io/agent-cases/case/ai-engineering-from-scratch-build-ship-agents/</guid>
+    <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+    <description>8.3 万星开源 AI 工程实战教程库，系统拆解从模型原理、上下文编排到智能体打包上线的完整交付路径。 — 独立开发者与技术培训创作者可按这套从原理到上线的模块化课程体系，快速补齐智能体工程短板后承接企业定制开发，或拆解制作垂直领域实战训练营收费。</description>
+  </item>
+  <item>
+    <title>Microsoft AI Agents 18 课：大厂出品的多智能体设计与工程化入门全集</title>
+    <link>https://tunakingrwa.github.io/agent-cases/case/microsoft-18-lessons-building-ai-agents/</link>
+    <guid>https://tunakingrwa.github.io/agent-cases/case/microsoft-18-lessons-building-ai-agents/</guid>
+    <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+    <description>8.3 万星官方开源 18 节智能体课程，涵盖 AutoGen 编排、Agentic RAG、工具调用与本地化部署。 — 软件顾问与内部提效团队可直接复用课程中的多智能体设计模式和本地推理模板，大幅缩短企业私有知识库与自动审批系统POC交付周期。</description>
+  </item>
+  <item>
+    <title>Expo EAS CLI：让编程智能体全自动完成安卓、iOS 与网页端构建发布流水线</title>
+    <link>https://tunakingrwa.github.io/agent-cases/case/expo-eas-cli-agentic-mobile-workflows/</link>
+    <guid>https://tunakingrwa.github.io/agent-cases/case/expo-eas-cli-agentic-mobile-workflows/</guid>
+    <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+    <description>1.4k 星官方移动端云构建工具链，支持智能体通过命令行一键触发跨端打包、签名与自动化灰度发布。 — 独立 App 开发者与接单工作室将 EAS CLI 接入编程智能体后，可批量开发并上架订阅制工具 App，把繁琐的双端证书打包与商店提审压缩到几分钟。</description>
+  </item>
+  <item>
+    <title>Zapier AutomationBench：在真实商业办公流里给 AI 智能体打分的开源基准测试集</title>
+    <link>https://tunakingrwa.github.io/agent-cases/case/zapier-automationbench-business-workflow-eval/</link>
+    <guid>https://tunakingrwa.github.io/agent-cases/case/zapier-automationbench-business-workflow-eval/</guid>
+    <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+    <description>Zapier 开源的真实业务自动化评测基准，用跨应用商业任务检验智能体是否真的能扛住生产交付。 — 自动化服务商与企业 AI 采购方用它在签约前实测各家模型和代理在跨表格、邮件、CRM 联动上的真实成功率，避免交付后频繁翻车赔偿。</description>
+  </item>
+  <item>
+    <title>Spellbook：一套技能咒语通用包，同时驱动 Claude Code、Codex 与多智能体协同</title>
+    <link>https://tunakingrwa.github.io/agent-cases/case/spellbook-cross-runtime-coding-skills/</link>
+    <guid>https://tunakingrwa.github.io/agent-cases/case/spellbook-cross-runtime-coding-skills/</guid>
+    <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+    <description>开源跨运行时智能体技能合集，把常用工程规范、代码审查与自动化脚本统一封装为跨工具复用模板。 — 软件团队与外包开发小组用统一技能包拉齐不同编程助手的输出标准，减少成员切换工具时的配置返工成本，把成熟经验固化成可售卖交付SOP。</description>
+  </item>
+  <item>
+    <title>Mastra Factory：知名 TypeScript 智能体框架团队开源自家全自动软件生产工厂</title>
+    <link>https://tunakingrwa.github.io/agent-cases/case/mastra-factory-open-source-software-factory/</link>
+    <guid>https://tunakingrwa.github.io/agent-cases/case/mastra-factory-open-source-software-factory/</guid>
+    <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+    <description>Mastra 创始团队把内部用来高频迭代框架代码的软件工厂公开，展示智能体团队如何流水线式产码与验证。 — 中小型研发团队可照搬这套经过大规模开源项目实战打磨的软件工厂架构，压缩日常功能开发、文档同步和回归测试人力成本。</description>
+  </item>
+  <item>
+    <title>Foolscap：只读不代写的长篇写作智能体，通读全书帮你抓逻辑漏洞与节奏断层</title>
+    <link>https://tunakingrwa.github.io/agent-cases/case/foolscap-ai-book-editor-never-writes-for-you/</link>
+    <guid>https://tunakingrwa.github.io/agent-cases/case/foolscap-ai-book-editor-never-writes-for-you/</guid>
+    <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+    <description>逆流而上的 AI 写作辅助工具，绝不替人类代笔生成正文，专门通读全稿给出结构诊断、伏笔追踪与修改建议。 — 职业小说作者、专栏作家与知识付费出版团队用它替代部分初审编辑工作，保持独特个人文风的同时成倍提高长文与书籍成稿合格率。</description>
+  </item>
+  <item>
+    <title>StarSling：专为高并发智能体 PR 打造的自我进化云端 CI 沙盒系统</title>
+    <link>https://tunakingrwa.github.io/agent-cases/case/starsling-self-improving-ci-agent-prs/</link>
+    <guid>https://tunakingrwa.github.io/agent-cases/case/starsling-self-improving-ci-agent-prs/</guid>
+    <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+    <description>YC 孵化项目，用高速 Zen 5 隔离沙盒承接海量智能体并发提交，并自动派代理修补测试用例与 CI 流程。 — 大量采用编程智能体并行开发的软件公司通过它解决 CI 排队拥堵与脆弱测试频发问题，用自动化 PR 维护流水线节省昂贵 DevOps 工程师工时。</description>
+  </item>
+  <item>
+    <title>Waymark：把长任务直接编译执行的新一代持久化工作流引擎，告别重放机制瓶颈</title>
+    <link>https://tunakingrwa.github.io/agent-cases/case/waymark-compiled-durable-workflow-engine/</link>
+    <guid>https://tunakingrwa.github.io/agent-cases/case/waymark-compiled-durable-workflow-engine/</guid>
+    <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+    <description>开源持久化执行库，用编译任务图替代传统事件溯源重放，让长周期 AI 智能体流程崩溃后秒级断点续跑。 — 企业自动化系统集成商采用这类轻量化持久化底座替代重型编排集群，大幅降低云账单与运维复杂度，保障收费客户长任务零丢单。</description>
+  </item>
+  <item>
+    <title>No Slop UI：专治智能体千篇一律紫色渐变模板病的前端审美技能包</title>
+    <link>https://tunakingrwa.github.io/agent-cases/case/no-slop-ui-anti-generic-frontend-skill/</link>
+    <guid>https://tunakingrwa.github.io/agent-cases/case/no-slop-ui-anti-generic-frontend-skill/</guid>
+    <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+    <description>开源前端技能插件，用一套明确排版与视觉约束拦住编程智能体随手吐出廉价感十足的同质化网页界面。 — 独立建站开发者与微 SaaS 创始人装上这类防同质化界面技能后，无需高薪外包设计师也能快速做出具备大厂质感、转化率更高的付费产品首页。</description>
+  </item>
+  <item>
+    <title>Klad：让编程智能体像人类画师一样直接下笔作画、精准局部修图的绘图软件</title>
+    <link>https://tunakingrwa.github.io/agent-cases/case/klad-agent-driven-pixel-paint-app/</link>
+    <guid>https://tunakingrwa.github.io/agent-cases/case/klad-agent-driven-pixel-paint-app/</guid>
+    <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+    <description>开源绘图应用，开放图层、笔刷与像素级操作接口给编程智能体，解决游戏美术靠生图模型抽卡难控痛点。 — 独立游戏工作室与像素素材作者借助智能体精准操控图层与像素坐标批量生成角色帧动画、UI 图标与可商用贴图包，绕开抽卡返工直接缩短上线周期。</description>
+  </item>
+  <item>
+    <title>Simantic：前特斯拉与脑机接口工程师打造的芯片固件仿真沙盒，让智能体免真机测底层代码</title>
+    <link>https://tunakingrwa.github.io/agent-cases/case/simantic-firmware-simulation-for-ai-agents/</link>
+    <guid>https://tunakingrwa.github.io/agent-cases/case/simantic-firmware-simulation-for-ai-agents/</guid>
+    <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+    <description>YC 孵化硬核仿真层，让嵌入式工程师与 AI 智能体无需真实硬件开发板就能闭环编译、运行并验证底层固件。 — 物联网设备商、机器人团队与汽车电子供应商可用仿真沙盒让编程智能体通宵跑通驱动调试与异常注入测试，省下大量样机物料损耗与工程师排队等板子时间。</description>
+  </item>
+  <item>
+    <title>Kapso：让智能体从企业真实业务数据里持续迭代自学的开源引擎</title>
+    <link>https://tunakingrwa.github.io/agent-cases/case/kapso-iterative-learning-enterprise-data/</link>
+    <guid>https://tunakingrwa.github.io/agent-cases/case/kapso-iterative-learning-enterprise-data/</guid>
+    <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+    <description>前 LinkedIn 与 Meta 团队开源的企业数据智能体框架，通过多轮试验与反馈闭环把私有数据转化为稳定生产力。 — 企业数据咨询团队可用它在客户私域数据仓库上自动迭代特征工程、报表口径与异常归因代理，相比手工写死规则脚本显著提升项目毛利率。</description>
+  </item>
+  <item>
+    <title>Maritime：专为生产级 AI 智能体打造的全托管云，一键接管环境与生命周期</title>
+    <link>https://tunakingrwa.github.io/agent-cases/case/maritime-managed-cloud-production-agents/</link>
+    <guid>https://tunakingrwa.github.io/agent-cases/case/maritime-managed-cloud-production-agents/</guid>
+    <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+    <description>YC 孵化智能体原生云平台，解决零散沙盒之外的长期运行环境配置、休眠唤醒与全生命周期托管难题。 — 开发 SaaS 型智能体应用的创业团队可直接将客户专属代理工作区托管在原生云上，省去自建容器编排团队的高昂底座研发费用。</description>
+  </item>
+</channel>
+</rss>

@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>db-branch：基于 ZFS 秒级克隆数据库分支，放手让 AI 智能体随便改库测试不翻车 — Agent实战案例库</title>
+  <meta name="description" content="开源秒级数据库分支工具，给每个并行干活的编程智能体与 CI 任务分出独立写时复制库副本，零惧删库风险。" />
+  <link rel="canonical" href="https://tunakingrwa.github.io/agent-cases/case/db-branch-instant-zfs-database-branches-agents/" />
+  <link rel="alternate" type="application/rss+xml" title="Agent实战案例库" href="/agent-cases/feed.xml" />
+  <script>(function(){try{var t=localStorage.getItem('agentcases_theme');if(t==='dark'||t==='light'){document.documentElement.dataset.theme=t;}}catch(e){}})();</script>
+  <link rel="stylesheet" href="/agent-cases/assets/app.css?v=6d86c63f" />
+</head>
+<body>
+  <div class="paper-shell is-narrow">
+    <header class="narrow-header">
+      <a class="nh-brand" href="/agent-cases/"><svg class="pixel-logo" width="26" height="26" viewBox="0 0 39 39" fill="none" aria-hidden="true"><rect x="8" y="0" width="7" height="7" rx="1.5" fill="var(--ink)" /><rect x="16" y="0" width="7" height="7" rx="1.5" fill="var(--ink)" /><rect x="24" y="0" width="7" height="7" rx="1.5" fill="var(--ink)" /><rect x="0" y="8" width="7" height="7" rx="1.5" fill="var(--ink)" /><rect x="32" y="8" width="7" height="7" rx="1.5" fill="var(--ink)" /><rect x="0" y="16" width="7" height="7" rx="1.5" fill="var(--ink)" /><rect x="8" y="16" width="7" height="7" rx="1.5" fill="var(--blue)" /><rect x="16" y="16" width="7" height="7" rx="1.5" fill="var(--blue)" /><rect x="24" y="16" width="7" height="7" rx="1.5" fill="var(--blue)" /><rect x="32" y="16" width="7" height="7" rx="1.5" fill="var(--ink)" /><rect x="0" y="24" width="7" height="7" rx="1.5" fill="var(--ink)" /><rect x="32" y="24" width="7" height="7" rx="1.5" fill="var(--ink)" /><rect x="0" y="32" width="7" height="7" rx="1.5" fill="var(--ink)" /><rect x="32" y="32" width="7" height="7" rx="1.5" fill="var(--ink)" /></svg><span>Agent实战案例库</span></a>
+      <div class="nh-right">
+        <button type="button" class="theme-btn" data-toggle-theme aria-label="切换深浅主题" title="切换深浅主题"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg></button>
+        <a class="nh-all" href="/agent-cases/">全部 381 个案例</a>
+      </div>
+    </header>
+    <main class="narrow-main">
+      
+    <article class="ed-article">
+      <div class="ed-kicker">
+        <a href="/agent-cases/category/software-devops/">开发与运维 · Software &amp; DevOps</a>
+      </div>
+      <h1 class="ed-title">db-branch：基于 ZFS 秒级克隆数据库分支，放手让 AI 智能体随便改库测试不翻车</h1>
+      <p class="ed-lead">开源秒级数据库分支工具，给每个并行干活的编程智能体与 CI 任务分出独立写时复制库副本，零惧删库风险。 · <span class="ed-date">2026-12-13</span></p>
+
+      <div class="ed-done-row">
+        <span class="ed-done-label">使用工具</span>
+        <a class="done-pill" href="/agent-cases/agent/claude-code/"><span class="agent-badge is-xs" style="background:#9575f5;color:#111827;" aria-hidden="true">CC</span><span>Claude Code</span></a><a class="done-pill" href="/agent-cases/agent/codex/"><span class="agent-badge is-xs" style="background:#3ecbb3;color:#063b33;" aria-hidden="true">CX</span><span>Codex</span></a><a class="done-pill" href="/agent-cases/agent/other-custom/"><span class="agent-badge is-xs is-dashed" style="" aria-hidden="true">⋯</span><span>开源 / 自研框架</span></a>
+        <span class="money-tag">💰 可赚钱玩法</span>
+        <span class="ed-heat">HN 46 赞 · 17 评论</span>
+      </div>
+
+      <div class="dashed-divider"></div>
+
+      <section class="ed-sec">
+        <h2 class="ed-sec-kicker">他们怎么做的 · WHAT THEY DID</h2>
+        <p>项目利用底层 ZFS 文件系统的写时复制快照能力，封装出面向 AI 代理和 CI 流水线的命令行分库工具，几乎零额外磁盘开销即可秒开几十个可读写独立库实例。</p>
+      </section>
+
+      <section class="ed-sec">
+        <h2 class="ed-sec-kicker">实测效果与社区反响 · HOW IT WENT</h2>
+        <p>在 Hacker News 获得 46 赞与 17 条讨论，直击并行编程智能体在本地和 CI 抢同一套测试数据库的经典痛点。</p>
+      </section>
+
+      <section class="ed-sec is-money-accent">
+              <h2 class="ed-sec-kicker">💰 变现与赚钱逻辑 · MONETIZATION</h2>
+              <p>软件开发外包队与 SaaS 团队用秒级分库彻底消除了并行智能体互相踩脏测试数据的排队耗时，显著加快多特性并发交付速度。</p>
+            </section>
+
+      <section class="ed-sec">
+        <h2 class="ed-sec-kicker">检验避坑提醒 · WORTH KNOWING</h2>
+        <p>数据库分支虽然隔开了表结构与数据变更，生成分库前仍要把生产库里的真实用户敏感手机号、邮箱和密钥做一次脱敏洗白。</p>
+      </section>
+
+      <section class="prompt-card is-detail">
+        <div class="prompt-head">
+          <span class="prompt-title"><strong>亲自试试</strong> · 用 Claude Code 直接照抄</span>
+          <button type="button" class="row-btn" data-copy-prompt>复制指令</button>
+        </div>
+        <pre class="prompt-code">请基于 db-branch 的写时复制分库思路，帮我为团队多智能体并行开发设计一套隔离测试方案：1. 写出拉取新功能分支时自动创建独立数据库分支的钩子脚本；2. 设计脱敏种子数据初始化步骤；3. 给出合并 PR 后自动回收过期分支数据库的清理命令。</pre>
+        <div class="prompt-foot">原始来源：<a href="https://news.ycombinator.com/item?id=50506940" target="_blank" rel="noopener noreferrer">news.ycombinator.com ↗</a> · 核验入库：2026-12-13</div>
+      </section>
+
+      <div class="ed-actions">
+        <a class="btn-solid-md" href="https://news.ycombinator.com/item?id=50506940" target="_blank" rel="noopener noreferrer">阅读全球原帖 ↗</a>
+        <a class="row-btn is-md" href="https://github.com/db-branch/db-branch" target="_blank" rel="noopener noreferrer">项目官网 ↗</a>
+        <button type="button" class="row-btn is-md" data-needs-api data-like-slug="db-branch-instant-zfs-database-branches-agents">▲ 我也想做 (<span class="like-num">0</span>)</button>
+        <button type="button" class="row-btn is-md save-btn-inline" data-save-slug="db-branch-instant-zfs-database-branches-agents" aria-pressed="false"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg> <span class="save-lbl">收藏</span></button>
+        <button type="button" class="row-btn is-md" data-share-slug="db-branch-instant-zfs-database-branches-agents">分享</button>
+      </div>
+    </article>
+
+    <div class="dashed-divider"></div>
+           <section class="ed-related">
+             <div class="ed-rel-head">
+               <span class="ed-sec-kicker">同场景更多实战案例</span>
+               <a class="cat-more-link" href="/agent-cases/category/software-devops/">全部 开发与运维 →</a>
+             </div>
+             <div class="rows-list">
+  <article class="case-row" data-monetizable="1">
+    <div class="row-icon-col"><span class="agent-badge" style="background:#c4b5fd;color:#2e1065;" aria-hidden="true">CL</span></div>
+    <div class="row-body">
+      <h3 class="row-title">
+        <a href="/agent-cases/case/openii-cleanroom-siloed-claude-apple-iie-rom/">OpenII：双路隔离 Claude 净室复刻 99.7% 兼容开源 Apple IIe 主板固件</a>
+        <span class="money-tag">💰 可赚钱</span>
+      </h3>
+      <p class="row-summary">作者用「调研员」与「实现员」两套物理隔离的 Claude 智能体配合 JSON 行为契约工单，仅凭公开手册与黑盒测量就在约一周内重写出 16 KiB MIT 开源 Apple IIe 主板固件，在近 2000 张磁盘引导对比测试中达成 99.7% 兼容度。</p>
+      <p class="row-money-note"><strong>变现逻辑：</strong>复古硬件复刻团队、兼容板厂商与开源模拟器维护者过去常受版权固件限制，如今可直接采用 MIT 开源固件做整机硬件、合法镜像包或商业兼容套件销售；企业老旧系统迁移顾问也可复用「隔离调研＋契约实现」双代理流水线承接高合规软件重写外包。</p>
+      <div class="row-meta">
+        <span class="meta-dot" style="background:#a78bfa" aria-hidden="true"></span>
+        <a class="meta-agent" href="/agent-cases/agent/claude/">Claude</a>
+        <span class="meta-new">New</span>
+        <span class="meta-sep">·</span>
+        <span class="meta-heat">HN 62 赞 · 19 评论</span>
+        <span class="meta-sep">·</span>
+        <a class="meta-host" href="https://news.ycombinator.com/item?id=50936289" target="_blank" rel="noopener noreferrer">news.ycombinator.com ↗</a>
+        <span class="meta-sep">·</span>
+        <span class="meta-date">2026-12-19</span>
+      </div>
+      <div class="row-actions">
+        <button type="button" class="row-btn" data-open-case="openii-cleanroom-siloed-claude-apple-iie-rom">查看指令</button>
+        <button type="button" class="row-btn" data-share-slug="openii-cleanroom-siloed-claude-apple-iie-rom">分享</button>
+        <a class="row-btn" href="https://news.ycombinator.com/item?id=50936289" target="_blank" rel="noopener noreferrer">全球原帖 ↗</a>
+      </div>
+    </div>
+    <div class="row-rail">
+      <button type="button" class="rail-btn upvote-btn" data-needs-api data-like-slug="openii-cleanroom-siloed-claude-apple-iie-rom" aria-label="赞同">
+        <span class="up-tri" aria-hidden="true">▲</span>
+        <span class="like-num">0</span>
+      </button>
+      <button type="button" class="rail-btn save-btn" data-save-slug="openii-cleanroom-siloed-claude-apple-iie-rom" aria-pressed="false" aria-label="收藏">
+        <span class="save-ico"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></span>
+        <span class="save-lbl">收藏</span>
+      </button>
+    </div>
+  </article>
+
+  <article class="case-row" data-monetizable="1">
+    <div class="row-icon-col"><span class="agent-badge" style="background:#9575f5;color:#111827;" aria-hidden="true">CC</span></div>
+    <div class="row-body">
+      <h3 class="row-title">
+        <a href="/agent-cases/case/whiteboard-visual-code-review-large-pr/">Whiteboard：把万行 AI 代码变更拆成架构图与交互式审阅白板，秒级下钻行级差异</a>
+        <span class="money-tag">💰 可赚钱</span>
+      </h3>
+      <p class="row-summary">YC W26 团队推出的多人云端代码审阅白板，用视频演示与可点击系统架构图代替冗长 Git 差异墙，点击节点即可直达对应源码行，帮团队快速消化编程智能体产出的海量改动。</p>
+      <p class="row-money-note"><strong>变现逻辑：</strong>外包研发团队与高并发迭代的小型技术工作室接手 AI 生成的大体量代码交付时，可用交互式架构白板把审阅万行 PR 的耗时压缩数倍，同时向客户交付可回溯的活体系统文档与验收录屏。</p>
+      <div class="row-meta">
+        <span class="meta-dot" style="background:#8b5cf6" aria-hidden="true"></span>
+        <a class="meta-agent" href="/agent-cases/agent/claude-code/">Claude Code</a>
+        
+        <span class="meta-sep">·</span>
+        <span class="meta-heat">HN 29 赞 · 12 评论</span>
+        <span class="meta-sep">·</span>
+        <a class="meta-host" href="https://news.ycombinator.com/item?id=50941287" target="_blank" rel="noopener noreferrer">news.ycombinator.com ↗</a>
+        <span class="meta-sep">·</span>
+        <span class="meta-date">2026-12-18</span>
+      </div>
+      <div class="row-actions">
+        <button type="button" class="row-btn" data-open-case="whiteboard-visual-code-review-large-pr">查看指令</button>
+        <button type="button" class="row-btn" data-share-slug="whiteboard-visual-code-review-large-pr">分享</button>
+        <a class="row-btn" href="https://news.ycombinator.com/item?id=50941287" target="_blank" rel="noopener noreferrer">全球原帖 ↗</a>
+      </div>
+    </div>
+    <div class="row-rail">
+      <button type="button" class="rail-btn upvote-btn" data-needs-api data-like-slug="whiteboard-visual-code-review-large-pr" aria-label="赞同">
+        <span class="up-tri" aria-hidden="true">▲</span>
+        <span class="like-num">0</span>
+      </button>
+      <button type="button" class="rail-btn save-btn" data-save-slug="whiteboard-visual-code-review-large-pr" aria-pressed="false" aria-label="收藏">
+        <span class="save-ico"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></span>
+        <span class="save-lbl">收藏</span>
+      </button>
+    </div>
+  </article>
+
+  <article class="case-row" data-monetizable="1">
+    <div class="row-icon-col"><span class="agent-badge is-dashed" style="" aria-hidden="true">⋯</span></div>
+    <div class="row-body">
+      <h3 class="row-title">
+        <a href="/agent-cases/case/dedalus-machines-scale-to-zero-agent-vm/">Dedalus Machines：毫秒级休眠唤醒且支持嵌套虚拟化的弹性云主机，专为突发智能体沙盒打造</a>
+        <span class="money-tag">💰 可赚钱</span>
+      </h3>
+      <p class="row-summary">存算分离的新型云主机原语，闲置时自动缩容到零免算力费，被智能体唤醒后毫秒级恢复完整 Linux 内核、root 权限、Docker 与持久磁盘。</p>
+      <p class="row-money-note"><strong>变现逻辑：</strong>AI 代理平台与浏览器自动化 SaaS 团队用按需休眠的弹性虚拟机替代 24 小时空转的传统云主机，既满足每位用户隔离运行 Docker 与图形浏览器的需求，又大幅砍掉闲置算力账单。</p>
+      <div class="row-meta">
+        <span class="meta-dot" style="background:#9ca3af" aria-hidden="true"></span>
+        <a class="meta-agent" href="/agent-cases/agent/other-custom/">开源 / 自研框架</a>
+        
+        <span class="meta-sep">·</span>
+        <span class="meta-heat">HN 76 赞 · 33 评论</span>
+        <span class="meta-sep">·</span>
+        <a class="meta-host" href="https://news.ycombinator.com/item?id=50905886" target="_blank" rel="noopener noreferrer">news.ycombinator.com ↗</a>
+        <span class="meta-sep">·</span>
+        <span class="meta-date">2026-12-16</span>
+      </div>
+      <div class="row-actions">
+        <button type="button" class="row-btn" data-open-case="dedalus-machines-scale-to-zero-agent-vm">查看指令</button>
+        <button type="button" class="row-btn" data-share-slug="dedalus-machines-scale-to-zero-agent-vm">分享</button>
+        <a class="row-btn" href="https://news.ycombinator.com/item?id=50905886" target="_blank" rel="noopener noreferrer">全球原帖 ↗</a>
+      </div>
+    </div>
+    <div class="row-rail">
+      <button type="button" class="rail-btn upvote-btn" data-needs-api data-like-slug="dedalus-machines-scale-to-zero-agent-vm" aria-label="赞同">
+        <span class="up-tri" aria-hidden="true">▲</span>
+        <span class="like-num">0</span>
+      </button>
+      <button type="button" class="rail-btn save-btn" data-save-slug="dedalus-machines-scale-to-zero-agent-vm" aria-pressed="false" aria-label="收藏">
+        <span class="save-ico"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></span>
+        <span class="save-lbl">收藏</span>
+      </button>
+    </div>
+  </article>
+
+  <article class="case-row" data-monetizable="1">
+    <div class="row-icon-col"><span class="agent-badge" style="background:#9575f5;color:#111827;" aria-hidden="true">CC</span></div>
+    <div class="row-body">
+      <h3 class="row-title">
+        <a href="/agent-cases/case/springrep-claude-code-rust-robotics-cad-kernel/">SpringRep：机器人公司联合创始人用 Claude Code 打造零依赖 Rust 工业几何内核与 3487 项测试</a>
+        <span class="money-tag">💰 可赚钱</span>
+      </h3>
+      <p class="row-summary">用 MIT 协议开源工业级 B-rep 几何建模内核及跨内核一致性测试集，展示「人类把关数学边界＋编程智能体攻坚底层硬核系统」的高杠杆打法。</p>
+      <p class="row-money-note"><strong>变现逻辑：</strong>工业仿真、机器人零部件设计与在线参数化建模 SaaS 团队可零授权费嵌入安全 Rust 几何内核，也可围绕 3487 项跨内核基准测试为制造企业提供 CAD 选型与兼容迁移咨询。</p>
+      <div class="row-meta">
+        <span class="meta-dot" style="background:#8b5cf6" aria-hidden="true"></span>
+        <a class="meta-agent" href="/agent-cases/agent/claude-code/">Claude Code</a>
+        
+        <span class="meta-sep">·</span>
+        <span class="meta-heat">HN 34 赞 · 9 评论</span>
+        <span class="meta-sep">·</span>
+        <a class="meta-host" href="https://news.ycombinator.com/item?id=50552140" target="_blank" rel="noopener noreferrer">news.ycombinator.com ↗</a>
+        <span class="meta-sep">·</span>
+        <span class="meta-date">2026-12-15</span>
+      </div>
+      <div class="row-actions">
+        <button type="button" class="row-btn" data-open-case="springrep-claude-code-rust-robotics-cad-kernel">查看指令</button>
+        <button type="button" class="row-btn" data-share-slug="springrep-claude-code-rust-robotics-cad-kernel">分享</button>
+        <a class="row-btn" href="https://news.ycombinator.com/item?id=50552140" target="_blank" rel="noopener noreferrer">全球原帖 ↗</a>
+      </div>
+    </div>
+    <div class="row-rail">
+      <button type="button" class="rail-btn upvote-btn" data-needs-api data-like-slug="springrep-claude-code-rust-robotics-cad-kernel" aria-label="赞同">
+        <span class="up-tri" aria-hidden="true">▲</span>
+        <span class="like-num">0</span>
+      </button>
+      <button type="button" class="rail-btn save-btn" data-save-slug="springrep-claude-code-rust-robotics-cad-kernel" aria-pressed="false" aria-label="收藏">
+        <span class="save-ico"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg></span>
+        <span class="save-lbl">收藏</span>
+      </button>
+    </div>
+  </article></div>
+           </section>
+    </main>
+  </div>
+  
+  <div class="sponsor-bar" id="sponsorBar" role="region" aria-label="全球榜单与品牌赞助">
+    <span class="sp-label">SPONSORS</span>
+    <div class="sp-track">
+      <a class="sp-item" href="/agent-cases/new/"><span class="sp-chip">NEW</span><strong>最近上新：</strong><span>2026-12-19 新增 1 条实战案例</span></a>
+      <a class="sp-item" href="/agent-cases/collection/money-making/"><span class="sp-chip">TOP</span><strong>全球可赚钱玩法：</strong><span>已检验 324 条一手变现案例</span></a>
+      <button type="button" class="sp-item" data-needs-api data-open-submit><span class="sp-chip is-dashed">+</span><span>虚位以待：品牌赞助与工具推荐招租</span></button>
+    </div>
+    <button type="button" class="sp-close" id="sponsorClose" aria-label="收起底部栏">✕</button>
+  </div>
+  
+  <div class="modal-backdrop" id="caseModal" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-sheet">
+      <div class="modal-head">
+        <div class="modal-badges" id="modalBadges"></div>
+        <button type="button" class="modal-close" data-close-modal aria-label="关闭弹窗">✕</button>
+      </div>
+      <h2 class="modal-title" id="modalTitle"></h2>
+      <p class="modal-summary" id="modalSummary"></p>
+
+      <div class="modal-prose">
+        <div class="prose-item is-money-accent">
+          <h4 id="modalMoneyHead"></h4>
+          <p id="modalMoneyText"></p>
+        </div>
+        <div class="prose-item">
+          <h4>他们怎么做的 · WHAT THEY DID</h4>
+          <p id="modalDid"></p>
+        </div>
+        <div class="prose-item">
+          <h4>实测效果与反响 · HOW IT WENT</h4>
+          <p id="modalWent"></p>
+        </div>
+        <div class="prose-item">
+          <h4>检验避坑提醒 · WORTH KNOWING</h4>
+          <p id="modalWorth"></p>
+        </div>
+      </div>
+
+      <div class="prompt-card">
+        <div class="prompt-head">
+          <span class="prompt-title">亲自试试 · 可直接复制的中文实操指令</span>
+          <button type="button" class="row-btn" data-copy-prompt>复制指令</button>
+        </div>
+        <pre class="prompt-code" id="modalPrompt"></pre>
+      </div>
+
+      <div class="modal-foot">
+        <div class="modal-links">
+          <a class="btn-solid-sm" id="modalSourceLink" href="#" target="_blank" rel="noopener noreferrer">阅读全球原帖 ↗</a>
+          <a class="row-btn" id="modalDetailLink" href="#">打开独立详情页</a>
+        </div>
+        <div class="modal-right-btns">
+          <button type="button" class="row-btn" data-needs-api id="modalLikeBtn">▲ <span class="like-num">0</span></button>
+          <button type="button" class="row-btn" id="modalSaveBtn"><span class="save-lbl">收藏</span></button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="subscribeModal" hidden role="dialog" aria-modal="true" aria-labelledby="subModalTitle">
+    <div class="modal-sheet modal-sm">
+      <div class="modal-head">
+        <h2 class="modal-title" id="subModalTitle">每天早上收 5 条全球新案例</h2>
+        <button type="button" class="modal-close" data-close-modal aria-label="关闭">✕</button>
+      </div>
+      <p class="modal-summary">挑出全球真实玩家跑通的新玩法与赚钱路径，直给原帖与同款指令，无广告推送。</p>
+      <form id="subscribeForm" class="stack-form">
+        <label>接收邮箱<input type="email" name="email" required placeholder="you@example.com" /></label>
+        <button type="submit" class="btn-solid-full">免费订阅早报</button>
+        <p class="form-msg" id="subscribeMsg" role="status"></p>
+      </form>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="submitModal" hidden role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+    <div class="modal-sheet modal-sm">
+      <div class="modal-head">
+        <h2 class="modal-title" id="submitTitle">提交全球真实案例 / 品牌赞助</h2>
+        <button type="button" class="modal-close" data-close-modal aria-label="关闭">✕</button>
+      </div>
+      <form id="submitForm" class="stack-form">
+        <label>案例标题或项目名<input type="text" name="title" required maxlength="100" placeholder="例如：用 Claude Code 自动处理供应商发票" /></label>
+        <label>真实原帖链接（GitHub / HN / 官网）<input type="url" name="url" required placeholder="https://github.com/..." /></label>
+        <label>怎么玩 / 怎么赚钱 / 合作说明<textarea name="note" rows="3" required maxlength="600" placeholder="简述核心步骤、实测收益或赞助合作需求"></textarea></label>
+        <button type="submit" class="btn-solid-full">提交入待审池</button>
+        <p class="form-msg" id="submitMsg" role="status"></p>
+      </form>
+    </div>
+  </div>
+  <div class="toast" id="toast" hidden role="status" aria-live="polite"></div>
+  <script src="/agent-cases/assets/app.js?v=6d86c63f" defer></script>
+</body>
+</html>
